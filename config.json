@@ -1,0 +1,349 @@
+{
+  "min_score": 3,
+  "max_leads_kept": 1500,
+  "max_age_days": 7,
+  "intent_phrases": [
+    "need a website",
+    "need a new website",
+    "need someone to build",
+    "need a web developer",
+    "need a web designer",
+    "looking for a web developer",
+    "looking for a web designer",
+    "looking for someone to build",
+    "looking for a developer",
+    "looking for a website",
+    "hiring a web developer",
+    "hire a web developer",
+    "hire a web designer",
+    "hiring web designer",
+    "build my website",
+    "build me a website",
+    "make me a website",
+    "create a website",
+    "redesign my website",
+    "website redesign",
+    "fix my website",
+    "who can build",
+    "recommend a web designer",
+    "recommend a web developer",
+    "website for my business",
+    "website for my small business",
+    "[hiring]",
+    "[task]",
+    "budget",
+    "need a landing page",
+    "need an online store",
+    "need a shopify",
+    "need a wordpress",
+    "מחפש בונה אתרים",
+    "מחפשת בונה אתרים",
+    "מחפש מפתח",
+    "מחפשת מפתחת",
+    "צריך אתר",
+    "צריכה אתר",
+    "מחפש מישהו שיבנה",
+    "מחפשת מישהי שתבנה",
+    "בניית אתר",
+    "דף נחיתה",
+    "חנות אינטרנטית",
+    "המלצה על בונה אתרים",
+    "מעצב אתרים",
+    "מעצבת אתרים"
+  ],
+  "website_terms": [
+    "website",
+    "web site",
+    "web page",
+    "webpage",
+    "landing page",
+    "online store",
+    "e-commerce",
+    "ecommerce",
+    "shopify",
+    "wordpress",
+    "wix",
+    "squarespace",
+    "webflow",
+    "woocommerce",
+    "web app",
+    "web developer",
+    "web designer",
+    "web design",
+    "frontend",
+    "portfolio site",
+    "אתר",
+    "אתרים",
+    "דף נחיתה",
+    "חנות"
+  ],
+  "exclude_phrases": [
+    "[for hire]",
+    "for hire",
+    "i will build",
+    "i will create",
+    "i will design",
+    "i can build",
+    "i build websites",
+    "my services",
+    "my portfolio",
+    "offering my",
+    "hire me",
+    "dm me for",
+    "i'm a web developer",
+    "i am a web developer",
+    "i'm a freelance",
+    "we build websites",
+    "our agency",
+    "affordable websites",
+    "cheap websites",
+    "seo services",
+    "אני בונה אתרים",
+    "בונה אתרים במחיר",
+    "השירותים שלי"
+  ],
+  "categories": {
+    "חנות אונליין": [
+      "shopify",
+      "woocommerce",
+      "online store",
+      "e-commerce",
+      "ecommerce",
+      "store",
+      "חנות"
+    ],
+    "דף נחיתה": [
+      "landing page",
+      "דף נחיתה",
+      "one page",
+      "single page"
+    ],
+    "וורדפרס": [
+      "wordpress",
+      "וורדפרס",
+      "elementor"
+    ],
+    "וויקס/סקוורספייס": [
+      "wix",
+      "squarespace",
+      "webflow",
+      "וויקס"
+    ],
+    "אתר תדמית לעסק": [
+      "small business",
+      "my business",
+      "business",
+      "company",
+      "לעסק",
+      "תדמית"
+    ],
+    "תיק עבודות": [
+      "portfolio",
+      "תיק עבודות"
+    ],
+    "מסעדה/אוכל": [
+      "restaurant",
+      "cafe",
+      "bakery",
+      "food",
+      "מסעדה"
+    ],
+    "אפליקציית ווב": [
+      "web app",
+      "saas",
+      "dashboard",
+      "platform",
+      "אפליקציה"
+    ],
+    "עיצוב מחדש / תיקון": [
+      "redesign",
+      "fix my",
+      "update my",
+      "revamp",
+      "שדרוג",
+      "תיקון"
+    ]
+  },
+  "sources": {
+    "reddit": {
+      "enabled": true,
+      "subreddits": [
+        "forhire",
+        "hiring",
+        "slavelabour",
+        "jobbit",
+        "freelance_forhire",
+        "Jobs4Bitcoins",
+        "smallbusiness",
+        "Entrepreneur",
+        "startups",
+        "web_design",
+        "webdev",
+        "wordpress",
+        "shopify",
+        "ecommerce",
+        "sidehustle",
+        "HireaWriter",
+        "israel"
+      ]
+    },
+    "hackernews": {
+      "enabled": true,
+      "queries": [
+        "need a website",
+        "looking for a web developer",
+        "hiring web designer",
+        "build my website"
+      ]
+    },
+    "freelancer": {
+      "enabled": true,
+      "queries": [
+        "website",
+        "landing page",
+        "wordpress",
+        "shopify",
+        "web design",
+        "בניית אתר"
+      ]
+    },
+    "mastodon": {
+      "enabled": true,
+      "instances": [
+        "mastodon.social",
+        "fosstodon.org"
+      ],
+      "hashtags": [
+        "hiring",
+        "freelance",
+        "webdesign",
+        "webdev",
+        "fedihire",
+        "getfedihired"
+      ]
+    },
+    "bluesky": {
+      "enabled": true,
+      "queries": [
+        "need a website",
+        "looking for a web designer",
+        "looking for a web developer",
+        "צריך אתר"
+      ]
+    },
+    "rss": {
+      "enabled": true,
+      "feeds": []
+    },
+    "apify_google_maps": {
+      "enabled": true,
+      "run_every_hours": 24,
+      "searches_per_run": 2,
+      "places_per_search": 15,
+      "language": "iw",
+      "require_phone": true,
+      "min_reviews": 3,
+      "locations": [
+        "תל אביב",
+        "ירושלים",
+        "חיפה",
+        "ראשון לציון",
+        "פתח תקווה",
+        "אשדוד",
+        "נתניה",
+        "באר שבע",
+        "חולון",
+        "רמת גן"
+      ],
+      "types": [
+        "מספרה",
+        "קוסמטיקאית",
+        "ציפורניים",
+        "מסעדה",
+        "בית קפה",
+        "מאפייה",
+        "שרברב",
+        "חשמלאי",
+        "מוסך",
+        "רופא שיניים",
+        "מאמן כושר",
+        "סטודיו פילאטיס",
+        "צלם",
+        "עורך דין",
+        "רואה חשבון",
+        "חנות פרחים",
+        "הנדימן",
+        "מורה נהיגה",
+        "וטרינר",
+        "קבלן שיפוצים",
+        "מנעולן",
+        "הובלות",
+        "גננת",
+        "קייטרינג"
+      ]
+    },
+    "google_places": {
+      "enabled": true,
+      "language": "he",
+      "region": "IL",
+      "queries_per_run": 4,
+      "require_phone": true,
+      "min_reviews": 3,
+      "locations": [
+        "תל אביב",
+        "ירושלים",
+        "חיפה",
+        "ראשון לציון",
+        "פתח תקווה",
+        "אשדוד",
+        "נתניה",
+        "באר שבע",
+        "חולון",
+        "רמת גן"
+      ],
+      "types": [
+        "מספרה",
+        "קוסמטיקאית",
+        "ציפורניים",
+        "מסעדה",
+        "בית קפה",
+        "מאפייה",
+        "שרברב",
+        "חשמלאי",
+        "מוסך",
+        "רופא שיניים",
+        "מאמן כושר",
+        "סטודיו פילאטיס",
+        "צלם",
+        "עורך דין",
+        "רואה חשבון",
+        "חנות פרחים",
+        "הנדימן",
+        "מורה נהיגה",
+        "וטרינר",
+        "קבלן שיפוצים",
+        "מנעולן",
+        "הובלות",
+        "גננת",
+        "קייטרינג"
+      ]
+    },
+    "openstreetmap": {
+      "enabled": true,
+      "cities_per_run": 2,
+      "require_phone": true,
+      "cities": [
+        "תל אביב-יפו",
+        "ירושלים",
+        "חיפה",
+        "ראשון לציון",
+        "פתח תקווה",
+        "אשדוד",
+        "נתניה",
+        "באר שבע",
+        "חולון",
+        "רמת גן"
+      ]
+    }
+  }
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>לידים לבניית אתרים</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1d2330; --muted:#6b7280; --line:#e5e7eb; --accent:#2563eb; --hot:#dc2626; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1218; --card:#181c24; --text:#e8eaf0; --muted:#9aa3b2; --line:#2a303c; --accent:#60a5fa; --hot:#f87171; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.55 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:20px 16px 8px; max-width:960px; margin:auto; }
+  h1 { margin:0 0 4px; font-size:22px; }
+  .sub { color:var(--muted); font-size:13px; }
+  .bar { position:sticky; top:0; z-index:2; background:var(--bg); border-bottom:1px solid var(--line); }
+  .controls { max-width:960px; margin:auto; padding:10px 16px; display:flex; flex-wrap:wrap; gap:8px; }
+  input, select, button { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--text); }
+  input[type=search] { flex:1 1 220px; }
+  button { cursor:pointer; }
+  main { max-width:960px; margin:auto; padding:12px 16px 40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .card.done { opacity:.45; }
+  .top { display:flex; gap:8px; align-items:center; flex-wrap:wrap; font-size:13px; color:var(--muted); }
+  .score { font-weight:700; color:#fff; background:var(--accent); border-radius:6px; padding:1px 7px; }
+  .score.hot { background:var(--hot); }
+  .tag { border:1px solid var(--line); border-radius:999px; padding:0 8px; }
+  .title { font-weight:600; margin:6px 0 4px; font-size:16px; }
+  .title a { color:var(--text); text-decoration:none; }
+  .title a:hover { color:var(--accent); }
+  .text { color:var(--text); opacity:.85; white-space:pre-line; direction:auto; text-align:start; unicode-bidi:plaintext; }
+  .text.short { max-height:5.6em; overflow:hidden; }
+  .actions { display:flex; gap:12px; margin-top:8px; font-size:13px; }
+  .actions a, .actions button { color:var(--accent); background:none; border:none; padding:0; text-decoration:none; }
+  .empty { text-align:center; color:var(--muted); padding:40px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🔎 לידים לבניית אתרים</h1>
+  <div class="sub" id="meta">טוען…</div>
+</header>
+<div class="bar">
+  <div class="controls">
+    <input type="search" id="q" placeholder="חיפוש חופשי (shopify, מסעדה, budget…)">
+    <select id="kind">
+      <option value="">כל הלידים</option>
+      <option value="post">🙋 אנשים שמחפשים אתר</option>
+      <option value="business">🏪 עסקים בלי אתר</option>
+    </select>
+    <select id="source"><option value="">כל המקורות</option></select>
+    <select id="cat"><option value="">כל הסוגים</option></select>
+    <select id="minScore">
+      <option value="0">כל הציונים</option>
+      <option value="6">ציון 6+</option>
+      <option value="9">ציון 9+ (חמים)</option>
+    </select>
+    <select id="age">
+      <option value="0">כל הזמנים</option>
+      <option value="1">24 שעות</option>
+      <option value="3">3 ימים</option>
+      <option value="7">שבוע</option>
+    </select>
+    <button id="hideDone">הסתר מטופלים</button>
+    <button id="csv">⬇ ייצוא לאקסל</button>
+  </div>
+</div>
+<main id="list"></main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const DONE_KEY = "leadbot-done";
+let done = new Set(JSON.parse(localStorage.getItem(DONE_KEY) || "[]"));
+let hideDone = false, all = [], shown = [];
+
+function ago(ts) {
+  const m = Math.round((Date.now() / 1000 - ts) / 60);
+  if (m < 1) return "עכשיו";
+  if (m < 60) return `לפני ${m} דק׳`;
+  const h = Math.round(m / 60);
+  if (h < 48) return `לפני ${h} שע׳`;
+  return `לפני ${Math.round(h / 24)} ימים`;
+}
+
+function render() {
+  const q = $("q").value.trim().toLowerCase();
+  const src = $("source").value, cat = $("cat").value, kind = $("kind").value;
+  const min = +$("minScore").value, age = +$("age").value;
+  const now = Date.now() / 1000;
+  const rows = all.filter(l =>
+    (!kind || (l.kind || "post") === kind) &&
+    (!src || l.source === src) &&
+    (!cat || l.categories.includes(cat)) &&
+    l.score >= min &&
+    (!age || now - l.created < age * 86400) &&
+    (!hideDone || !done.has(l.id)) &&
+    (!q || (l.title + " " + l.text + " " + l.extra).toLowerCase().includes(q))
+  );
+  shown = rows;
+  const list = $("list");
+  list.replaceChildren();
+  if (!rows.length) {
+    list.innerHTML = `<div class="empty">${all.length ? "אין תוצאות לסינון הזה" : "עוד אין לידים – הבוט ירוץ בקרוב (או הפעל אותו ידנית ב-Actions)"}</div>`;
+    return;
+  }
+  for (const l of rows) {
+    const card = document.createElement("div");
+    card.className = "card" + (done.has(l.id) ? " done" : "");
+    const top = document.createElement("div");
+    top.className = "top";
+    const sc = document.createElement("span");
+    sc.className = "score" + (l.score >= 9 ? " hot" : "");
+    sc.textContent = l.score;
+    top.append(sc);
+    for (const t of [l.source, ...(l.extra ? [l.extra] : []), ...l.categories, ago(l.created), l.author].filter(Boolean)) {
+      const s = document.createElement("span"); s.className = "tag"; s.textContent = t; top.append(s);
+    }
+    const title = document.createElement("div");
+    title.className = "title";
+    const a = document.createElement("a");
+    a.href = l.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.textContent = l.title || l.text.slice(0, 90) + "…";
+    a.dir = "auto";
+    title.append(a);
+    const text = document.createElement("div");
+    text.className = "text short"; text.dir = "auto"; text.textContent = l.text;
+    const actions = document.createElement("div");
+    actions.className = "actions";
+    const open = document.createElement("a");
+    open.href = l.url; open.target = "_blank"; open.rel = "noopener noreferrer"; open.textContent = l.kind === "business" ? "פתח במפות ↗" : "פתח פוסט ↗";
+    const more = document.createElement("button");
+    more.textContent = "הצג עוד";
+    more.onclick = () => { text.classList.toggle("short"); more.textContent = text.classList.contains("short") ? "הצג עוד" : "הצג פחות"; };
+    const mark = document.createElement("button");
+    mark.textContent = done.has(l.id) ? "בטל סימון" : "✓ סמן כמטופל";
+    mark.onclick = () => {
+      done.has(l.id) ? done.delete(l.id) : done.add(l.id);
+      localStorage.setItem(DONE_KEY, JSON.stringify([...done]));
+      render();
+    };
+    const call = document.createElement("a");
+    call.dir = "ltr"; call.href = "tel:" + (l.phone || "").replace(/[^\d+]/g, ""); call.textContent = "📞 " + l.phone;
+    actions.append(...(l.phone ? [call] : []), open, ...(l.text.length > 250 ? [more] : []), mark);
+    card.append(top, title, ...(l.text ? [text] : []), actions);
+    list.append(card);
+  }
+}
+
+function fill(sel, values) {
+  for (const v of [...new Set(values)].sort()) {
+    const o = document.createElement("option"); o.value = o.textContent = v; sel.append(o);
+  }
+}
+
+fetch("leads.json?" + Date.now())
+  .then(r => r.json())
+  .then(data => {
+    all = data.leads.sort((a, b) => b.found - a.found || b.score - a.score);
+    fill($("source"), all.map(l => l.source));
+    fill($("cat"), all.flatMap(l => l.categories));
+    const upd = data.updated ? new Date(data.updated * 1000).toLocaleString("he-IL") : "עוד לא רץ";
+    $("meta").textContent = `${all.length} לידים · עודכן לאחרונה: ${upd}`;
+    render();
+  })
+  .catch(() => { $("meta").textContent = "לא הצלחתי לטעון את leads.json"; });
+
+$("csv").onclick = () => {
+  const cols = ["title", "phone", "text", "categories", "extra", "source", "score", "url"];
+  const head = ["שם / כותרת", "טלפון", "פרטים", "סוג", "הערה", "מקור", "ציון", "קישור"];
+  const esc = (v) => '"' + String(Array.isArray(v) ? v.join(", ") : v ?? "").replace(/"/g, '""') + '"';
+  const csv = "\ufeff" + [head.map(esc).join(","), ...shown.map(l => cols.map(c => esc(l[c])).join(","))].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+  a.download = "leads.csv"; a.click();
+};
+for (const id of ["kind", "q", "source", "cat", "minScore", "age"]) $(id).addEventListener("input", render);
+$("hideDone").onclick = () => { hideDone = !hideDone; $("hideDone").textContent = hideDone ? "הצג מטופלים" : "הסתר מטופלים"; render(); };
+</script>
+</body>
+</html>
