@@ -30,8 +30,6 @@
     "website for my business",
     "website for my small business",
     "[hiring]",
-    "[task]",
-    "budget",
     "need a landing page",
     "need an online store",
     "need a shopify",
@@ -100,7 +98,17 @@
     "seo services",
     "אני בונה אתרים",
     "בונה אתרים במחיר",
-    "השירותים שלי"
+    "השירותים שלי",
+    "who wants to be hired",
+    "save 15%",
+    "% off",
+    "use code",
+    "promo code",
+    "coupon",
+    "i'm not affiliated",
+    "newsletter",
+    "show hn",
+    "webinar"
   ],
   "categories": {
     "חנות אונליין": [
@@ -208,7 +216,7 @@
       ]
     },
     "mastodon": {
-      "enabled": true,
+      "enabled": false,
       "instances": [
         "mastodon.social",
         "fosstodon.org"

@@ -152,7 +152,10 @@ def src_reddit(cfg):
                     f"r/{sub}" + (f" · {p['link_flair_text']}" if p.get("link_flair_text") else ""),
                 ))
         except Exception as e:  # keep going with other subreddits
-            log(f"  reddit r/{sub}: {e}")
+            log(f"  reddit r/{sub}: {str(e)[:120]}")
+            if "403" in str(e) and not headers:
+                log("  reddit: blocked without a key - add REDDIT_CLIENT_ID/SECRET (see README)")
+                break
         time.sleep(1.2)  # be polite / stay under rate limits
     return out
 
@@ -471,6 +474,8 @@ def score(item, cfg):
     site_hits = [w for w in cfg["website_terms"] if w in text]
     if not site_hits:
         return 0, [], []
+    if not hits and not item.get("is_job_board"):
+        return 0, [], []                         # nobody is actually asking for a website
 
     s = 2 * len(hits) + min(len(site_hits), 3)
     if any(p in title for p in hits):
