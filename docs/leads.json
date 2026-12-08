@@ -1,16 +1,2120 @@
 {
- "updated": 1796727517.5603933,
+ "updated": 1796772967.863051,
  "stats": {
   "reddit": 0,
-  "hackernews": 150,
+  "hackernews": 142,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
-  "apify_google_maps": 0,
-  "openstreetmap": 17
+  "apify_google_maps": 5,
+  "openstreetmap": 46
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Complete-Medusa-Commerce-Website",
+   "title": "Complete Medusa E-Commerce Website Integration -- 2",
+   "text": "Finalize Medusa E-commerce Website",
+   "author": "",
+   "created": 1796772923.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "cb662e8e4e42231f",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Fix-AdSense-Rejection-Approval",
+   "title": "Fix AdSense Rejection and Approval",
+   "text": "I need help getting my website approved for Google AdSense. The website is already ready and currently receives around 4000 views per day. My AdSense account has been rejected before. Please submit the AdSense application again and resolve any rejection issues that may prevent approval. I need a clear review of the site, the necessary fixes completed, and support through resubmission.",
+   "author": "",
+   "created": 1796772470.0,
+   "extra": "תקציב: 100.0-400.0 INR",
+   "kind": "post",
+   "id": "1554f549547f8c1e",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Business-Website-for-Services",
+   "title": "Business Website for Services",
+   "text": "I need a professional Business or company website that clearly presents my services and company information. The site should be easy to navigate, visually polished, and structured to help visitors understand what we offer and how to get in touch. Please create a responsive website that works smoothly across desktop and mobile devices, with clear content sections for our company overview, services, and contact details.",
+   "author": "",
+   "created": 1796771534.0,
+   "extra": "תקציב: 10.0-75.0 USD",
+   "kind": "post",
+   "id": "dd49a51cc11a0bfd",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/Grow-Bene-Empire-Brand-Awareness",
+   "title": "Grow Bene’s Empire – Brand Awareness & Social Media Marketing",
+   "text": "I need a practical digital marketing strategy to grow the popularity, brand awareness and online visibility of Bene’s Empire, a UK-based Shopify store: https://benesempire.com My immediate priority is generating more sales from UK customers, with an initial focus on home décor and lighting for people decorating their own homes. The work should build genuine, sustainable growth through targeted marketing, stronger customer engagement and qualified traffic to my website. I want to grow Instagram, Facebook and Pinterest organically while improving brand recognition and product exposure. Please do not use fake followers, bots, artificial traffic or other short-term tactics. I would like to begin with a small, affordable project that includes a clear marketing approach and measurable actions for reaching the right UK audience. Please share relevant examples of successful Shopify, home décor, lifestyle or e-commerce marketing projects, and explain how you would help Bene’s Empire increase targeted traffic, engagement and sales. A longer-term collaboration may follow based on results. I am looking for hands-on promotion and marketing execution, not just advice or a written marketing strategy.",
+   "author": "",
+   "created": 1796770406.0,
+   "extra": "תקציב: 30.0-50.0 GBP",
+   "kind": "post",
+   "id": "4dc3095e9e744f98",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Basketball-Camp-Poster",
+   "title": "Social Media Basketball Camp Poster",
+   "text": "I need an eye-catching online poster to promote my basketball camp on Instagram or Facebook. The design should be engaging, easy to read on mobile, and suitable for social media posting. Please clearly include: - Camp dates, time, and location - Age group and skill level - Registration contact or website The final design should be delivered in a high-resolution social media-ready format, with an editable source file if available. No AI illustration to be used. **Important: I need someone that also speaks French as I will need an English and French flyer.",
+   "author": "",
+   "created": 1796768359.0,
+   "extra": "תקציב: 30.0-250.0 CAD",
+   "kind": "post",
+   "id": "b91f7eb3b85ef9e7",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/stripe/Complete-Rideshare-Booking-Stripe",
+   "title": "Complete Rideshare Booking & Stripe Payments",
+   "text": "I need a freelancer to finish the booking system for RYDORA Rideshare, my one-vehicle transportation business in Clarksville, Tennessee. Keep my existing website, domain, and branding at rydorarideshare.cc. Review the existing booking code and my previous freelancer’s work first. Customers should be able to enter a pickup and destination, see the full fare, choose an available time, and pay in full online through my RYDORA RIDESHARE Stripe account. Use actual road mileage for all trips, including Nashville Airport (BNA), with a higher weekend per-mile rate. I’ll provide the rates. Keep the paid fare fixed and send trips the system can’t price to a quote request without taking payment. Use one Central Time calendar for advance bookings, with up to three passengers per ride. Include existing confirmed reservations and account for the drive between rides. Hold the slot during checkout, block conflicting payments, and release unpaid holds only when the original checkout can no longer accept payment. After Stripe verifies payment, add the ride to my calendar and send the customer a confirmation, receipt, and reminder. Standard rides should go straight to checkout without invoices or separate payment links. Build this in staging and show me four mobile tests: successful payment, declined payment, expired checkout, and two customers trying to book conflicting trips at the same time. Wait for my approval before publishing or enabling live payments. When you bid, please include an exa",
+   "author": "",
+   "created": 1796768296.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "8e507480cf77f0f2",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/erp/Build-Custom-ERP-Business-Platform-40857073",
+   "title": "Build Custom ERP Business Platform -- 2",
+   "text": "Mehwar ERP – Complete Business Management & ERP System Developed by Global Gates | Software Development Company Looking for a comprehensive ERP solution to manage and streamline your business operations? Mehwar ERP is an integrated Enterprise Resource Planning system designed to help businesses manage their daily operations through one centralized platform. Key Modules & Features Accounting & Finance: Chart of Accounts, Journal Entries, General Ledger, Financial Reports, and Financial Closing. Sales Management: Sales Invoices, Customers, Pricing, Collections, and Returns. Purchasing Management: Purchase Orders, Supplier Management, Purchase Invoices, and Returns. Inventory Management: Warehouses, Products, Stock Transfers, Barcode Management, and Inventory Audits. Human Resources: Employee Management, Attendance, Shifts, and Leave Management. Manufacturing: Production Orders, Bills of Materials (BOM), Raw Materials, and Production Costs. Restaurant Management: Orders, Tables, Reservations, Kitchen Operations, and KDS. Maintenance Management: Repair Orders, Warranty Tracking, and Maintenance Invoices. Reports & Analytics: Operational Reports, Financial Reports, and Business Performance Monitoring. Integrations: E-commerce, WhatsApp, GPS, Shipping Services, and other business integrations. Why Global Gates? At Global Gates, we don't just provide ready-made software. We design and develop customized software solutions based on your actual business requirements. We can help you: ",
+   "author": "",
+   "created": 1796765819.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "36f0ff59a0fedb20",
+   "score": 4,
+   "matched": [
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "מסעדה/אוכל",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/creative-design/Modern-Tech-Logo-for-Nexpeed",
+   "title": "Modern Tech Logo for Nexpeed",
+   "text": "I need a fresh, modern logo for my website, Nexpeed. The design should feel modern and tech-focused while clearly representing speed and performance. Please create a logo using the Nexpeed name with a small icon. The final design should be clean, memorable, and suitable for use across my website and branding materials.",
+   "author": "",
+   "created": 1796765710.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "d3564eae48dbb2c9",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/erp/Build-Custom-ERP-Business-Platform",
+   "title": "Build Custom ERP Business Platform",
+   "text": "Mehwar ERP – Complete Business Management & ERP System Developed by Global Gates | Software Development Company Looking for a comprehensive ERP solution to manage and streamline your business operations? Mehwar ERP is an integrated Enterprise Resource Planning system designed to help businesses manage their daily operations through one centralized platform. Key Modules & Features Accounting & Finance: Chart of Accounts, Journal Entries, General Ledger, Financial Reports, and Financial Closing. Sales Management: Sales Invoices, Customers, Pricing, Collections, and Returns. Purchasing Management: Purchase Orders, Supplier Management, Purchase Invoices, and Returns. Inventory Management: Warehouses, Products, Stock Transfers, Barcode Management, and Inventory Audits. Human Resources: Employee Management, Attendance, Shifts, and Leave Management. Manufacturing: Production Orders, Bills of Materials (BOM), Raw Materials, and Production Costs. Restaurant Management: Orders, Tables, Reservations, Kitchen Operations, and KDS. Maintenance Management: Repair Orders, Warranty Tracking, and Maintenance Invoices. Reports & Analytics: Operational Reports, Financial Reports, and Business Performance Monitoring. Integrations: E-commerce, WhatsApp, GPS, Shipping Services, and other business integrations. Why Global Gates? At Global Gates, we don't just provide ready-made software. We design and develop customized software solutions based on your actual business requirements. We can help you: ",
+   "author": "",
+   "created": 1796765422.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "2d7a385681129615",
+   "score": 4,
+   "matched": [
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "מסעדה/אוכל",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/software-development/Custom-Software-Digital-Solutions",
+   "title": "Custom Software and Digital Solutions",
+   "text": "Global Gates Soft – Software Development & Digital Solutions Global Gates Soft is a software development company specializing in building innovative, scalable, and customized digital solutions that help businesses grow, improve operations, and achieve their goals. We transform ideas into powerful digital products through modern technologies, creative design, and reliable engineering. Our Services Web Development: Professional websites, web applications, and custom platforms. Mobile App Development: Android and iOS applications tailored to business needs. Custom Software Development: Tailor-made software solutions designed around your business requirements. ERP & CRM Systems: Business management, automation, accounting, and customer relationship solutions. SaaS Development: Scalable cloud-based platforms and subscription-based software. UI/UX Design: Modern, intuitive, and user-focused digital experiences. E-commerce Solutions: Complete online stores and customized e-commerce platforms. System Integration & API Development: Connecting business systems and third-party services seamlessly. Maintenance & Technical Support: Continuous improvements, optimization, and technical assistance. Why Choose Global Gates Soft? Experienced and dedicated development team. Customized solutions, not one-size-fits-all products. Clean, scalable, and maintainable code. Modern technologies and industry best practices. Commitment to quality, deadlines, and client satisfaction. End-to-end project del",
+   "author": "",
+   "created": 1796765044.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "7a14b3d2a595ce9b",
+   "score": 6,
+   "matched": [
+    "website",
+    "online store",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/book-writing/Reader-Enthusiast-40856975",
+   "title": "Reader Enthusiast 31 - 3",
+   "text": "Greetings Freelancer, Are you a passionate literary writer, a book reading enthusiast and looking for an exciting project to participate in and give the readers community your expression of literary or literal literature in narrative? You need not look any further! Authors website click link: https://christiansbooks.zohosites.com/ Our project offers the writer a unique opportunity to intrigue the readers community with a writer's perspective of a scripture versed Christology in narratives with a well-balanced blend of biblical theology and world history ideology. When able, create a conversation with our project team, and with the assistance of our Project Coordinator, you will be guided to navigate through the project task list process and write about your community reader experience. By following the project task list a simple process outlined, you will have the chance to delve into the pages of this intriguing project journey, share your thoughts, insights, perceptions and contribute within a book enthusiast reading community. If you are ready to be immersed in this literary or literal journey and showcase your analytical writing skills, we invite you to take part in this exhilarating project. Your contribution will not only be valued but also rewarded. Feel free to initiate the chat to discuss further details and get started on this exciting project journey. Respectfully, Project Coordinator Curt Klein",
+   "author": "",
+   "created": 1796759094.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "68034d56d80972a0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/keyword-research/SEO-besseres-Google-Ranking",
+   "title": "SEO für besseres Google-Ranking",
+   "text": "Ich möchte das Suchmaschinenmarketing und Ranking meiner Unternehmenswebsite mit Dienstleistungen verbessern, um mehr Besucher auf die Website zu bringen. Optimiert werden sollen alle Dienstleistungen des Unternehmens, damit diese bei relevanten Google-Suchanfragen besser sichtbar sind. Die Arbeit soll eine sinnvolle SEO-Strategie mit Keyword-Recherche, Onpage-Optimierung und konkreten Empfehlungen für Inhalte, Seitenstruktur sowie technische SEO umfassen. Als Ergebnis erwarte ich eine klare Umsetzung bzw. einen nachvollziehbaren Optimierungsplan, der die Sichtbarkeit und den organischen Traffic nachhaltig verbessert. Englisch Deutsch Spanisch",
+   "author": "",
+   "created": 1796757091.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "68a12bb8c12055ae",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/video-ads/Real-Person-UGC-Startup-Video",
+   "title": "Real-Person UGC Startup Video Ads",
+   "text": "I need authentic UGC-style video ads featuring a real person, not AI-generated video. The ads should help build brand awareness and trust for my startup while encouraging viewers to visit a website sign-up page. Please create natural, engaging content that feels credible and relatable rather than overly scripted or promotional. The final videos should be suitable for use in digital advertising and clearly guide viewers toward the website sign-up page.",
+   "author": "",
+   "created": 1796756528.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "d90aab628d2fe2b8",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/penetration-testing/Secure-Website-Audit-Production",
+   "title": "Secure Website Audit and Production Deployment",
+   "text": "Website Security Audit, Vulnerability Assessment & Production Deployment Project Overview I am looking for an experienced Web Developer / Cybersecurity Specialist to perform a comprehensive security assessment of my existing website and prepare it for real-world production deployment. The goal is to ensure that the website is secure, reliable, scalable, and ready to be accessed by real users. This project involves reviewing the existing implementation, identifying security weaknesses, addressing vulnerabilities, and deploying the website to a production environment. Scope of Work: 1. Website Security Assessment - Conduct a comprehensive security audit of the website. - Identify common web application vulnerabilities. - Assess protection against SQL Injection, XSS, CSRF, and other relevant OWASP Top 10 risks. - Review authentication and authorization mechanisms. - Evaluate password storage and account security. - Check session management and access controls. - Review API endpoints and backend security. - Identify potential data exposure and information leakage. 2. Security Improvements & Implementation - Fix identified security vulnerabilities. - Implement appropriate input validation and sanitization. - Secure authentication and authorization workflows. - Configure secure HTTP headers. - Protect sensitive information, API keys, and environment variables. - Implement appropriate rate limiting and abuse prevention. - Ensure HTTPS and secure communication. 3. Production Deployme",
+   "author": "",
+   "created": 1796755997.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "140e1c9557510427",
+   "score": 6,
+   "matched": [
+    "website",
+    "web app",
+    "web developer"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Creative-Portfolio-Website-Design-40856918",
+   "title": "Creative Portfolio Website Design",
+   "text": "I need a polished personal portfolio website that presents my work clearly to potential employers. The design should feel professional, visually engaging, and easy to navigate, with the focus on showcasing my creative projects. The portfolio should prominently feature: - Branding and graphic design - Photography, illustration, or animation Please create a responsive, modern layout with dedicated project sections that allow each piece of work to stand out through strong visuals, concise project details, and an intuitive viewing experience.",
+   "author": "",
+   "created": 1796755777.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "38446dd20ba8ca1d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Partner-for-Website-Development-Clients",
+   "title": "Partner for Website Development Clients",
+   "text": "I run a website development business and will provide you with clients who need website development services. You will work on projects for Online stores and startups, delivering quality websites based on each client’s requirements. The commission arrangement will be charged from the clients I provide. Please share your website development experience, portfolio, preferred technologies, and availability so we can discuss a long-term working partnership.",
+   "author": "",
+   "created": 1796755213.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "3be72552391ec93a",
+   "score": 5,
+   "matched": [
+    "website",
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "תיק עבודות"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/3d-design/Build-Cinematic-Solar-Website",
+   "title": "Build a Cinematic 3D Solar Website",
+   "text": "I need to rebuild tnsolarsolution.com from a static site into a modern, high-performance 3D website for TN Solar Solution, a rooftop solar company in Tamil Nadu. The experience should feel polished and engaging, inspired by leading solar brands such as Sigenergy or Tesla Energy, while clearly helping visitors understand how a solar system works. The core priority is an interactive 3D solar system experience that explains the journey from sunlight to home power. I want a realistic house and solar equipment product showcase, with visitors able to explore: - Solar panels, inverter and battery as separate parts - How sunlight becomes electricity for the home - A day-to-night view showing solar use and battery backup The site should use cinematic scroll-driven storytelling to take visitors through sunlight, panels, home power, and bill savings. It also needs sections for products, completed projects, customer testimonials, and a PM Surya Ghar subsidy calculator, along with a lead capture form and prominent WhatsApp button. Please build the site to be mobile-optimised, fast-loading, SEO-friendly, and straightforward for our internal team to update. Three.js or React Three Fiber, GSAP, Next.js, WebGL, Blender, and strong UI/UX skills are relevant; I am open to practical recommendations that best support performance and maintainability. Please include links to live 3D/WebGL websites you have built. This is required. I also need your proposed timeline and cost, with the project ready ",
+   "author": "",
+   "created": 1796754959.0,
+   "extra": "תקציב: 37500.0-75000.0 INR",
+   "kind": "post",
+   "id": "d552537d63274bdc",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-site/Shopify-Jewelry-Growth-Sales-Expert",
+   "title": "Shopify Jewelry Growth & Sales Expert",
+   "text": "# Shopify Growth Specialist – E-commerce Sales, SEO & Google Merchant Center I am looking for an experienced Shopify Growth Specialist to optimize and grow my online jewelry brand, **Ratnaura (www.ratnaura.com)**, specializing in distinctive, everyday 925 sterling silver jewelry for the Canadian market. My primary objective is to **generate consistent sales, increase qualified website traffic and improve conversion rates**, rather than simply redesign the website. ### Scope of Work **1. Shopify Store Audit & Optimization** - Conduct a comprehensive audit of the existing Shopify store (Prestige theme). - Identify and fix technical issues, missing metadata and broken links. - Optimize product pages, collections, navigation and checkout experience. - Improve website speed, mobile usability and customer experience. - Identify and address barriers to purchase. - Leverage relevant Shopify features and integrations to drive sales. **2. SEO Optimization** - Conduct keyword and competitor research for the Canadian jewelry market. - Optimize product titles, descriptions, meta titles, meta descriptions and image alt text. - Improve technical SEO, site structure and internal linking. - Optimize Google Search Console and resolve indexing issues. - Develop a strategy to improve organic search visibility. **3. Google Merchant Center** - Audit and optimize the existing Google Merchant Center setup. - Resolve product feed errors and disapprovals, if any. - Optimize product listings and attrib",
+   "author": "",
+   "created": 1796754654.0,
+   "extra": "תקציב: 30.0-250.0 CAD",
+   "kind": "post",
+   "id": "e42accd983f1e9f9",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/android-app-development/Joomla-Android-Shared-Database",
+   "title": "Joomla Android Shared Database",
+   "text": "I need a Joomla website and Android app connected to the same database for an adult-content platform. The website and app should share data reliably so content, user information, and other platform features stay synchronized across both systems. Please propose a suitable Joomla, Android, and database architecture, with a secure approach for handling adult content and user access. I need a functional initial setup for both the Joomla site and Android application, including shared database integration and clear documentation for deployment and future development.",
+   "author": "",
+   "created": 1796753564.0,
+   "extra": "תקציב: 1170.0-1171.0 USD",
+   "kind": "post",
+   "id": "01cd2a2b836abe02",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Optimize-Business-Website-Engagement",
+   "title": "Optimize Business Website Engagement",
+   "text": "I need my existing business website updated to improve engagement, visitor flow, functionality, and search visibility. The main goal is to encourage visitors to contact me or request a quote. Please improve the homepage wording and calls to action, refresh service pages with stronger search engine text, and update photos, layout, and mobile usability. The finished website should feel clear, professional, easy to navigate, and optimized to turn more visitors into enquiries. https://poolsandparadise.net/",
+   "author": "",
+   "created": 1796752826.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "5181954a1a72b1ee",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/Outdoor-Apparel-commerce-Store",
+   "title": "Outdoor Apparel E-commerce Store",
+   "text": "I need a polished e-commerce website to sell my own outdoor clothing brand to serious athletes and adventure enthusiasts. The store should present the brand professionally and make it easy to browse, select, and purchase products across these initial collections: - Hiking and camping clothing - Winter and snow clothing - Sports and fitness clothing I need a responsive, user-friendly shopping experience with clear product categories, product pages, sizing and variant options, shopping cart, and secure checkout. The finished site should work smoothly on desktop and mobile while reflecting a strong, high-performance outdoor brand identity.",
+   "author": "",
+   "created": 1796752651.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "5654ecfe68865023",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/Drive-Donations-Through-Digital",
+   "title": "Drive Donations Through Digital Marketing",
+   "text": "We are looking for a performance-oriented digital marketing agency or independent professional to partner with us in strengthening our online fundraising initiatives and increasing individual donations through our website's dedicated donation portal. Since 2018, our organisation has primarily been raising funds through direct, field-based donations and community outreach initiatives. Over the years, we have undertaken various healthcare, education, community welfare and social development activities. We are now looking to scale up our initiatives, expand our geographical reach, attract a wider donor base and establish a more sustainable digital fundraising model. As part of this transition, we are exploring digital fundraising opportunities through established Indian crowdfunding platforms such as Milaap, Ketto, ImpactGuru and Give.do, alongside strengthening our own website's donation portal. We are looking for a coordinated digital fundraising strategy covering social media advertising (particularly Facebook and Instagram), email marketing, influencer collaborations, community outreach, crowdfunding campaign management and website donation conversion optimisation. The focus should be on attracting qualified supporters, converting them into actual donors, improving the donation journey and encouraging repeat contributions. We expect the marketing partner to develop and manage campaigns, implement appropriate tracking mechanisms such as Meta Pixel, conversion events, UTM para",
+   "author": "",
+   "created": 1796752113.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "0cd2c0bfdac4e91f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sales-management/Software-Sales-Closer",
+   "title": "B2B AI Software Sales Closer",
+   "text": "B2B High-Ticket Sales Closer – AI, Automation & Custom Software (Commission Only) About UNNEEL Works UNNEEL Works is an AI consultancy and technology company serving businesses in the US and UK. We provide AI-powered solutions, business automation, custom software, web applications, CRM systems, SaaS solutions and intelligent workflow automation. We already have our service offerings, technical team, CRM, website, sales materials and project delivery capabilities in place. What we need now is a strong salesperson who can turn these capabilities into paying clients. The Opportunity We are looking for an experienced B2B sales closer who can take ownership of the sales process, communicate with business decision-makers, understand their requirements, present relevant solutions, negotiate and close deals. Our target market is the US and UK, with a focus on businesses that need technology solutions to improve operations, reduce manual work, automate processes or build digital products. The market includes high-value technology projects, with potential opportunities in the $60,000–$100,000 range. These are target deal opportunities, not guaranteed contracts. Your Responsibilities * Identify and engage potential business clients. * Conduct B2B sales conversations with founders, CEOs, owners and decision-makers. * Understand client problems and identify suitable UNNEEL solutions. * Present services and communicate business value. * Handle objections, negotiations and follow-ups. * Ma",
+   "author": "",
+   "created": 1796751917.0,
+   "extra": "תקציב: 600.0-601.0 INR",
+   "kind": "post",
+   "id": "14bb37d58b8f901c",
+   "score": 7,
+   "matched": [
+    "website",
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Shopify-Store-Redesign-for-Increased",
+   "title": "Shopify Store Redesign for Increased Sales",
+   "text": "I'm looking for an experienced Shopify developer to remodel my existing website. The goal is to increase sales. Key areas to focus on include: Home Page: Create a visually appealing and engaging layout that encourages visitors to explore and shop. Product Pages: Redesign to showcase products clearly and attractively, with an emphasis on driving conversions. Checkout and Cart Pages: Streamline these pages for a smoother, more intuitive shopping experience, reducing cart abandonment. Ideal Skills and Experience: - Proven experience in Shopify store design and redesign - Strong understanding of e-commerce best practices - Ability to create user-friendly, conversion-focused layouts - Experience with modern design trends and tools - Excellent attention to detail Please include examples of previous work in your bids.",
+   "author": "",
+   "created": 1796750677.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "b0ed623c2b0b773d",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/blog-writing/European-Lifestyle-Content-Writers",
+   "title": "European Lifestyle Content Writers",
+   "text": "I need engaging website or blog articles for readers across Europe, focused on lifestyle, health, or entertainment topics. The writing should be clear, relevant, and appealing to a broad European audience while reflecting an understanding of regional interests and cultural differences. Please provide polished, original articles that are ready for publication.",
+   "author": "",
+   "created": 1796750023.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "88ccaaa7b90229f8",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-scraping/Scrape-Local-Electrical-Inspectors",
+   "title": "Scrape Local Electrical Inspectors",
+   "text": "I need a directory of electrical inspection businesses collected for one specific city or town. For each business, capture the business name, address, phone number, and website. Please deliver the completed, organized list in an Excel spreadsheet.",
+   "author": "",
+   "created": 1796750012.0,
+   "extra": "תקציב: 8.0-15.0 AUD",
+   "kind": "post",
+   "id": "8f49d282dbcfc208",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/legal-research/Build-Immigration-Firm-Wikidata-Profile",
+   "title": "Build Immigration Firm Wikidata Profile",
+   "text": "I need structured, well-sourced information added to Wikidata for my immigration law firm, with a focus on our lawyers and services. IMPORTANT: To be considered for this job, please share your actual Wikidata username, links to previous entries and examples of company entries that have remained live for at least six months. Please create or enhance the relevant Wikidata items to include: - Lawyer names, roles, and professional profiles - Immigration service types and countries served - Office locations, contact details, and official website links Wikidata Specialist Required – Immigration Law Firm Global Immigration Partners (GIP) is seeking an experienced Wikidata specialist to establish and maintain accurate, well-referenced entity records for our organisation and eligible key personnel. Scope of work: Audit our existing Wikidata presence. Assess eligibility under Wikidata's notability requirements. Create or enhance the Wikidata entry for Global Immigration Partners, where eligible. Create entries for qualifying attorneys and key personnel. Establish accurate relationships between the organisation, personnel and relevant entities. Include appropriate information about our immigration law practice, including E-2 and EB-5 visa services, where supported by sources and suitable Wikidata properties. Add reliable references and relevant external identifiers. Ensure compliance with Wikidata policies, including paid editing disclosure. Monitor entries for 90 days following creatio",
+   "author": "",
+   "created": 1796749957.0,
+   "extra": "תקציב: 20.0-300.0 USD",
+   "kind": "post",
+   "id": "02cbb503488e7712",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Consulting-Website-Logo-Design-40856788",
+   "title": "Consulting Website and Logo Design",
+   "text": "I need a clean, informative 4-page website to present my professional consulting or agency business and services. The website should include Home, About, Services, and Contact pages, with clear content structure and a professional, trustworthy design. I also need a logo designed to match the website branding. The final deliverable should be a responsive, ready-to-launch website along with the logo files. I need the project completed within 4 days. Budget is 100 USD",
+   "author": "",
+   "created": 1796749799.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "35a5a6c354e7f7cb",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/user-experience-research/Malay-Course-Tester-Needed",
+   "title": "Malay Course Tester Needed",
+   "text": "# Project: Malay Language Course Tester & Reviewer I'm looking for someone enthusiastic, with some free time and a good understanding of English, to help me test my newly launched online Malay language course and purchasing platform. The course is available at a very affordable price of approximately RM10 (USD $2–$3). ## What You'll Need to Do **1. Purchase the Course** Purchase my course directly through my website. The total payment should be approximately USD $2–$3. **2. Test the Payment Process** Go through the checkout process and verify whether everything works correctly. My website supports Stripe, so you can use a Visa or Mastercard debit/credit card. **3. Explore the Course Portal** After purchasing, access your course account and explore the learning platform. Please check: - Whether you can successfully access the course. - Whether the video lessons play properly. - Whether the learning materials are accessible. - Whether the course portal is easy to navigate. - Whether you encounter any technical issues. **4. Test the Learning Experience** You do NOT need to watch every video or complete the entire course. I don't expect you to spend five hours going through every lesson and learning material. Instead, I'd like you to explore a few lessons (for example, Lesson 1, Lesson 2 or Lesson 3) and evaluate the learning experience. I'm particularly interested in knowing: - Can you understand the explanations? - Is the teaching clear and beginner-friendly? - Can you actually",
+   "author": "",
+   "created": 1796749779.0,
+   "extra": "תקציב: 10.0-12.0 USD",
+   "kind": "post",
+   "id": "8aca6d737ce775e8",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/woocommerce/Premium-WooCommerce-Boutique-Shopping",
+   "title": "Premium WooCommerce Boutique Shopping Page",
+   "text": "Project: Create a Premium Shopping Page for NOW (No Ordinary Women) We are looking for an experienced WordPress / WooCommerce developer to create a dedicated, premium-looking shopping page for our brand, NOW (No Ordinary Women). Our existing website: nordinarywomen.com Our website is already built on WordPress and WooCommerce. We want to create a separate, curated shopping page featuring selected products that are currently not listed on our main website. Scope of Work: 1. Design a premium, visually appealing shopping page that matches our brand identity. 2. Showcase selected products with high-quality images, descriptions and pricing. 3. Include product variations such as sizes and colours, wherever applicable. 4. Enable customers to select products and add them to their shopping cart. 5. Integrate our existing payment gateway for seamless online payments. 6. Set up the complete checkout process, including customer details, shipping address and order confirmation. 7. Ensure the page is fully mobile-friendly and optimised for Instagram traffic. 8. Create a dedicated URL that we can link directly to our Instagram bio. 9. Ensure orders are captured and managed through our existing WooCommerce dashboard. Important: * This should be a dedicated shopping page, separate from our regular website catalogue. * We want a premium boutique-style shopping experience, not a basic product listing page. * We prefer to use our existing WordPress and WooCommerce infrastructure rather than buil",
+   "author": "",
+   "created": 1796749118.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "113c1292a820ce9d",
+   "score": 6,
+   "matched": [
+    "website",
+    "wordpress",
+    "woocommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Online-Store-Website-Development-40856770",
+   "title": "Online Store Website Development",
+   "text": "I need a new website built to sell products online. The site should be easy for customers to browse, search for products, add items to a cart, and complete purchases securely. Please create a professional, mobile-friendly ecommerce website with a clear layout and straightforward product management. I would also like guidance on the best platform and setup for ongoing updates.",
+   "author": "",
+   "created": 1796748873.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "89a79558d3a0ed59",
+   "score": 8,
+   "matched": [
+    "need a new website",
+    "website",
+    "online store",
+    "ecommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/css/Finish-Partially-Built-Business-Website",
+   "title": "Finish Partially Built Business Website on Wix",
+   "text": "I have a website partially built on Wix and need an experienced freelancer to complete it. The work includes adding all of my services, a professional bio, a portfolio section, and a previous work section, along with making sure the site is accessible via a live link and presents my business well enough to support a funding application. The foundation is already in place, so the freelancer will need to build on the existing Wix site. I am looking for someone experienced with Wix who can finish the site by the end of the week.",
+   "author": "",
+   "created": 1796748714.0,
+   "extra": "תקציב: 125.0-250.0 USD",
+   "kind": "post",
+   "id": "d17b5884d508de9f",
+   "score": 5,
+   "matched": [
+    "website",
+    "wix"
+   ],
+   "categories": [
+    "וויקס/סקוורספייס",
+    "אתר תדמית לעסק",
+    "תיק עבודות"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads-40856735",
+   "title": "Scrape Healthcare Executive Leads -- 3",
+   "text": "I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-sized companies in the Healthcare and medical industry. Please provide clean, accurate, and well-organized lead data suitable for outreach. The final deliverable should include each contact’s full name, job title, company name, company website, LinkedIn profile where available, business email, phone number where available, and company location. Accuracy is important. Please verify that each lead is currently associated with the listed mid-sized Healthcare and medical company and holds a senior decision-making role.",
+   "author": "",
+   "created": 1796747214.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "9dbc1c037f8fa689",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/css/Drone-Services-Showcase-Website",
+   "title": "Drone Services Showcase Website",
+   "text": "I'm seeking a skilled web developer to create a website dedicated to showcasing our drone services. The primary goal of this site is to display our past drone projects and videos in a detailed and engaging manner. Key Requirements: - Separate project pages with details for each job - Services to include: - Real estate photos and videos solar inspection roof inspection water intrusion inspection insurance private investigator lost pets - Construction and property inspections - Events, marketing, and promotional videos Ideal Skills and Experience: - Proficiency in website development - Experience in creating visually appealing project showcase pages - Knowledge of SEO and digital marketing to attract potential clients - Strong portfolio in similar projects Please provide examples of previous work. Looking forward to your bids!",
+   "author": "",
+   "created": 1796746795.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "a7db68c4968d2596",
+   "score": 7,
+   "matched": [
+    "create a website",
+    "website",
+    "web developer"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-writing/Blog-Commenting-for-Brand-Awareness",
+   "title": "Blog Commenting for Brand Awareness",
+   "text": "I need help with simple off-page SEO through genuine blog commenting to build awareness for my brand. You will find suitable popular general-interest blogs and websites, then copy and paste the provided comments, keywords, and links while following my instructions carefully. Comments must be helpful and informative, relevant to the discussion, and posted accurately without spammy or generic wording. Please maintain an Excel or Google Sheet report of all completed submissions, including the website or blog URL, comment status, and any relevant notes. The work must be completed on time and should only include genuine, relevant placements.",
+   "author": "",
+   "created": 1796746685.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "7ad63cabd29c6d97",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads",
+   "title": "Scrape Healthcare Executive Leads -- 2",
+   "text": "I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-sized companies in the Healthcare and medical industry. Please provide clean, accurate, and well-organized lead data suitable for outreach. The final deliverable should include each contact’s full name, job title, company name, company website, LinkedIn profile where available, business email, phone number where available, and company location. Accuracy is important. Please verify that each lead is currently associated with the listed mid-sized Healthcare and medical company and holds a senior decision-making role.",
+   "author": "",
+   "created": 1796746292.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "0125f9c1d67aff54",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Pest-Control-Website-Design",
+   "title": "Pest Control Website Design",
+   "text": "I'm looking for a skilled web developer to create a comprehensive pest control website. The site should facilitate visitors to request a free quote, book our pest control services, or directly call our business. Key Features: - Display our home pest control services - Allow customers to request custom quotes Ideal Skills and Experience: - Proficiency in web development and design - Experience in creating service-based websites - Knowledge of user experience (UX) principles to ensure easy navigation and accessibility Please include examples of your previous work in your bids.",
+   "author": "",
+   "created": 1796746194.0,
+   "extra": "תקציב: 30.0-250.0 AUD",
+   "kind": "post",
+   "id": "c36f5b2491c0318a",
+   "score": 5,
+   "matched": [
+    "website",
+    "web developer"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Amazon-listing-images-with-real",
+   "title": "Amazon listing images with real model - neck pillow (EU studio)",
+   "text": "I'm launching an ergonomic neck pillow (butterfly shape) under my brand WachWunder on Amazon.de in January 2027. The pillow comes in a custom gift box with a laundry bag. Stock arrives mid-January; I will ship a sample to your studio (EU preferred). What I need, real photography with a real model, no AI or stock compositing: 1. Main image on white (Amazon compliant) 2. Lifestyle in bed with a model: side sleeping and back sleeping, showing the neck support 3. One image explaining the butterfly shape and its benefit at a glance 4. Unboxing: box, pillow and laundry bag 5. Infographics (material, size/height, care), German texts provided by me 6. Optional: A+ content, please quote separately Requirements: - Unlimited usage rights (Amazon, website, social media, ads) including a signed model release - I want to receive all photos taken during the shoot (all usable takes, edited or unedited), with the same rights. Please state if this costs extra. - Please include in your bid: total price split into shoot/model/design/A+, revisions, delivery time after product arrival, studio location, and 2-3 examples of real model lifestyle shoots you've done (ideally bedding/pillows). Bids without real examples of model shoots will not be considered.",
+   "author": "",
+   "created": 1796744645.0,
+   "extra": "תקציב: 500.0-1000.0 EUR",
+   "kind": "post",
+   "id": "79681fe2ce841a16",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/commerce-website-Dynamic-Spare-Parts",
+   "title": "E commerce website & Dynamic Spare-Parts Catalogue Website",
+   "text": "I’m building an E-commerce website and a web-based catalogue to showcase more than 2,000 machine parts spread across roughly 20 themed catalogues. It will have features of B2B and B2C website. B2B- Each product must display multiple images, a short description, and—most importantly—an “Add to Cart” button where customers can type the exact quantity they need. Searching must feel effortless, so I only want a single search bar that recognises either the product name or its part number. New arrivals will live in their own dedicated “New Arrivals” catalogue page so clients can spot and order them immediately. Once a buyer finishes adding items, they should see a concise cart-review page, confirm their choices, and submit. At checkout they will enter just three fields—name, phone number, and company name—nothing more. As soon as they confirm, the system should automatically generate a clean PDF summary of the order and push it to me by WhatsApp, email, and to an admin dashboard. Core deliverables • Responsive mobile-first catalogue able to handle 2,000+ items • Product pages with multi-image support and quantity-enabled Add to Cart • Full-text search by name or part number (typo-tolerant) • Separate “New Arrivals” page auto-connected to the cart • B2B checkout with only 3 fields: name, phone, company • B2B On confirmation, auto-generate a clean PDF order summary (logo, order number, date, itemised list) and send it to WhatsApp, email, and an admin dashboard, with retry logic and f",
+   "author": "",
+   "created": 1796744164.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "9eb3bed5c7de7ec8",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/advertising/Build-Planos-Advertising-Partnership",
+   "title": "Help build e-Planos.com Advertising/Partnership Program",
+   "text": "I'm looking for a Digital Advertising and Business Partnership Specialist who can help me develop and implement the commercial advertising program for e-Planos.com. List of what we need: 1. Advertising Strategy: Develop a business model for selling advertising space to companies in the United States and the Dominican Republic. 2. Advertising Packages: Establish pricing structures for banner ads, featured businesses, sponsored listings, promotional campaigns, and other advertising opportunities. 3. Partner Acquisition: Identify potential businesses and industries that would benefit from advertising on e-Planos.com. 4. Media Kit: Create a professional presentation showcasing the platform, its audience, monthly traffic, advertising opportunities, and partnership benefits. 5. Website Integration: Recommend how advertising spaces, partner profiles, banners, and sponsored content should be incorporated into the existing website. 6. Revenue Model: Develop a pricing and revenue strategy that allows e-Planos.com to generate recurring income from advertisers and commercial partners. 7. International Market Strategy: Develop an approach for attracting advertisers from both the U.S. and Dominican Republic, including appropriate pricing considerations for each market. The platform only has a little over 4 months public and it has a rate of over 500 views a month for 4 consecutive months. Let me know if you need any more information about statistics behind the scene to better pitch your po",
+   "author": "",
+   "created": 1796743783.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "3e75af151ac9eb33",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Portfolio-WordPress-Site-for-Digital-40856640",
+   "title": "Portfolio WordPress Site for Digital Products - 08/12/2026 10:17 EST",
+   "text": "I'm seeking an experienced WordPress developer to create a portfolio site for selling digital products. Here's what I need: - A professional, visually appealing portfolio site tailored for showcasing and selling digital products - Integration of features enabling the sale of downloadable files - Strong emphasis on secure, high-performing, and user-friendly design Skills Needed: - WordPress Development - E-commerce Integration - Responsive Design - Plugin Integration - Performance Optimization Please share your relevant portfolio and experience in your proposal. Looking forward to creating an outstanding website together.",
+   "author": "",
+   "created": 1796743697.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "3d579dfa8a47d505",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "wordpress"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס",
+    "תיק עבודות"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/consulting/Expert-Migration-Assistance-Needed",
+   "title": "Expert Migration Assistance Needed",
+   "text": "I currently host approximately 10 separate accounts on ScalaHosting using SPanel. I have purchased a Hostinger Unlimited Web Hosting plan with hPanel and need an experienced hosting administrator to migrate my websites safely. I do NOT want to perform the migration myself. Scope of work Audit all existing SPanel accounts and identify every website, domain and subdomain. Prepare complete backups before migration. Migrate all website files, folders and databases to Hostinger. Reconfigure PHP versions, database connections, permissions and application settings. Migrate email accounts and existing mailbox messages wherever technically possible. Recreate DNS records, cron jobs and other necessary configurations. Configure SSL certificates. Test every website on Hostinger before switching DNS. Coordinate DNS changes to minimise downtime. Verify all websites, forms, databases and email sending/receiving after migration. Provide a final inventory and handover report. Important requirements Source hosting: ScalaHosting SPanel. Destination hosting: Hostinger hPanel. Approximately 10 separate SPanel accounts. Some accounts contain multiple domains or subdomains. The destination hosting plan is already purchased. The existing hosting must remain active until migration and testing are complete. Freelancer qualifications You MUST have: Previous experience with ScalaHosting SPanel or equivalent non-cPanel hosting migrations. Strong Linux server administration skills. Experience with DirectA",
+   "author": "",
+   "created": 1796741775.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "4af2efa5180f0586",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sales-management/Freelance-Website-Sales-Partner-Needed",
+   "title": "Freelance Website Sales Partner Needed",
+   "text": "HRZ NEXORA ( OPC ) PVT. LTD. Hiring: Freelance Sales & Business Development Partner Work Type: Remote / Freelance Compensation: 40% Commission Per Successful Project Location: Work From Anywhere Experience: Freshers with strong sales skills and experienced professionals can apply. About HRZ Nexora HRZ Nexora is a digital solutions company working in website development, SaaS products and digital solutions. We are looking for a motivated Freelance Sales & Business Development Partner who can independently find potential clients, communicate with business owners and close website development projects. Key Responsibilities - Find businesses and entrepreneurs who need professional websites. - Generate qualified leads through networking, social media and other channels. - Contact business owners and understand their requirements. - Present HRZ Nexora's services, portfolio and pricing. - Handle client communication, follow-ups and negotiations. - Convert interested prospects into confirmed paying clients. - Coordinate with the HRZ Nexora development team after closing a deal. Commission Structure Earn 40% commission on every successfully closed and paid website development project. Example: Project Value| Your Commission ₹2,999| ₹1,200 ₹4,999| ₹2,000 ₹7,999| ₹3,200 ₹10,000| ₹4,000 Commission is calculated on the development fee actually received by HRZ Nexora, excluding domain, hosting, taxes, refunds and other pass-through expenses. There is no fixed salary. Earnings depend on suc",
+   "author": "",
+   "created": 1796740590.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "a51c50fddb1753da",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "תיק עבודות",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Squarespace-Redesign-for-More-Leads",
+   "title": "Squarespace Redesign for More Leads",
+   "text": "I need my Squarespace website redesigned to generate more customer enquiries or sales. The refreshed site should look professional, be easy to navigate, and guide visitors toward taking action. Please focus on the key conversion areas: - A clear contact or quote request form that sends each request to my email - Online booking or appointment scheduling - Product or service pages with strong call-to-action buttons The finished website should provide a smooth visitor journey and make it simple for potential customers to contact me, book, or enquire. The current website design is good but our propositions and services have become more structured since inception. We want to build on our work and abilities and create clear sections that connect with our clients thinking. We will be providing a full brief, access to brand elements, data and case studies to guide the build",
+   "author": "",
+   "created": 1796739266.0,
+   "extra": "תקציב: 250.0-750.0 GBP",
+   "kind": "post",
+   "id": "861f16d37c533216",
+   "score": 7,
+   "matched": [
+    "website redesign",
+    "website",
+    "squarespace"
+   ],
+   "categories": [
+    "וויקס/סקוורספייס",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-marketing/Commerce-Website-Launch-SEO-expert-40856552",
+   "title": "E-Commerce Website Launch, SEO expert & Marketing Guru - 08/12/2026 09:12 EST",
+   "text": "We have created a Weight Loss, Wellness and Longevity E-Commerce Website FitByShot.com. We are now looking for a company or companies to run and assist with the successful launch and marketing to drive potential customers to our Website and across all areas of online visibility for customers to purchase our solutions. Our ideal candidate company should be willing and able to present their core strengths and experience in what has been done in the past and how you would be successful in taking on the online success of our online launch and achieving our unfair share of the business. We are interested in your detailed and specific strategy for the FitByShot website visibility with an initial launch campaign and getting as many candidates as possible to view our website, purchase and try our product. We have a unique product in that everything we deliver is available in convienant to use multi-use auto inject pens. To be considered please detail your plan to ensure our success and then once launched what your plan would be for ongoing success and continuing to be relevant online. The benefit to any candidate we engage with will be that we are starting from ground zero so how your complete program works will be very easy to measure because we are starting from zero. Success will be exciting to measure and we are very willing to share in the successful launch with a payment program which has revenue share. Please submit a detailed program from start to ongoing growth to be conside",
+   "author": "",
+   "created": 1796739130.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "9f4f0abd5460866e",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Real-Estate-Listings-Website-40856538",
+   "title": "Real Estate Listings Website",
+   "text": "I need a real estate website where visitors can browse property listings with photos and detailed information, book property viewings or appointments, and send enquiries about individual properties. The site should be easy to navigate, professional in appearance, and designed to support online property discovery and lead generation. Please ensure the listings, booking process, and enquiry functionality work smoothly across desktop and mobile devices.",
+   "author": "",
+   "created": 1796738571.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "df9e75c015ee8c85",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-collection/Scrape-Healthcare-Executive-Leads",
+   "title": "Scrape Healthcare Executive Leads",
+   "text": "I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-sized companies in the Healthcare and medical industry. Please provide clean, accurate, and well-organized lead data suitable for outreach. The final deliverable should include each contact’s full name, job title, company name, company website, LinkedIn profile where available, business email, phone number where available, and company location. Accuracy is important. Please verify that each lead is currently associated with the listed mid-sized Healthcare and medical company and holds a senior decision-making role.",
+   "author": "",
+   "created": 1796737874.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "d42927e819970453",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-scraping/Scrape-Targeted-Job-Title-Leads",
+   "title": "Scrape Targeted Job Title Leads",
+   "text": "Hi, I am looking for an experienced scraping & Excel specialist to build a clean, verified lead list of Belgian contractors and moving companies in Oost-Vlaanderen. Please read the full specification below carefully before replying. - Budget: €50 FIXED PRICE for the entire project (Step 1 sample + Step 2 final delivery). Do not apply if you cannot deliver 100% of the requirements at this fixed price. - Quality requirement: I will audit 20 random rows. At least 90% must be accurate, otherwise the list must be redone. - Before starting, reply ONLY with: 1. Your exact delivery deadline (for the 20-row sample and the full list). 2. Confirmation that you accept the €50 fixed price and all rules below. 3. Any questions if something is unclear. --- PROJECT: Master lead list of busy Belgian contractors & movers (Google Maps + website check) - VERSION 5 GOAL A clean list of busy small businesses in Oost-Vlaanderen who are good candidates for automation (fast replies to incoming requests) and/or a new website. Research only. Do NOT contact anyone. Apply every rule EXACTLY as written. If something is unclear, ask first. 1. NICHES (search in Dutch) - Interior painters: binnenschilder, schilder, schilderwerken (Do NOT include stukadoor, pleisterwerken, gyproc, plafonds or droogbouw) - Floors: vloerenlegger, parket leggen, vinyl vloer, laminaat plaatsen (Do NOT include tegelzetter or tegelwerken unless they primarily do parket/laminaat/vinyl) - Moving companies: verhuisbedrijf, verhuisfirm",
+   "author": "",
+   "created": 1796737380.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "2379f67d532b17cc",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/training/Canadian-SEO-Training-Growth-Expert",
+   "title": "Canadian SEO Training and Growth Expert",
+   "text": "SEO Expert Required – Google Business Profile, Website SEO & Team Training We are looking for an experienced SEO professional to improve our Google Business Profile rankings, website visibility, organic traffic and local lead generation. Our objective is to establish a sustainable, long-term SEO infrastructure rather than remain permanently dependent on external service providers. Scope of Work 1. Google Business Profile & Local SEO - Complete Google Business Profile audit and optimization. - Improve Google Maps rankings and local search visibility. - Local keyword research and competitor analysis. - Business citations and directory listings. - Google reviews, posts and service optimization. - Develop strategies to outperform local competitors. 2. Website SEO - Comprehensive website and technical SEO audit. - On-page and off-page SEO optimization. - Keyword research specific to Canadian immigration services. - Meta titles, descriptions and content optimization. - High-quality backlink building. - Website speed and mobile optimization. - Google Search Console and Google Analytics integration. 3. Mandatory Video Recordings & Knowledge Transfer - Provide detailed screen recordings with voice explanations of the various SEO activities being performed on our actual website and Google Business Profile. - Explain what is being done, why it is necessary and how our internal team can replicate the process. - Organize recordings in Google Drive according to categories. - Provide daily,",
+   "author": "",
+   "created": 1796736582.0,
+   "extra": "תקציב: 30.0-250.0 CAD",
+   "kind": "post",
+   "id": "cfc55755366e18ce",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/elementor/Ongoing-Elementor-developer-build-pages",
+   "title": "Ongoing Elementor developer: build 8 pages for a client site from supplied designs",
+   "text": "We're a small digital agency looking for a reliable WordPress/Elementor developer to work with on an ongoing basis. This first project is a site for one of our clients, a London man-and-van, removals and home services business. Every page's design, wording, prices, photos and logos are supplied: this is building to our design, not designing from scratch. Full brief attached. One job, paid in milestones: Milestone 1 (live within 48 hours of award): - Build the client's same-day landing page in Elementor to match our preview exactly - Terms and Privacy pages from supplied text - Google Analytics 4 with click events on WhatsApp and Call buttons - UK cookie consent banner with Google Consent Mode v2 (free plugin) - A few Rank Math settings Milestone 2: - Homepage (hero with owner photo and intro, service cards, reviews, Meet the owner section), Man and Van, Removals (5-field quote form), Home Services, Blocked Drains, About, Areas and Contact pages, built in Elementor to match our designs - FAQs and Google reviews on each service page - Site-wide header, menu, footer and mobile contact bar Rules: normal Elementor widgets (no pasted HTML), free plugins only, images in the media library, mobile-first, fast. Each milestone is paid when it's complete and checked. Future work: we have more coming, including a booking system with Stripe for this client, local area pages, and other client projects. The developer who delivers this one well, on time and to the design gets first refusal. I",
+   "author": "",
+   "created": 1796761514.0,
+   "extra": "תקציב: 20.0-250.0 GBP",
+   "kind": "post",
+   "id": "ac2676830a912446",
+   "score": 5,
+   "matched": [
+    "landing page",
+    "wordpress"
+   ],
+   "categories": [
+    "דף נחיתה",
+    "וורדפרס",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-integration/Build-Two-Websites-With-Zoho",
+   "title": "Build Two Websites With Zoho Integration - Freelance Developer – WordPress to Rust (or Equivalent) Migration and Webhook Integration",
+   "text": "UK-based organisation seeks a freelance developer to move two live WordPress websites to Rust or equivalent, self-hosted on infrastructure we control. The work • Build our two finished HTML designs on the new platform • Migrate all WordPress content, keeping URLs and SEO • Rebuild our webhook system so every integration works as it does today, including the Zoho integration that supplies page data, attachments and some forms • Set up self-hosting with backups and monitoring, plus a simple way for staff to edit content • Test on staging, launch with no downtime, and hand over documentation All code lives in our GitHub repository. You'll need • Production experience in Rust or equivalent • Webhook and API development • Experience migrating sites off WordPress • Linux, Docker and self-hosting • Git and GitHub Nice to have: Zoho, a self-hosted headless CMS, WCAG 2.2 AA, CI/CD. To apply Both websites must be live by 14 Dec 2026. Apply as soon as possible with examples of your work, your proposed stack, your day rate or fixed price, and confirmation that you can deliver by that date.",
+   "author": "",
+   "created": 1796740485.0,
+   "extra": "תקציב: 3000.0-5000.0 GBP",
+   "kind": "post",
+   "id": "0630da046019ba78",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/WordPress-Image-Link-Cleanup",
+   "title": "WordPress Image and Link Cleanup",
+   "text": "I need 130 images used across our WordPress blog posts resized to dimensions I will share with the selected freelancer. The images must remain sharp, visually clean, and optimized for fast web loading. I also need the links on banners, images, and one text link reviewed and corrected using a list or spreadsheet I will provide. Please ensure each link points to the correct destination and flag anything broken or unclear rather than making assumptions. Deliverables: - 130 resized, web-optimized images - Corrected banner, image, and text links in WordPress - A short report showing every link updated in a before → after format Please include your price, estimated delivery time, examples of similar image optimization or WordPress link cleanup work, and your WordPress experience. Generic proposals that do not address these tasks will not be considered.",
+   "author": "",
+   "created": 1796743437.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "bbc1695aaf2ce93f",
+   "score": 4,
+   "matched": [
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/affiliate-marketing/Referral-partner-wanted-Shopify",
+   "title": "Referral partner wanted: Shopify retention app, 25% for 6 months",
+   "text": "Referral partner wanted: Shopify retention app, 25% for 6 months Deepread (https://apps.shopify.com/deepread) is a Shopify retention and recommendation app. It costs $199/mo with a 30-day free trial. I'm bootstrapped, so I'm looking for referral partners (agencies, freelancers, consultants, creators) who work with Shopify stores and think Deepread fits some of them. The offer: - 25% of what each store you refer pays, about $50 of the $199 a month, for 6 months of paid billing while the app stays installed. - Nothing for installs or the free trial. Your first payout comes after the store's first paid month. - I pay through Freelancer.com milestones each month after that month's charge posts. How credit works: send me the store's myshopify.com domain, or have the store mention your name. I check the Shopify Partner Dashboard. The first partner I'm told about gets credit. Rules: real stores only (no test stores, self-referrals or fake installs). Nothing is offered to merchants for reviews. Be honest about the app. To apply, reply with a line about who you work with and how you'd introduce Deepread. Happy to answer questions or do a demo. Sarang Nanavati, Deepread",
+   "author": "",
+   "created": 1796758418.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "55b8cc0238489285",
+   "score": 6,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/affiliate-marketing/TikTok-Shop-Organic-Growth-Manager",
+   "title": "TikTok Shop Organic Growth Manager",
+   "text": "We are an established U.S.-based e-commerce company seeking an experienced TikTok Shop manager to grow our consumer retail brand through organic content, affiliate marketing and creator partnerships. We already have products, inventory and fulfillment capabilities. We are not looking for product sourcing, paid advertising or dropshipping services. Our primary objective is to generate consistent organic sales through TikTok Shop by partnering with qualified content creators who receive complimentary product samples and earn commissions on sales. Responsibilities: * Fully manage and optimize our TikTok Shop account. * Identify five existing products each month with the strongest organic sales potential. * Optimize product listings, titles, descriptions, images and keywords. * Research and recruit qualified TikTok affiliate creators. * Send targeted collaboration invitations daily. * Evaluate creators based on historical sales, content quality and sample fulfillment rates. * Manage complimentary sample requests within an approved budget. * Communicate with creators and follow up to ensure content is published. * Establish long-term relationships with successful affiliates. * Obtain permission to repurpose creator-generated content. * Publish approved UGC videos on our branded TikTok account. * Maintain and improve our TikTok Shop reputation and account health. * Monitor competitors, organic trends and successful content strategies. * Optimize affiliate commissions based on produ",
+   "author": "",
+   "created": 1796756546.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "3e833d97a5841f02",
+   "score": 4,
+   "matched": [
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ecommerce/Build-Profitable-Dropshipping-Business",
+   "title": "Build a Profitable Dropshipping Business",
+   "text": "I want to create and run a dropshipping business that can generate a minimum of $12k profit per month. I am open to Shopify or another suitable ecommerce approach, as long as it offers the strongest path to sustainable profitability. I am also flexible on product category, sales strategy, and my level of involvement. You can recommend the products, store model, marketing channels, automation, and operating process that you believe can realistically support this monthly profit target. The work should cover setting up the business model, sourcing viable products and suppliers, building the online store, configuring payments and fulfilment, and creating a practical customer acquisition strategy. Please focus on a scalable, data-driven approach rather than generic store setup.",
+   "author": "",
+   "created": 1796755411.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "6d971c53b8afd1c1",
+   "score": 8,
+   "matched": [
+    "online store",
+    "ecommerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/UAE-Shopify-Sales-Growth-Partner",
+   "title": "UAE Shopify Sales Growth Partner",
+   "text": "Title: Shopify Sales Partner for UAE Fashion & Home Store (Pay Per Order, Long Term) Description: We are Manaal Traders (manaaltraders.com), a UAE Shopify store selling fashion, home décor, bakhoor burners and car/home gadgets, with free home delivery across the UAE. The store, products, payments and fulfilment are live. We need a partner who brings paid orders. Your role Bring orders through organic social, influencers, SEO, WhatsApp/email, or your own audience and channels Suggest improvements to product pages and offers Share a short weekly report How you earn (profit share) USD 2 for every paid, delivered order you generate (40% of our net profit) USD 2.50 per order on every order above 150 in a month First milestone: USD 30, released when you reach your first 15 delivered orders After that, one milestone every month = your orders × rate Refunded or cancelled orders are not counted No fixed fee, and we do not fund ad spend. Any ads you run are at your own cost Tracking You get a unique discount code and UTM links. We share the Shopify order report every month. Target: 5+ orders per day within 60 days. Long term for the right person, and USA launch is planned. To apply, tell us Stores you have grown, with numbers Your 30-day plan UAE/GCC experience, if any Prepaid orders only (no COD). Copy-paste bids will be ignored. Budget: Fixed price, USD 30. Skills: Shopify, Digital Marketing, Social Media Marketing, eCommerce, Sales",
+   "author": "",
+   "created": 1796198292.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "31abdb32bc91e658",
+   "score": 5,
+   "matched": [
+    "ecommerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/fashion-design/Fashion-commerce-Launch-Manager-Needed",
+   "title": "Fashion E-commerce Launch Manager Needed",
+   "text": "Looking for a Long-Term Fashion & E-commerce Business Manager — Starting From Zero I am preparing to start a new fashion business and have not launched it yet. I’m looking for a trustworthy, proactive manager to work closely with me from the beginning and help turn my vision into a real business. My plan is to start small with dropshipping and print-on-demand, test products and build a customer base, then gradually develop our own original clothing and footwear. My long-term ambition is to build a globally recognised brand that could one day compete with companies like Nike. I understand this will require years of work, strong products and careful decisions. Our first goal is to launch a focused business and prove that customers want what we offer. What I need your help with: * Create a realistic launch plan, budget and timeline. * Research customers, competitors, products and reliable suppliers. * Help develop the brand’s identity and direction. * Set up and coordinate the Shopify store and launch. * Bring creative ideas, identify opportunities and explain which are worth testing. * Find and manage designers, advertising specialists and other freelancers when needed, within a budget I approve. * Plan social media, content and advertising, including suitable AI tools. * Track sales, costs, profit and cash flow, and provide clear weekly updates. * Help coordinate with qualified accounting and tax professionals. * As the business develops, identify partnerships and help with ou",
+   "author": "",
+   "created": 1796733597.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "928629ef47d09288",
+   "score": 5,
+   "matched": [
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/usability-testing/Ecommerce-Store-Improvement",
+   "title": "Ecommerce Store Improvement",
+   "text": "I need assistance in improving my existing online store. The main focus is on enhancing the store design and ease of use. Key Areas for Improvement: - Navigation, Menus, and Search: Streamlining these elements is crucial to create a more user-friendly experience. Ideal Skills and Experience: - Expertise in ecommerce platforms - Strong design skills for usability - Experience in optimizing site navigation and search functionalities Looking for a freelancer who can deliver a more intuitive and accessible online shopping experience.",
+   "author": "",
+   "created": 1796769738.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "6b7d61f7cbc8b647",
+   "score": 5,
+   "matched": [
+    "online store",
+    "ecommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%94&query_place_id=ChIJg3FgVIJMHRUR8bDVQlQTowY",
+   "title": "המאפייה",
+   "text": "מאפייה · אלנבי 88, תל אביב-יפו, ישראל · ⭐ 4.3 (782 ביקורות) · 📞 ⁦+972 54-897-7775⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-897-7775",
+   "score": 12,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "df02dce4b562bef9",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%99%D7%9C%D7%A7%20%D7%91%D7%99%D7%99%D7%A7%D7%A8%D7%99&query_place_id=ChIJd5hQsr5MHRURYYsT_gW97Ew",
+   "title": "מילק בייקרי",
+   "text": "מאפייה · בית אשל 5, תל אביב-יפו, ישראל · ⭐ 4.6 (613 ביקורות) · 📞 ⁦+972 52-883-8666⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 52-883-8666",
+   "score": 13,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "3202f0c40905b9dc",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%90%D7%95%D7%A4%D7%94%20%D7%9E%D7%91%D7%92%D7%93%D7%93&query_place_id=ChIJebKwlUFLHRUR9AiA9en38HA",
+   "title": "האופה מבגדד",
+   "text": "מאפייה · חירותנו 11, תל אביב-יפו, ישראל · ⭐ 4.3 (2908 ביקורות) · 📞 ⁦+972 3-537-6162⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3-537-6162",
+   "score": 12,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "a803e89453dde867",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=WayCup%20Coffee&query_place_id=ChIJf54Q1nxLHRURkUPjg2F4e78",
+   "title": "WayCup Coffee",
+   "text": "בית קפה · מקווה ישראל 17, תל אביב-יפו, ישראל · ⭐ 4.7 (826 ביקורות) · 📞 ⁦+972 3-924-3962⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3-924-3962",
+   "score": 13,
+   "categories": [
+    "עסק בלי אתר",
+    "בית קפה"
+   ],
+   "matched": [],
+   "id": "5e926b80e2eecaa8",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%94%20%D7%90%D7%A0%D7%90%D7%91%D7%9C&query_place_id=ChIJPXrV3IFMHRURoDIJFC4FWeU",
+   "title": "קפה אנאבל",
+   "text": "בית קפה · המלך ג'ורג' 26, תל אביב-יפו, ישראל · ⭐ 4.8 (523 ביקורות) · 📞 ⁦+972 3-909-2559⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3-909-2559",
+   "score": 13,
+   "categories": [
+    "עסק בלי אתר",
+    "בית קפה"
+   ],
+   "matched": [],
+   "id": "16bc45ded8163de7",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%9E%D7%A4%D7%A8%D7%90%D7%9C+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "אמפראל",
+   "text": "אלקטרוניקה · שדרות ירושלים 168 חולון · 📞 ⁦+97235594299⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235594299",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "אלקטרוניקה"
+   ],
+   "matched": [],
+   "id": "4c09411009d34bb6",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%A4%D7%94+%D7%91%D7%A8%D7%9B%D7%94+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "מאפה ברכה",
+   "text": "מאפייה · שדרות דב הוז 1 חולון · 📞 ⁦+972-3-501-2387⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972-3-501-2387",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "a78c14208122bd16",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%A7%D7%90%D7%95%D7%AA+%D7%92%27%D7%95%D7%A0%D7%99+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "משקאות ג'וני",
+   "text": "alcohol · שדרות דב הוז 15 חולון · 📞 ⁦+97235032439⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235032439",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "alcohol"
+   ],
+   "matched": [],
+   "id": "5366dec42e184fea",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%AA+%D7%A9%D7%99%D7%91%D7%95%D7%9C%D7%AA+%D7%94%D7%A9%D7%A8%D7%95%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "מאפיית שיבולת השרון",
+   "text": "מאפייה · אילת 6 חולון · 📞 ⁦+97235058222⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235058222",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "92f8171911581ecc",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%95%D7%9E%D7%A8%D7%99+%D7%91%D7%A0%D7%99%D7%9F+%D7%90%D7%91%D7%A8%D7%94%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "חומרי בנין אברהם",
+   "text": "building_materials · חולון · 📞 ⁦+97236521597⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236521597",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "building_materials"
+   ],
+   "matched": [],
+   "id": "531568d2e7168214",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A1%D7%A4%D7%94+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "אספה",
+   "text": "רופא שיניים · חיים לנדאו 16 חולון · 📞 ⁦+972-3-554-0024⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972-3-554-0024",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "רופא שיניים"
+   ],
+   "matched": [],
+   "id": "6c06044336ad73f5",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A8%D7%A4%D7%90%D7%AA+%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D+%D7%9E%D7%95%D7%9E%D7%97%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "מרפאת רופאים מומחים",
+   "text": "מרפאה · חיים לנדאו 16 חולון · 📞 ⁦+972 3 5540101⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3 5540101",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מרפאה"
+   ],
+   "matched": [],
+   "id": "8cfb0337d38df109",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A0%D7%AA+%D7%94%D7%A7%D7%A1%D7%9E%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "פינת הקסמים",
+   "text": "חייט · כיכר ויצמן 5 חולון · 📞 ⁦+97236514771⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236514771",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "חייט"
+   ],
+   "matched": [],
+   "id": "d02bedb96df42f68",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A6%D7%94+%D7%91%D7%9B%D7%99%D7%9B%D7%A8+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "פיצה בכיכר",
+   "text": "מזון מהיר · כיכר ויצמן 9 חולון · 📞 ⁦+97235011915⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235011915",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מזון מהיר"
+   ],
+   "matched": [],
+   "id": "ebb9bf39a9e1fbbd",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%95%D7%99%D7%93%D7%90%D7%95+%D7%A4%D7%95%D7%98%D7%95+%D7%A4%D7%A8%D7%99+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "וידאו פוטו פרי",
+   "text": "photo · חולון · 📞 ⁦+97235052193⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235052193",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "photo"
+   ],
+   "matched": [],
+   "id": "a2020f411dadd239",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A4%D7%A0%D7%99+%D7%9B%D7%9C+%D7%92%D7%99%D7%9C+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "אופני כל גיל",
+   "text": "bicycle · סוקולוב 41 חולון · 📞 ⁦+972-3-504-3050⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972-3-504-3050",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "bicycle"
+   ],
+   "matched": [],
+   "id": "0e7cb3e3414fb958",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%95%D7%9C%D7%93%D7%9E%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "ולדמן",
+   "text": "deli · הפלד 46 חולון · 📞 ⁦+97236508010⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236508010",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "deli"
+   ],
+   "matched": [],
+   "id": "871e2b3b539f2525",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%96.+%D7%90%D7%AA+%D7%92.+%D7%94%D7%A1%D7%A4%D7%A7%D7%94+%D7%98%D7%9B%D7%A0%D7%99%D7%AA+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "ז. את ג. הספקה טכנית",
+   "text": "hardware · המלאכה 39 חולון · 📞 ⁦+97235598752⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235598752",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "hardware"
+   ],
+   "matched": [],
+   "id": "3584a6bfe7820163",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%97%D7%A1%D7%A0%D7%99+%D7%9E%D7%96%D7%95%D7%9F+%D7%9C%D7%97%D7%99%D7%95%D7%AA+%D7%9E%D7%97%D7%9E%D7%93+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "מחסני מזון לחיות מחמד",
+   "text": "חנות חיות · המלאכה 39 חולון · 📞 ⁦+97235503440⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235503440",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "חנות חיות"
+   ],
+   "matched": [],
+   "id": "4d1f87628331d23c",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%A9%D7%AA+%D7%9E%D7%95%D7%A8+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "רשת מור",
+   "text": "cleaning_supplies · שדרות דב הוז 53 חולון · 📞 ⁦+97236513404⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236513404",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "cleaning_supplies"
+   ],
+   "matched": [],
+   "id": "664e5f02417fb620",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%99%D7%A2%D7%A7%D7%91+%D7%94%D7%93%D7%99%D7%99%D7%92+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "יעקב הדייג",
+   "text": "seafood · חולון · 📞 ⁦+97235273111⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235273111",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "seafood"
+   ],
+   "matched": [],
+   "id": "9e44f90e8e2be46e",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%95%D7%99%D7%A6%D7%9E%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "ויצמן",
+   "text": "car_parts · חולון · 📞 ⁦+97235508475⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235508475",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "car_parts"
+   ],
+   "matched": [],
+   "id": "bb8c992130b76268",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A6%D7%9E%D7%99%D7%92%D7%99+%D7%94%D7%A4%D7%9C%D7%93+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "צמיגי הפלד",
+   "text": "מוסך · הפלד 54 חולון · 📞 ⁦+97235033353⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235033353",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מוסך"
+   ],
+   "matched": [],
+   "id": "7849a9ad4a492e9f",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Holon+Graph+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "Holon Graph",
+   "text": "copyshop · ההסתדרות 108 חולון · 📞 ⁦+972 36 500 360⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 36 500 360",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "copyshop"
+   ],
+   "matched": [],
+   "id": "f9ddd43646383e0b",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9C%D7%97%D7%AA%D7%95%D7%9C+%D7%95%D7%94%D7%9B%D7%9C%D7%91+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "לחתול והכלב",
+   "text": "חנות חיות · שדרות דב הוז 7 חולון · 📞 ⁦+97236517522⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236517522",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "חנות חיות"
+   ],
+   "matched": [],
+   "id": "304599ffe733b3d0",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%95%D7%9E%D7%95+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "סומו",
+   "text": "מסעדה · גולדה מאיר 6 חולון · 📞 ⁦+972 77-806-6300⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 77-806-6300",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מסעדה"
+   ],
+   "matched": [],
+   "id": "4eab05171ddd525b",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%95%D7%97%D7%A0%D7%99%D7%A7+-+%D7%9E%D7%A8%D7%9B%D7%96+%D7%94%D7%AA%D7%91%D7%9C%D7%99%D7%A0%D7%99%D7%9D+%D7%95%D7%94%D7%A7%D7%98%D7%A0%D7%99%D7%95%D7%AA+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "בוחניק - מרכז התבלינים והקטניות",
+   "text": "spices · חולון · 📞 ⁦+97235034040⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235034040",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "spices"
+   ],
+   "matched": [],
+   "id": "97f592cde1776272",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%90%D7%95%D7%A4%D7%94+%D7%9E%D7%91%D7%92%D7%93%D7%93+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "האופה מבגדד",
+   "text": "מאפייה · חולון · 📞 ⁦+97235050043⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235050043",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "d97ae78a88c5c213",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA-%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "בית-רופאים",
+   "text": "מרפאה · תרצ\"ו 11 חולון · 📞 ⁦+97236296288⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236296288",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מרפאה"
+   ],
+   "matched": [],
+   "id": "576af62f55a5af12",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A0%D7%95%D7%A7+%D7%9C%D7%97%D7%99%D7%95%D7%AA+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "פינוק לחיות",
+   "text": "חנות חיות · אריה שנקר 61 חולון · 📞 ⁦+97236516564⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236516564",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "חנות חיות"
+   ],
+   "matched": [],
+   "id": "e8bb7b8ed7e3ccc8",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%A0%D7%95%D7%A4%D7%90%D7%A8%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "פנופארם",
+   "text": "בית מרקחת · חולון · 📞 ⁦+97235562235⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235562235",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "בית מרקחת"
+   ],
+   "matched": [],
+   "id": "569d0dbe22f7f1a9",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%98%D7%A8%D7%95+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "פיטרו",
+   "text": "מאפייה · אריה שנקר 47 חולון · 📞 ⁦+97235041664⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235041664",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "9b3cf4255ed4ab81",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%93%D7%99%D7%99%D7%92+%D7%95%D7%94%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "הדייג והים",
+   "text": "seafood · חולון · 📞 ⁦+97236521573⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97236521573",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "seafood"
+   ],
+   "matched": [],
+   "id": "ac846a400517f4bf",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%95%D7%A0%D7%93%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%94+%D7%A8%D7%95%D7%A0%D7%99+%D7%95%D7%91%D7%A0%D7%99%D7%95+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "קונדיטוריה רוני ובניו",
+   "text": "confectionery · הבנאי 40 חולון · 📞 ⁦+97235569862⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235569862",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "confectionery"
+   ],
+   "matched": [],
+   "id": "8332c4e6d15e8205",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%A7%D7%90%D7%95%D7%AA+%D7%93%D7%A0%D7%99%D7%90%D7%9C+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "משקאות דניאל",
+   "text": "alcohol · חולון · 📞 ⁦+97235097774⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235097774",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "alcohol"
+   ],
+   "matched": [],
+   "id": "744ffebe9c707d11",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%94%D7%90%D7%95%D7%A4%D7%A0%D7%99%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "בית האופניים",
+   "text": "bicycle · ההסתדרות 106 חולון · 📞 ⁦+972 3-558-0991⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3-558-0991",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "bicycle"
+   ],
+   "matched": [],
+   "id": "18bb6edc65be617b",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A4%D7%A0%D7%99+%D7%97%D7%95%D7%9C%D7%95%D7%9F+%D7%99%D7%93%D7%99%D7%93%D7%99%D7%94+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "אופני חולון ידידיה",
+   "text": "bicycle · יהושע חנקין 67 חולון · 📞 ⁦+972-3-556-6861⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972-3-556-6861",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "bicycle"
+   ],
+   "matched": [],
+   "id": "24333aa690bbddfc",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%99%D7%A2%D7%A7%D7%91+%D7%9B%D7%94%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "יעקב כהן",
+   "text": "bicycle · שדרות דב הוז 50 חולון · 📞 ⁦+972-3-503-5275⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972-3-503-5275",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "bicycle"
+   ],
+   "matched": [],
+   "id": "327ca06c21c15c70",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Brooks+-+%D7%97%D7%A0%D7%95%D7%AA+%D7%94%D7%99%D7%91%D7%95%D7%90%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "Brooks - חנות היבואן חולון",
+   "text": "חנות נעליים · המכתש 6 חולון · 📞 ⁦+97235504664⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235504664",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "חנות נעליים"
+   ],
+   "matched": [],
+   "id": "1aea666ca9ac8041",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%98%D7%9C%D7%99%D7%96+%D7%90%D7%91%D7%A0%D7%A8+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "אטליז אבנר",
+   "text": "קצביה · חולון · 📞 ⁦+97235018492⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235018492",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "קצביה"
+   ],
+   "matched": [],
+   "id": "ef0c91113c4c09fe",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A2%D7%95%D7%92%D7%95%D7%AA+%D7%91%D7%A8%D7%95%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "עוגות ברון",
+   "text": "confectionery · אריה שנקר 42 חולון · 📞 ⁦+972775070151⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972775070151",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "confectionery"
+   ],
+   "matched": [],
+   "id": "c67839488f063887",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Jacob%26S+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "Jacob&S",
+   "text": "confectionery · הבנאי 14 חולון · 📞 ⁦+97235593178⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235593178",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "confectionery"
+   ],
+   "matched": [],
+   "id": "48764a06dd936d5d",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%99%D7%98%D7%99+%D7%9E%D7%A8%D7%A7%D7%98+%D7%97%D7%95%D7%9C%D7%95%D7%9F+-+%D7%95%D7%99%D7%A6%D7%9E%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "סיטי מרקט חולון - ויצמן",
+   "text": "סופרמרקט · חיים ויצמן 45 חולון · 📞 ⁦+97235565167⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97235565167",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "סופרמרקט"
+   ],
+   "matched": [],
+   "id": "db34721d2bba0dd2",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Hapodium+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "Hapodium",
+   "text": "motorcycle · 19 חולון · 📞 ⁦+972 3 648 3836⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3 648 3836",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "motorcycle"
+   ],
+   "matched": [],
+   "id": "30312bb069cea6d3",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%A0%D7%99+%D7%A7%D7%A6%D7%91%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "שני קצבים",
+   "text": "קצביה · שדרות דב הוז 5 חולון · 📞 ⁦+972-50-901-4480⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972-50-901-4480",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "קצביה"
+   ],
+   "matched": [],
+   "id": "6fa3b8e34bd80c40",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Elprofessor+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "Elprofessor",
+   "text": "מספרה · סוקולוב 4 חולון · 📞 ⁦+972-77-750-9051⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972-77-750-9051",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מספרה"
+   ],
+   "matched": [],
+   "id": "3252f829ae6423f1",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%9E%D7%99%D7%A9%D7%A8%D7%90%D7%92%D7%96+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "אמישראגז",
+   "text": "gas · חולון · 📞 ⁦+972 3-503-5575⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3-503-5575",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "gas"
+   ],
+   "matched": [],
+   "id": "486377c8b80b67fc",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A8%D7%A4%D7%90%D7%AA+%D7%A9%D7%99%D7%A0%D7%99%D7%99%D7%9D+%D7%94%D7%92%D7%9C%D7%99%D7%9C+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "מרפאת שיניים הגליל",
+   "text": "רופא שיניים · הגליל 13 חולון · 📞 ⁦0775020769⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "0775020769",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "רופא שיניים"
+   ],
+   "matched": [],
+   "id": "315f09ca6aff2a1f",
+   "found": 1796772967.863051
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Mezzo+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
+   "title": "Mezzo",
+   "text": "מסעדה · היינץ כהן 5 חולון · 📞 ⁦+972 54-655-5355⁩",
+   "author": "",
+   "created": 1796772967.863051,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-655-5355",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מסעדה"
+   ],
+   "matched": [],
+   "id": "780b87acf970aaf6",
+   "found": 1796772967.863051
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/elementor/Fix-UiCore-Footer-Elementor-Loading",
