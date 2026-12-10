@@ -1,16 +1,2254 @@
 {
- "updated": 1796815953.4971228,
+ "updated": 1796872284.3534,
  "stats": {
   "reddit": 0,
-  "hackernews": 142,
+  "hackernews": 140,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
-  "apify_google_maps": 0,
-  "openstreetmap": 0
+  "apify_google_maps": 8,
+  "openstreetmap": 84
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/advertising/Google-Ads-for-Consignment-Sale",
+   "title": "Google Ads for Consignment Sale",
+   "text": "Overview This plan covers hiring one Google Ads freelancer to help reach 450 consignors and as many shoppers as possible for the Just Between Friends kids consignment sale in Issaquah, WA, April 7-11, 2027. Consignor registration opens January 1 and closes April 1, so consignor and shopper campaigns overlap. Email, the website, social media, and ground advertising are handled separately. The freelancer's role is Google Ads only. Consignor ads run from January 1 through the April 1 registration close, while shopper messaging builds from March 1 and takes over once registration closes. Mid-December to Dec 31: Hire, set up the account in your name, install conversion tracking, claim your Google Business Profile, and build ads ready to launch Jan 1. Jan 1 to Feb 28: Heaviest consignor push, targeting searches like \"sell kids clothes,\" \"consign baby items,\" and \"kids consignment sale Issaquah\" during post-holiday decluttering. Mar 1 to Apr 1: \"Last chance to register\" ads, with light shopper awareness (dates, location, presale). Signups slow as the deadline nears because consignors need time to tag items. Apr 2 to Apr 6: Shoppers only, with \"starts Wednesday\" messaging, location and call extensions, and retargeting of website visitors. Apr 7 to Apr 11: Day-of ads (\"open now,\" \"last day\"), then pause. After the sale: The freelancer sends a cost-per-consignor and cost-per-shopper summary. Google Ad Spend by Period The $3,500 of Google spend is weighted toward consignors early and sh",
+   "author": "",
+   "created": 1796870492.0,
+   "extra": "תקציב: 750.0-1500.0 USD",
+   "kind": "post",
+   "id": "4f90a17b8694c96f",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/mobile-development/Fix-Shopify-Mobile-Cart-Drawer",
+   "title": "Fix Shopify Mobile Cart Drawer",
+   "text": "I need the mobile mini cart (cart drawer) scrolling issue fixed in Shopify. On a customer’s first visit, they must be able to scroll through the drawer and reach the checkout button without refreshing the page. Please investigate the likely causes, including JavaScript initialization, dynamic height calculations, and CSS overflow behavior. The fix must work after clearing browser cache and website data, while preserving the current cart design and functionality. Apply and test all changes on a duplicate Shopify theme first. Ensure the solution does not affect desktop behavior, and test it across mobile devices and browsers.",
+   "author": "",
+   "created": 1796868480.0,
+   "extra": "תקציב: 10.0-20.0 USD",
+   "kind": "post",
+   "id": "404e4745dd45648f",
+   "score": 5,
+   "matched": [
+    "website",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Online-Store-Management-Marketing",
+   "title": "Online Store Management & Marketing",
+   "text": "I need an experienced professional to manage and market my website which acts as an online store. Key Responsibilities: - Regular content updates: Adding and updating text, photos, and pages. - Technical upkeep: Ensuring security, performing backups, and fixing any errors. - Marketing work: Enhancing SEO, managing social media, and running email campaigns. Ideal Skills and Experience: - Proven experience with online store management. - Strong technical skills for website maintenance. - Expertise in SEO and social media marketing. - Excellent content creation and copywriting abilities. I am looking for someone who can keep our website / online store running smoothly and attract more customers, keep the website secure and looking professional and engaging. Someone who will manage it, advertise it, adjust it, comes with fresh ideas and keeps us ranking high (SEO management). An added benefit would someone who can do the social media as well. We sell toolboxes and we want to get ourselves to the top.",
+   "author": "",
+   "created": 1796867465.0,
+   "extra": "תקציב: 250.0-750.0 AUD",
+   "kind": "post",
+   "id": "22ca43b1b3421c3a",
+   "score": 5,
+   "matched": [
+    "website",
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/documentation/Document-Online-Harassment-Evidence",
+   "title": "Document Online Harassment Evidence",
+   "text": "I need help documenting online harassment, scams, or threats involving someone, using only lawful, publicly available information and the evidence I provide. I already have: - Messages, emails, or social media posts - Website links, usernames, or account details Please organize and preserve the material clearly, including source links, timestamps where available, screenshots or archived records, and a concise timeline of relevant activity. The final deliverable should be a well-structured evidence report that I can use for reporting through the appropriate platforms or authorities.",
+   "author": "",
+   "created": 1796864063.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "0abd078e4708813a",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-automation/Sales-Lead-Automation",
+   "title": "AI Sales Lead Automation",
+   "text": "I need to connect AI tools to improve our sales and lead follow-up workflow. The solution should help us: - Find and score new leads from our website forms, existing contacts, LinkedIn, and public company websites - Create personalized follow-up messages based on lead information and context I’m looking for a practical automation that streamlines lead research, prioritization, and outreach while fitting into our current sales process. Please provide a clear setup with reliable AI workflows and documentation for using and maintaining the system.",
+   "author": "",
+   "created": 1796863845.0,
+   "extra": "תקציב: 750.0-1500.0 EUR",
+   "kind": "post",
+   "id": "a067f77f315c007d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/troubleshooting/Weekly-Salesforce-Shopify-Support",
+   "title": "Weekly Salesforce and Shopify Support",
+   "text": "I need ongoing weekly support to troubleshoot and resolve issues across both Salesforce and Shopify. The work will focus on fixing error messages, broken features, and problems with data syncing between Salesforce and Shopify. I also need help resolving Shopify website issues affecting checkout, orders, and customer accounts. Please investigate the root cause of each issue, apply reliable fixes, and clearly communicate what was resolved and any recommended next steps.",
+   "author": "",
+   "created": 1796862451.0,
+   "extra": "תקציב: 250.0-750.0 AUD",
+   "kind": "post",
+   "id": "61d44248f63dfb9b",
+   "score": 5,
+   "matched": [
+    "website",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/cloud-computing/Migrate-Microsoft",
+   "title": "Migrate to Microsoft 365",
+   "text": "I need help with migrating from GoDaddy to Microsoft 365 without losing any data. Tasks include: - Transferring email accounts and messages - Moving domain name and website - Migrating email accounts, contacts, calendars, and files Ideal Skills and Experience: - Experience with GoDaddy and Microsoft 365 - Familiarity with Squarespace - Strong data management skills - Ability to ensure no data loss during migration Please provide a detailed plan and timeline.",
+   "author": "",
+   "created": 1796861351.0,
+   "extra": "תקציב: 750.0-1500.0 AUD",
+   "kind": "post",
+   "id": "aaf8630553bac5b3",
+   "score": 5,
+   "matched": [
+    "website",
+    "squarespace"
+   ],
+   "categories": [
+    "וויקס/סקוורספייס"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/voice-acting/Diggermac-Character-Voiceovers",
+   "title": "Diggermac Character Voiceovers",
+   "text": "I need voice work for my Diggermac series, which includes 52 storybooks, 52 screenplays, and a pilot animation. Each screenplay is approximately 5,000 to 6,000 words. I work in four batches of 13 episodes. For each episode, I need: - Character voices - Narration - Animal sound effects The voices should cover British, USA, and European accents, along with funny, expressive animal voices. You will need to identify and recreate the style of voices already used in my pilot animation, using AI where appropriate to copy the existing animation voices and adjust them slightly. For characters that do not appear in the animation, I need new voices that suit the same world and character feel. The workflow is to complete the voices first for approval, then use AI with the approved voices and screenplays. Consistency across all episodes is important, especially for recurring characters. website koodentsleep.com press red Diggermac button and then press storybooks and or video",
+   "author": "",
+   "created": 1796861033.0,
+   "extra": "תקציב: 250.0-750.0 AUD",
+   "kind": "post",
+   "id": "2426515342d50e1d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/keyword-research/Local-SEO-for-Service-Website",
+   "title": "Local SEO for Service Website",
+   "text": "I need SEO optimization for my business services website to bring in more visitors from Google and help my services rank as highly as possible in my local area. Please review the site and recommend or implement the most effective local SEO improvements, including relevant service-area keywords, on-page optimization, technical SEO fixes where needed, and strategies to strengthen local search visibility. The work should focus on sustainable Google rankings and attracting relevant local traffic.",
+   "author": "",
+   "created": 1796860949.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "663827453d2ec982",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/frontend-development/Modern-Italian-Restaurant-Website",
+   "title": "Modern Italian Restaurant Website Redesign",
+   "text": "Hello, We are looking for a skilled frontend web developer/designer to create a modern, responsive website redesign (clean HTML5, CSS3, and vanilla JavaScript) for a family-run Italian restaurant in Germany. 1. DESIGN & STYLE - Warm, modern, and elegant Italian look (clean layout, plenty of whitespace, NO clipart or outdated patterns). - Color palette: Dark red / burgundy (#6E141C), warm cream background (#FAF7F2), and dark charcoal text for high readability. - Mobile-first design that looks great on smartphones, tablets, and desktops. 2. KEY LAYOUT & SECTIONS - Header: Visible navigation links on desktop (NO hidden hamburger menu on desktop; hamburger menu on mobile only) + prominent \"Book a Table\" button. - Hero Section (\"Above the Fold\" – visible immediately without scrolling): * Compact key-facts bar showing opening hours, address, and a click-to-call phone link. * An easy-to-edit announcement banner for holidays or seasonal specials. * Two large, prominent Call-to-Action buttons side by side: \"Tisch reservieren\" (Book a Table) and \"Gutschein kaufen\" (Buy a Voucher). - Existing Widget Integration (NO backend coding needed): * We already use Gastronovi for table reservations and vouchers. You only need to cleanly integrate our two existing embed/iframe codes (e.g., opening in a clean modal pop-up or dedicated section when clicking the buttons). - Food Menu Section: Clean, interactive menu with clickable category tabs (Antipasti, Pizza, Pasta, Salads, etc.) that is easy for",
+   "author": "",
+   "created": 1796859618.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "4db04c1228308fa4",
+   "score": 10,
+   "matched": [
+    "website redesign",
+    "website",
+    "web developer",
+    "frontend"
+   ],
+   "categories": [
+    "מסעדה/אוכל",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Business-Information-Website-Design-40858945",
+   "title": "Business Information Website Design",
+   "text": "I need a professional website that clearly presents information about my business and services. The site should include Home, About, Services, and Contact pages, with a clean, user-friendly layout that works well on desktop and mobile devices. Visitors should be able to call, email, or send a contact form directly through the website. Please ensure the contact details and form are easy to find and simple to use.",
+   "author": "",
+   "created": 1796858884.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "13b5970668cd4950",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Medical-Consultation-Platform",
+   "title": "Medical Consultation Platform Development",
+   "text": "I need a complete medical consultant website built by frontend, backend, and blockchain developers. The main focus is enabling patients to book consultations with doctors through a clear, user-friendly experience. The platform should also include a medical articles and advice section where approved doctors and medical experts can publish content. Visitors must be able to read and search articles, as well as leave comments. I expect a secure, scalable solution with a polished frontend, reliable backend functionality, and appropriate blockchain integration where it adds value to the platform. Please ensure the final website is responsive, easy to manage, and ready for patients, doctors, and approved medical experts to use.",
+   "author": "",
+   "created": 1796858232.0,
+   "extra": "תקציב: 25.0-50.0 USD",
+   "kind": "post",
+   "id": "d41a850429c744eb",
+   "score": 5,
+   "matched": [
+    "website",
+    "frontend"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-management-system/Business-Information-Website",
+   "title": "Business Information Website",
+   "text": "I need a website or app that shares information about my business. The final product should present the business clearly, be easy to navigate, and work well for visitors across devices.",
+   "author": "",
+   "created": 1796857218.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "54dcac78bd7ac92b",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/react-native/Cross-Platform-Mobile-App-Development-40858878",
+   "title": "Cross-Platform Mobile App Development(Vietnamese mobile app developer only)",
+   "text": "Project Description: I already have an existing website and now want to develop a mobile application for both iOS and Android. My current website is built using Next.js, Node.js, and PostgreSQL. I need to extend the existing platform into a fully functional mobile application. The mobile app should integrate with my existing backend and database, reuse existing APIs wherever possible, and provide a smooth, responsive, and user-friendly mobile experience. Requirements: Develop mobile apps for iOS and Android. Integrate with my existing Node.js backend and APIs. Connect to the existing PostgreSQL database through the backend. Implement existing website features and functionality in the mobile app. Ensure secure authentication and data synchronization. Optimize performance and provide a native-like user experience. Handle app testing, bug fixing, and deployment to the App Store and Google Play. Preferred Technologies: React Native or Flutter. I'm looking for an experienced mobile app developer with proven experience in mobile app development and API integration. Previous experience working with Next.js and Node.js projects is a plus. Please share relevant portfolio examples and an estimated timeline for the project. Important Requirement: I'm looking for a Vietnamese mobile app developer only. Applicants must be based in Vietnam or be Vietnamese developers. Please include your experience, relevant mobile app portfolio, preferred technology (React Native or Flutter), and estimate",
+   "author": "",
+   "created": 1796854544.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "040080f75f0de629",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "תיק עבודות",
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sourcing/Ghabbour-automotive-Source-Truck-Parts",
+   "title": "Ghabbour automotive Source Truck Parts Suppliers Egypt China",
+   "text": "I need a sourcing expert to identify trusted suppliers in Egypt and China for engine and mechanical spare parts suitable for trucks and commercial vehicles. The work should focus on finding reliable manufacturers, wholesalers, or distributors with relevant product ranges and clear business details. I need supplier information that I can review and use for outreach, including company name, location, contact details, website or catalog links where available, and a brief note on the parts they supply. Please ensure the suppliers are relevant to truck and commercial-vehicle engine and mechanical components, rather than passenger-car or motorcycle parts.",
+   "author": "",
+   "created": 1796854309.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "e9970ad2cee7b83b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-marketing/Optimize-YouTube-Links-for-Holiday",
+   "title": "Optimize YouTube Links for Holiday Album",
+   "text": "I have just released a holiday album and accompanying videos, so I need time-sensitive help strengthening my YouTube presence and turning viewers into listeners and buyers. I need active URL links added to my video descriptions, directing viewers to: - A music streaming page - An online store to buy the album - My artist website I also need guidance on improving video titles, descriptions, and links so the channel is clearer, more discoverable, and better positioned to drive traffic to the holiday album. Please ensure all links are active, correctly formatted, and placed naturally within each description.",
+   "author": "",
+   "created": 1796853410.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "c1e7e169b4e3b690",
+   "score": 5,
+   "matched": [
+    "website",
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-integration/Milestones-for-Bidding-the-Development",
+   "title": "Milestones for Bidding on the Development of an MVP-Functional Website with Proven Success Stories",
+   "text": "Bidding Milestones: MVP Website Development with Proven Success Stories This framework is subject to final amounts and dates agreed post-award. M1 should not fall below 5%. Core logic: API Integration and MVP Website Development are separate, independently verifiable payment phases. Three past project examples and an operational plan are bidding prerequisites, not post-award tasks. Payments are released on deliverable acceptance, not automatically by timeline. 0. Scope & Bidding Prerequisites (with bid; not paid milestones) We already have a central database (member management, top-ups, CRM, finance, daily tasks). Bidders integrate it into MVP websites via APIs — no backend rebuild. Bids must include: (1) 3+ launched MVP sites with links and your specific role; (2) separate price quotes per project, no lump sum; (3) an operational plan framework (detailed version in week 1 post-award); (4) a monthly maintenance fee proposal (basic vs. extended); (5) written confirmation of Section VII. Incomplete bids are disqualified. I. Payment Structure Node Name Ratio Trigger M1 Scope freeze & API contract 10% PRD + field mapping + OpenAPI contract signed by us M2 Central DB API integration (test env.) 25% Five interface categories connected; forward + exception cases pass M3 MVP website development & acceptance 40% One complete MVP site passes acceptance checklist; zero Severity-1/2 defects M4 Operational planning & production launch 15% Ops plan delivered + production deployment + sourc",
+   "author": "",
+   "created": 1796851196.0,
+   "extra": "תקציב: 100.0-500.0 USD",
+   "kind": "post",
+   "id": "1e04eff979f49b36",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-site/Build-Wolfie-Shopify-Store",
+   "title": "Build Wolfie Shopify Store",
+   "text": "Hi! I’d like to put together the complete scope of work for the Wolfie store so we’re both clear on everything before getting started. My goal is to have a professional, attractive, fully functional Shopify store that is ready to start selling Wolfie merchandise. . 1. SHOPIFY STORE DESIGN * Professional, custom-looking storefront. * Black, charcoal, white, and red color scheme. * Wolfie character and branding featured prominently. * Attractive homepage with a professional banner. * Featured products and product collections. * About Wolfie section telling the brand’s story. * Easy-to-use navigation. * Professional footer. * Fully mobile-friendly design for phones and tablets. 2. WOLFIE LOGO AND BRANDING * Create a professional Wolfie logo. * Use the Wolfie character and branding. * Provide high-quality logo files suitable for merchandise and website use. * Include revisions if needed. 3. PRINTIFY INTEGRATION * Connect my existing Printify account to Shopify. * Make sure products sync properly. * Configure product fulfillment settings. * Set up shipping profiles. * Ensure orders can flow from Shopify to Printify for fulfillment. 4. INITIAL PRODUCT UPLOADS * Upload and configure the first 10–15 products, if possible. * Create professional product mockups. * Add product titles and descriptions. * Configure sizes, colors, and variations. * Set appropriate retail pricing. * Organize products into collections. * Make sure everything displays properly on desktop and mobile. 5. EMAIL ",
+   "author": "",
+   "created": 1796849905.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "309f11475bd20e36",
+   "score": 5,
+   "matched": [
+    "website",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Shopify-Store-for-Rare-Coins",
+   "title": "Shopify Store for US Currency",
+   "text": "I need a Shopify website built to sell collectible old currency and coins online. The store should feel clean and modern, with subtle North Louisiana touches that add local character without overwhelming the products. Customers should be able to easily browse the collection using search and filters by country, year, and price. Each item page needs clear, high-quality photos and detailed condition notes so buyers can confidently understand what they are purchasing. Please create a polished, easy-to-manage Shopify store with an organized product catalog, intuitive navigation, and a design that presents collectible currency and coins professionally. Mainly need the template created for the site. I can add inventory, Pics and etc.. for products",
+   "author": "",
+   "created": 1796849632.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "cb7313c7216ab294",
+   "score": 7,
+   "matched": [
+    "need a shopify",
+    "website",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/vite/Affordable-SEO-Audit-Optimization",
+   "title": "Affordable SEO Audit and Optimization",
+   "text": "Looking for an Affordable SEO Freelancer – Price Quote Required Hi, I am looking for a beginner or intermediate SEO freelancer for a small SEO project. Before sharing my website details, I would like to understand your pricing and services. Required services: - Technical SEO - On-page SEO - Off-page SEO - Website SEO audit - Google indexing improvements My requirements: - Affordable pricing (beginner-friendly budget). - One-time project initially. - Experience with Vite/React websites is preferred. - Please share your charges separately for each SEO service and for a complete SEO package. Please do not ask for website access at this initial stage. I will share project details privately after discussing the budget. Looking forward to receiving your proposals.",
+   "author": "",
+   "created": 1796847926.0,
+   "extra": "תקציב: 400.0-750.0 INR",
+   "kind": "post",
+   "id": "7e8b5246a0b8c1da",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-chatbot/Customer-Support-Tool-Integration",
+   "title": "AI Customer Support Tool Integration",
+   "text": "I need to connect AI tools to improve our internal customer support operations across our email inbox, website chat, and social media messages. The AI solution should help answer common customer questions and generate reply drafts for staff to review before sending. It should fit naturally into our existing support workflow, keeping responses accurate, useful, and easy for the team to manage. Please outline the recommended AI tools and integration approach, then configure the solution and provide clear handover documentation so our team can use and maintain it.",
+   "author": "",
+   "created": 1796847506.0,
+   "extra": "תקציב: 250.0-750.0 EUR",
+   "kind": "post",
+   "id": "3d4ed0bdda0bd38c",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-development/Senior-WordPress-Engineer-Technical-SEO",
+   "title": "Senior WordPress Engineer | Technical SEO | AI Agent Integration | Complete Website Remediation & Automation",
+   "text": "PROJECT OVERVIEW Complete ALL 25 sections of our existing WordPress remediation audit and build permanent AI-assisted development and monitoring infrastructure. Primary: https://arbormantreecare.net/ Secondary: https://boiseriversnowremoval.com/ Mandatory attachments: A. Website Audit & Developer Action Items (25 sections). B. AI Agents vs. Web Developers (hybrid development strategy). Both attachments govern scope and acceptance. Every applicable line item must be implemented, tested and documented. NOT another audit, generic SEO consultation or redesign. REQUIRED EXPERTISE Senior full-stack WordPress: PHP, MySQL, HTML/CSS/JS, WP-CLI, REST API, hooks, custom themes/plugins and page builders. Global templates, reusable components, technical/local SEO, indexing, redirects, canonicals, semantic SEO and JSON-LD. Hosting, CDN, caching, Core Web Vitals, responsive development, WCAG 2.2 AA, security, DNS, SSL, SMTP and SPF/DKIM/DMARC. GA4, GTM, GSC, CRM/API/webhooks, attribution, automated testing, Git, CI/CD, staging and rollback. AI coding agents, orchestration, scheduled monitoring and secure automation. Prefer 5+ years of relevant experience. Teams welcome; one senior technical lead must own all delivery and QA. Professional English required. SCOPE A: COMPLETE WEBSITE REMEDIATION Business information: Standardize NAP/email, hours, emergency availability, global business fields, maps and office migration references. Services: Correct inaccurate descriptions, spelling, duplicatio",
+   "author": "",
+   "created": 1796847476.0,
+   "extra": "תקציב: 10.0-11.0 USD",
+   "kind": "post",
+   "id": "4f28301a0b48b5ae",
+   "score": 6,
+   "matched": [
+    "website",
+    "wordpress",
+    "web developer"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אתר תדמית לעסק",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/photo-retouching/Semi-Professional-Club-Headshots",
+   "title": "Semi-Professional Club Headshots",
+   "text": "I need semi-professional headshots for our club members. Requirements: - Style: Semi-professional (not overly formal, but polished). - Use: Primarily for our club website and social media. - Background: Club location, preferably blurred or edited for a cleaner look. Ideal skills and experience: - Experience in portrait photography - Proficiency in photo editing software - Ability to direct subjects for the desired semi-professional look Please provide a portfolio with similar work. Looking forward to your bids!",
+   "author": "",
+   "created": 1796846949.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "7c8b8fa0cd2a3f26",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Website-Online-Store-Development",
+   "title": "Website or Online Store Development",
+   "text": "I need a website or online store developed. Please create a professional, user-friendly site with a clear layout, responsive design, and smooth functionality across desktop and mobile devices. I’m open to discussing the best platform, design approach, and features based on the purpose of the site. Please share examples of relevant website or e-commerce work in your proposal.",
+   "author": "",
+   "created": 1796845408.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "24550255c48cfcaa",
+   "score": 8,
+   "matched": [
+    "need a website",
+    "website",
+    "online store",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/adobe-illustrator/Design-Page-Industrial-Company-Profile",
+   "title": "Design 13-Page Industrial Company Profile",
+   "text": "I need a clean, modern, professional 13-page PDF company profile for Mateen Enterprises, focused on B2B industrial filtration. I will provide complete proofread copy arranged page by page, our high-resolution logo, brand colors and fonts, and available product/team photos. Please let me know if licensed stock imagery is needed for any gaps. The profile should use A4 portrait (vertical) format and follow a technical, industrial design direction with bold, product-focused visuals. Industrial filtration products and their key benefits should receive the strongest visual emphasis, supported by clear layouts, custom icons, charts, or infographics where appropriate. The pages should remain scannable and professional without becoming text-heavy or overcrowded. Please deliver: - An interactive digital PDF with clickable website and email links - A print-ready CMYK PDF - Editable source files in your preferred format: Adobe InDesign, Illustrator, or Canva Please state your preferred source-file format and the number of revision rounds included.",
+   "author": "",
+   "created": 1796842364.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "190b0d3309df6499",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api/Automate-Blog-Posts-LinkedIn",
+   "title": "Automate Blog Posts to LinkedIn",
+   "text": "I need an automated workflow that detects new blog posts on my custom-built website and publishes them to my LinkedIn Company Page. Each LinkedIn post should include the article title, featured image, short summary, and backlink. The workflow should support an approval step before anything is published, with a practical review process that I can manage easily. I’m open to a solution built with the LinkedIn API, Zapier, Make.com, Python, or Node.js, depending on what is most reliable for this setup. Please share similar automation projects you have completed, recommend the best tech stack, and provide your estimated timeline and cost.",
+   "author": "",
+   "created": 1796842339.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "c7fb5416500f3e56",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Hyperlancer-Bold-Brand-Design",
+   "title": "Hyperlancer Bold Brand Design",
+   "text": "I need a graphic designer to create a bold and energetic visual identity for Hyperlancer.org. The first priority is establishing the brand look, including a logo and website visuals that give the platform a clear, memorable presence. The main website deliverables should include homepage banners and main-section graphics that work cohesively with the new brand direction. Designs should be polished, professional, web-ready, and suitable for consistent use across Hyperlancer.org.",
+   "author": "",
+   "created": 1796841283.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "e25684416110ba1a",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-Website-With-Code-Verification",
+   "title": "Build Website With Code Verification",
+   "text": "I am looking for a reliable freelance web developer to build a clean, responsive 5-page website, deploy it on a Njalla server, and handle ongoing maintenance and updates, which can be accessed both from the web and mobile. The site will consist mostly of static content (plain text and images), with one dedicated page featuring an interactive code/report verification lookup tool (similar in function to [https://janoshik.com/verification/](https://janoshik.com/verification/)). Scope of Work: Website Development: Build 5 responsive, mobile-friendly pages (e.g., Home, About, Products/Services, Verification, Contact) using text and images I provide. Implement a clean, lightweight layout. Verification Tool Feature: Build a lookup interface on the verification page where users can input specific credentials (e.g., a Task Number and a Unique Key, or a verification code). Provide an easy way for new verification codes and records to be added over time. Hosting, Integration & Ongoing Upkeep: Configure, deploy, and integrate the website and database on my Njalla server (VPS/hosting environment). Provide ongoing technical upkeep, security updates, backups, and occasional content/database updates as needed. Requirements & Tech Stack: Experience deploying and managing sites on Njalla or similar Linux/VPS hosting environments. Open to your recommendation on the best lightweight stack (e.g., HTML/CSS/JS with a simple PHP, Python, or Node.js backend). Clean, well-documented code. To Apply, Pl",
+   "author": "",
+   "created": 1796840715.0,
+   "extra": "תקציב: 750.0-1500.0 EUR",
+   "kind": "post",
+   "id": "3fe43cd8cbda2738",
+   "score": 5,
+   "matched": [
+    "website",
+    "web developer"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/legal/Urgent-Unauthorized-Photo-Removal",
+   "title": "Urgent Unauthorized Photo Removal",
+   "text": "A photo of me has been posted without my permission on an online forum or image-sharing website. I need it removed urgently. Please handle the takedown process, including identifying the appropriate reporting or legal removal channels, preparing any required notices, and submitting the request to the website. The outcome should be confirmation that the photo has been removed or clear evidence that a formal removal request has been submitted.",
+   "author": "",
+   "created": 1796838812.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "3a9995bc81e4090d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/photography/Outdoor-Hamburger-Cookout-Content",
+   "title": "Outdoor Hamburger Cookout Content",
+   "text": "I need photos and videos of an outdoor hamburger cookout for a website or blog post. The content should have a casual, natural feel, with people included in the scene while cooking and enjoying the outdoor setting. Please capture engaging visuals of the hamburger cook that are suitable for online publishing, with clear, well-lit footage and photos that make the food and cookout atmosphere appealing.",
+   "author": "",
+   "created": 1796838486.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "bb2d196a38955a3c",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "מסעדה/אוכל"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-entry/Virtual-Assistant-Long-Term-Data",
+   "title": "Virtual Assistant – Long-Term Data Entry Support",
+   "text": "We are looking for a reliable virtual assistant for long-term administrative support and manual data entry. Responsibilities: - Complete website contact forms for relevant, legitimate business inquiries where permitted. - Follow the provided instructions and use the supplied information. - Take screenshots confirming successful submissions. - Collect screenshots into a ZIP archive and upload them to our CRM. - Report unsuccessful submissions. Requirements: - Basic English skills. - Attention to detail and accuracy. - Computer and stable internet connection. - Availability for regular daily assignments. Working conditions: - Flexible working schedule. - Fixed payment based on completed assignments. - All necessary information, website links, and detailed instructions will be provided. - No phone calls, email correspondence, or independent research required. We are interested in long-term cooperation and would like to start with a paid trial assignment.",
+   "author": "",
+   "created": 1796837425.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "de3890c9729838b8",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/3d-design/Urgent-SolidWorks-Sheet-Metal-Updates",
+   "title": "Urgent SolidWorks Sheet Metal Updates",
+   "text": "I need urgent updates to SolidWorks sheet metal models, assemblies and drawings, including correcting dimensions and notes and creating new manufacturing-ready drawings where needed. I can provide existing SolidWorks files, PDF or image drawings with markups, and measurements and photos of the physical parts. The final drawings must clearly include: - Material type, thickness, and finish - Bend angles, bend direction, and bend radius - Hole sizes, cutouts, and tolerances The completed files should be accurate, clearly documented, and ready for manufacturing use. Experience in photorealistic rendering of 3D CAD models and assemblies, as well as converting them into optimized GLB (glTF 2.0) models for interactive 3D product visualization on our website, would be a strong advantage for future assignments, but is not required for this initial project. We are looking for a reliable long-term design partner with whom we can build a lasting working relationship for years to come, starting with this initial project.",
+   "author": "",
+   "created": 1796836361.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "663b35d4eed5d41b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/bot-development/VFS-Global-Appointment-Booking-Bot",
+   "title": "VFS Global Appointment Booking Bot",
+   "text": "I need a bot for VFS Global in Aleria that can automatically complete the appointment booking process when a suitable slot is available. The bot should securely fill in my customer passport details during the booking flow and proceed through the required steps to book the appointment. It should be reliable, easy to configure with my details, and designed to handle the VFS Global website workflow accurately.",
+   "author": "",
+   "created": 1796835853.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "24eeaa505b021051",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/compliance/Bicycle-Courier-Terms-Drafting",
+   "title": "UK Bicycle Courier Terms Drafting",
+   "text": "I need clear, professionally drafted Terms of Carriage for a bicycle messenger company that operates through a company app and uses subcontractors to complete deliveries. The terms must follow United Kingdom law and apply to both business customers and members of the public using the app to arrange deliveries. They should clearly cover our role, the involvement of subcontracted couriers, customer responsibilities, booking and payment terms, liability, insurance, cancellations, claims, data handling, and dispute resolution. The Terms of Carriage must cover: - Same-day bicycle deliveries - Scheduled deliveries for a chosen date and time - Collection and delivery of larger or unusual items Please provide a complete, practical document suitable for publication in the app and on our website, written in clear language while protecting the company appropriately under UK law.",
+   "author": "",
+   "created": 1796834173.0,
+   "extra": "תקציב: 250.0-750.0 GBP",
+   "kind": "post",
+   "id": "fedfdf506315a531",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/legal/Remove-Harmful-Photo-From-Website",
+   "title": "Remove Harmful Photo From Website",
+   "text": "I need professional help removing a photo of me from a website or blog that I do not own or control. The image is being used to harm or impersonate me, so I need a lawful, effective approach to have it taken down as quickly as possible. Please assess the available removal options, handle or guide the necessary reporting and takedown requests, and provide clear evidence of any actions completed. The goal is to have the image removed from the source website and, where possible, reduce its visibility in related online results.",
+   "author": "",
+   "created": 1796833173.0,
+   "extra": "תקציב: 100.0-400.0 INR",
+   "kind": "post",
+   "id": "94f8f1870152098c",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/postgresql/Launch-FOLIO-iOS-Android",
+   "title": "Launch FOLIO on iOS and Android",
+   "text": "Put FOLIO on the Apple App Store and Google Play. The download price is Free on both. **What you are getting:** `folio-package.zip`. It is the full source of the website. It does not include `node_modules`. Unzip it, run `npm install`, then `npm run dev`. The app is a Node site (React, TanStack Start, Vite, Tailwind). Sign-in is Better Auth: Google, X, and email. User data (finished folios, likes, star ratings) is Postgres. The production target is a hosted HTTPS site, not a database on the phone. **What the product is:** FOLIO is a short learning shelf. You open one folio, watch or read, then answer the questions. When you finish, it leaves the shelf and shows on your profile, with your score, likes, and stars. The public feed can be sorted by likes or by ratings. **Folios already in the shelf:** - Othello. Text, plus a two-minute voice before the questions. - DNA. Full-screen video, then the stills, then the questions. - The Planets. Full-screen 9:16 video with voice, then the cards, then the questions. A stills playbook is also on the shelf. - The Sopranos, The Godfather, Federico Fellini, The Elite Eight. Video first, then the pictures, then the questions. Godfather and Elite Eight have eight questions. The others vary. Do not hard-code “five questions.” - Hebrew Fruit. Eight fruits, a Listen button for each Hebrew word, then a quiz on all eight. - Ten Spanish Words. A short video first, then the ten words with pictures and Listen, and only then the quiz. Videos are 9:16 ",
+   "author": "",
+   "created": 1796832390.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "f6cfde246f313542",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sales/Sales-Representative-Business-40848900",
+   "title": "High-Performance B2B Sales Partner – Commission-Based Opportunity",
+   "text": "Kaelor Technologies is seeking experienced B2B sales professionals or business development experts to drive global client acquisition and revenue growth. About Us: We specialize in: - Custom software development - Website and e-commerce solutions - SaaS products and AI workflow automation Responsibilities: - Research and target relevant decision-makers (e.g., founders, CTOs). - Execute personalized outreach on LinkedIn, email, etc. - Understand client pain points to pitch tailored tech solutions. - End-to-end sales cycle management (prospecting > negotiation > closing). Compensation: - 15% commission on successfully acquired new client deals. - 7% commission on eligible repeat business from acquired clients within 24 months of acquisition. - Commission calculated based on actual client payments received by Kaelor Technologies. - No guaranteed fixed salary or monthly retainer. - No predetermined limit on commission earnings. Key Expectations: - Our primary objective is acquiring paying customers, not just generating prospect lists or appointments. - Candidates should be willing to work under the stated commission-only compensation structure. - Candidates must provide evidence of previous successful client acquisitions and closed deals. Kaelor Technologies will provide: - Technical support and service information as needed. - Assistance with preparing quotations and proposals. Important Notes: All final pricing, discounts, technical commitments, and contractual agreements requi",
+   "author": "",
+   "created": 1796831644.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "eb6d161e92496f44",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Based-Shopify-Developer-Needed-for",
+   "title": "US-Based Shopify Developer Needed for Graphic Design & Video Editing Business",
+   "text": "I'm looking for an experienced Shopify developer based in the United States to build a professional website for my graphic design and video editing business. The website should be clean, modern, visually appealing, and easy to navigate, with dedicated sections for services, portfolio, and contact information. The goal is to establish a polished online presence that reflects my brand, showcases my creative work, and attracts new clients. Requirements: Must be based in the United States. Proven experience in Shopify development and customization. Strong understanding of responsive web design and user experience. Ability to create a professional, visually engaging website. Excellent communication and reliable project delivery. Please include relevant examples of previous Shopify projects, your proposed development approach, estimated timeline, and availability when applying. I'm looking forward to working with a reliable developer who can bring my vision to life.",
+   "author": "",
+   "created": 1796831476.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "0b3f0b2a0b38bbe3",
+   "score": 6,
+   "matched": [
+    "website",
+    "shopify",
+    "web design"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "תיק עבודות"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/postgresql/Migrate-lovable-App-VPS-DOCKER-40858425",
+   "title": "Migrate lovable App to VPS, No DOCKER usage and easy to download, change and upload on VPS",
+   "text": "I am looking for very strong developer who can migrate lovable based app to VPS server, using React, Python and DB Very important requirement: 1) it's a big website into logistics management developed on lovable and have complex workflows 2) Final outcome should be in React, Python/ Php, and DB MySQL/ Postgres 3) NO DOCKER INSTALLATION 4) it should be simple so that I can download code easily, do setup on my server, change file and upload milestone release will happen with this success criteria along with stable site.",
+   "author": "",
+   "created": 1796830504.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "0def4c526aeb5e78",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/seo-writing/Entry-Level-SEO-Blog-Writers",
+   "title": "Entry-Level SEO Blog Writers Needed",
+   "text": "I need entry-level content writers to create engaging blog posts for a website in the business and marketing niche. The main goal is to publish useful, well-structured content that can bring more visitors from Google. Each post should be original, easy to read, and written with basic SEO best practices in mind, including natural keyword use, clear headings, and informative content that answers readers’ questions. Please share relevant writing samples, especially blog content related to business or marketing.",
+   "author": "",
+   "created": 1796830074.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "1c56cd43f07673f7",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Service-Booking-Website-With-Stripe",
+   "title": "Service Booking Website With Stripe",
+   "text": "I need quotes for a new service-business website with an integrated Stripe payment system. Customers should be able to view a calendar that shows available times, choose a suitable appointment time, and pay a deposit during booking. The booking flow should also include automatic confirmation emails and text message reminders. (Existing Site) https://reardonsnookerandpool.com/ Please provide a clear proposal covering the website build, online booking setup, Stripe deposit payments, and the required customer notifications.",
+   "author": "",
+   "created": 1796829186.0,
+   "extra": "תקציב: 250.0-750.0 EUR",
+   "kind": "post",
+   "id": "8f30f66df6c37995",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sales/Commission-Sales-Partners-for-Zagreb",
+   "title": "Commission Sales Partners for Zagreb Web Design",
+   "text": "I run a small web design business and I'm looking for commission-only sales partners to find me customers in [Zagreb, Croatia]. PAY: Each website costs the customer €250. You get €125 (50%) for every customer you bring who agrees and pays. Paid within 3 days after I receive the customer's payment. No salary, no upfront cost, no limit on deals. WHAT YOU DO: Contact small local businesses (salons, cafés, shops, clinics) in English by WhatsApp, email or Instagram. I give you a lead list, message templates and my portfolio link. When the owner is interested, you pass their contact details to me and I take over. YOU SHOULD HAVE: Clear, friendly English and some experience with outreach or sales. You'll log all your contacts in a shared tracking sheet. TO APPLY, answer these: 1. Which channel (WhatsApp, email, Instagram) have you used most for outreach, and with what results? 2. Write a 3-line first message to the owner of a hair salon with no website. 3. How many businesses can you contact per day? Start your proposal with the word \"WEBSITES\" so I know you read this.",
+   "author": "",
+   "created": 1796828292.0,
+   "extra": "תקציב: 125.0-250.0 EUR",
+   "kind": "post",
+   "id": "72a28090f10c7955",
+   "score": 7,
+   "matched": [
+    "website",
+    "web design"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "תיק עבודות"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-development/Website-Business-Content-Writing",
+   "title": "Website and Business Content Writing",
+   "text": "I need clear, polished writing or editing support for website or business content. The content should be professional, easy to understand, and suited to my brand and audience. Please ensure the final copy is well structured, grammatically correct, and ready to use.",
+   "author": "",
+   "created": 1796826241.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "2d7c4890c0729bf7",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sales/cold-call-excutive",
+   "title": "cold call excutive",
+   "text": "**Project: Remote Cold Calling Executive – Nova Gen AI** We are looking for an Indian telecaller to contact business owners and pitch our website development services. - Work: Remote, flexible hours. - Language: Hindi + basic English. - Leads and calling scripts provided. - Website price: ₹16,000. - Commission: ₹3,000 per successful sale. - No fixed salary. - Freshers welcome. Interested candidates can apply with their name, location and a short voice introduction.",
+   "author": "",
+   "created": 1796826204.0,
+   "extra": "תקציב: 2500.0-3000.0 INR",
+   "kind": "post",
+   "id": "0ae513d128b6c6e0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/article-writing/Content-writing",
+   "title": "Content writing",
+   "text": "I'm looking for an experienced web developer to create a top-notch e-commerce website for selling services. Key aspects of the project: - Development of a user-friendly, intuitive interface - Secure payment gateway integration - Responsive design adaptable to various devices - SEO-friendly structure Ideal candidates should have: - Proven experience in website development, particularly e-commerce platforms - Strong understanding of UI/UX principles - Excellent skills in web security measures - Proficiency in SEO strategies and techniques",
+   "author": "",
+   "created": 1796825069.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "d31acc244e72bead",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "web developer"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Seeking-com-Meets-Bumble-need",
+   "title": "Seeking.com Meets Bumble 2.0 I need a website developer!!",
+   "text": "The Hottest Dating Website, Where Chemistry Meets Generosity :) Project Name: The Gifted Date Project Type: Website Design & Full Membership Platform Development Target Launch Date: February 14, 2027 Hiring: Immediately PROJECT OVERVIEW I am seeking a highly skilled and creative website designer/developer to design and develop The Gifted Date, an upscale luxury dating membership platform. The Gifted Date is being created as a sophisticated alternative to traditional dating websites, centered around intentional connections, generosity, thoughtfulness, and meaningful relationships. This is a serious business project with plans for long-term growth and expansion. I am looking for someone who can deliver both an exceptional luxury website design and a fully functional membership platform. 1. DESIGN & BRAND DIRECTION The website must communicate luxury, exclusivity, romance, and sophistication. The desired aesthetic includes: * Black, champagne, ivory, and antique gold color palette. * Elegant editorial-style typography. * High-end romantic and lifestyle photography. * Sophisticated animations and transitions. * Clean, modern navigation. * Premium mobile and desktop experiences. I already have a visual concept and design inspiration that will be shared with the selected freelancer. The finished website should feel like an exclusive luxury membership brand rather than an ordinary dating website. 2. REQUIRED WEBSITE PAGES The website should include: * Homepage * Our Philosophy * How",
+   "author": "",
+   "created": 1796823792.0,
+   "extra": "תקציב: 3000.0-5000.0 USD",
+   "kind": "post",
+   "id": "2f3b4700031bf5d1",
+   "score": 8,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/wordpress/Fix-WooCommerce-Mobile-Layout-Issues",
+   "title": "Fix WooCommerce Mobile Layout Issues",
+   "text": "I need help improving my WooCommerce store’s header and footer, mobile view, and a few minor site tweaks. The first priority is fixing mobile display issues. I have all the pages designed all you have to make a Header and footer with my ref website. And you have to do is link pages and check if the the product is landing on its page and homepage. Please make the layout responsive and easy to use on common mobile screen sizes while ensuring the WooCommerce shopping and checkout flow works properly. Once the mobile issues are addressed, I also need the header navigation, logo, footer links, and footer layout reviewed and adjusted as needed.",
+   "author": "",
+   "created": 1796823098.0,
+   "extra": "תקציב: 10.0-11.0 USD",
+   "kind": "post",
+   "id": "909c7475228da562",
+   "score": 5,
+   "matched": [
+    "website",
+    "woocommerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/social-media-management/Instagram-News-Content-Creator-Poster",
+   "title": "**Instagram News Content Creator & Poster Designer (Toronto | Long-Term | Remote)**",
+   "text": "**About Us** We're a fast-growing Instagram news page covering Toronto, the GTA and Canada. We share true, timely and eye-catching news with a large and engaged audience. We're looking for a creative, reliable freelancer to join us long-term and help take the page to the next level. **What You'll Do** - Follow major Toronto and Canadian news pages (like 6ixBuzz, Toronto Culture, RTN, blogTO, Narcity Toronto, CP24 and CityNews Toronto) to spot trending stories early - Confirm every story with a trusted source (CP24, CTV, CBC, Global News, Toronto Police or government websites) before posting. We only post 100% true news. - Design bold, eye-catching news posters with short, punchy headlines, using our branded template - Write short, catchy captions with relevant hashtags - Post regularly on Instagram, including daily stories - Create original posters only. Never copy other pages' graphics, videos or captions. **What We're Looking For** - Strong design skills in Canva, Photoshop or similar tools - Good knowledge of Toronto, GTA and Canadian news and culture - Fast, dependable and available daily, including some evenings and weekends - Clear, simple English writing - A portfolio of social media posts or news graphics - Experience growing an Instagram page is a big plus **Pay** - **$0.05 (5 cents) for every new follower** gained from your posts, which is **$500 for every 10,000 followers** - Followers are tracked through Instagram Insights (\"Follows\" on each post) - Paid monthly -",
+   "author": "",
+   "created": 1796843173.0,
+   "extra": "תקציב: 250.0-750.0 CAD",
+   "kind": "post",
+   "id": "0ba090c557f52500",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/WooCommerce-Store-for-Physical-Products",
+   "title": "WooCommerce Store for Physical Products",
+   "text": "I am looking for a skilled WordPress & WooCommerce developer to build a fast, mobile-friendly e-commerce store from scratch. Key Requirements: • Clean, modern, and responsive design (Mobile-first approach). • Setup of WooCommerce with basic pages (Home, Shop, Product Page, Cart, Checkout, Policies). • Integration of Indian Payment Gateway (Razorpay / Cashfree) and Shipping aggregator (Shiprocket). • Basic SEO setup and speed optimization (fast loading time). • Easy-to-manage backend so I can add/edit products myself later.",
+   "author": "",
+   "created": 1796841753.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "9234cc189844a98a",
+   "score": 6,
+   "matched": [
+    "e-commerce",
+    "wordpress",
+    "woocommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/adobe-xd/Awesome-Creative-Graphical-Web-Design",
+   "title": "Awesome/Creative Graphical Web Design, Social Platform Branding",
+   "text": "I’m spearheading a new social-media-meets-service hub that will seamlessly unite Business, Education & Community, Health, Lifestyle & Technology, and Travel, Shopping & Local Services, while also offering users a secure digital vault. The primary goal is to help people connect with one another and with their communities, so every design decision must reinforce that purpose. Visually, I need a modern, professional look that still feels welcoming the moment someone lands on the site. This first phase is 100 % graphical. Once the creative direction is locked, we may commission the front-end build, so layered source files and clear component naming are essential. The name of the Project is DontForget.me Key deliverables • Complete brand identity (colour palette, typography, iconography, usage guidelines). • Distinctive logo in scalable vector formats. • High-fidelity desktop & mobile mock-ups for the home page plus at least two core internal layouts that demonstrate navigation flow and call-to-action placement. • UI kit/style guide covering buttons, forms, alerts and card components to ensure consistency as the platform scales. • A refreshed design concept for myUKpost.com that aligns visually and functionally with the new brand, including revised homepage hero, content blocks and footer treatment. Acceptance criteria • Designs clearly showcase how the three sector clusters (and the digital vault) are surfaced for intuitive exploration. • All typography legible at common breakpoi",
+   "author": "",
+   "created": 1796833500.0,
+   "extra": "תקציב: 18.0-36.0 GBP",
+   "kind": "post",
+   "id": "ac8a0d3b0affb637",
+   "score": 4,
+   "matched": [
+    "web design"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Boost-Shopping-Ads-CRO",
+   "title": "Boost Shopping Ads and CRO",
+   "text": "I need ongoing marketing support to increase online sales through Google Shopping and Meta Ads, combined with conversion rate optimisation for my online store. ﻿ Please help plan, launch, manage, and optimise campaigns across Google Shopping and Meta Ads, including tracking performance and improving return on ad spend. I also want practical CRO improvements that make it easier for customers to find products, understand what they are buying, and complete checkout. ﻿ Key areas to improve include: - Product pages speed - Homepage, menus and product discovery - Hands-on DTC paid ads experience on WooCommerce for US & EU markets - Deep troubleshooting & optimization knowledge for Google Shopping, Google Ads & Meta Ads - Ability to create ad creatives & English ad copy for US/EU audiences - Strong CRO skills to diagnose high bounce & low conversion issues - Data-driven mindset for weekly reviews & A/B testing - Familiarity with the core network life, page speed, structure, content, etc. has a significant impact on advertising quality scores and SEO. - Product & pricing analysis skills; proficient with AI tools for workflow efficiency I expect clear recommendations, implementation support where applicable, and regular performance reporting with actionable next steps. ﻿ ﻿ Contractor (not full-time) | DTC E-commerce (US & EU markets) Our store’s hosting, caching, database & Core Web Vitals are fully optimized. We seek an experienced digital marketing contractor to manage paid ads, lan",
+   "author": "",
+   "created": 1796826763.0,
+   "extra": "תקציב: 200.0-250.0 USD",
+   "kind": "post",
+   "id": "5478d00fc3c5c7d4",
+   "score": 6,
+   "matched": [
+    "online store",
+    "e-commerce",
+    "woocommerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/frontend-development/Optimize-Criclive-Performance-SEO",
+   "title": "Optimize Criclive.in Performance and SEO",
+   "text": "Project Title: Frontend, Backend, and SEO Optimization for Criclive.in Project Overview: We are looking for an experienced full-stack web developer and SEO specialist to upgrade and optimize Criclive.in (criclive.in), a live cricket and sports platform. The goal is to improve page speed, mobile usability, backend stability and data handling, and search engine visibility across live scores, match pages, series, news, and community sections. Key Deliverables: * Frontend Optimization * Refine UI/UX, navigation, and responsive layouts across mobile, tablet, and desktop viewports. * Improve layout and readability for live scorecards, match schedules, squads, news articles, and timeline/community pages. * Optimize asset delivery, image sizing and compression, layout stability, and Core Web Vitals for fast page loads during high-traffic match hours. * Backend & Performance Optimization * Audit and optimize backend scripts, database queries, caching, and API/data feed handling so live updates and dynamic pages run smoothly under heavy traffic. * Improve error handling, security hygiene, and server response times across existing modules and admin workflows. * Technical & On-Page SEO * Audit and improve crawlability, indexation, clean URL routing, canonical tags, XML sitemaps, and robots.txt configuration. * Implement dynamic meta titles, meta descriptions, heading hierarchy (H1–H3), internal linking, and relevant JSON-LD structured data (schema markup) for sports/news/event pages. * P",
+   "author": "",
+   "created": 1796820906.0,
+   "extra": "תקציב: 500000.0-1000000.0 INR",
+   "kind": "post",
+   "id": "3c0695a1a3a05559",
+   "score": 5,
+   "matched": [
+    "web developer",
+    "frontend"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Build-Simple-Business-Websithnvvbbce",
+   "title": "Build a Simple Business Websithnvvbbce",
+   "text": "I need a straightforward website with a Home page and Contact page. The site should be clean, professional, mobile-friendly, and easy for visitors to navigate. Please create the basic website structure and ensure the contact page includes a clear way for visitors to get in touch.",
+   "author": "",
+   "created": 1796820484.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "e6e465f65613c851",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Optimizar-Conversiones-Google-Ads-con",
+   "title": "Optimizar Conversiones Google Ads con GTM",
+   "text": "Busco un especialista con experiencia comprobable en Google Tag Manager (GTM) y Google Ads (Tracking / Conversiones) ubicado en Colombia, para corregir y dejar 100% operativa la medición de conversiones en nuestra página web en WordPress. CONTEXTO DEL PROBLEMA ACTUAL: Actualmente nuestra cuenta de Google Ads está registrando conversiones infladas y duplicadas porque cada clic en el ícono flotante de WhatsApp o en el encabezado se cuenta como conversión principal (\"todas por clic\"). Necesitamos pasar a medir exclusivamente cotizaciones calificadas reales. TAREAS TÉCNICAS A REALIZAR (3 PUNTOS): 1. Conversión Principal — Formulario \"Solicitar cotización\": - En la portada de nuestra web tenemos un cotizador rápido (1. Ciudad de origen, 2. País/ciudad de destino, 3. Peso aproximado) con un botón verde (\"Cotizar por WhatsApp ahora\") que redirige a WhatsApp. - Nuestro desarrollador web dejará configurado un ID único (#btn-cotizar-whatsapp) y un disparo en el dataLayer (evento: \"solicitud_cotizacion\") al validar los 3 campos antes de abrir WhatsApp. - Necesitamos que configures el activador en GTM escuchando ese evento/botón y lo conectes a la conversión principal de Google Ads (\"Solicitud de cotización\") con conteo de UNA (1) conversión por clic (pasando destino y peso como parámetros si es posible). 2. Unificar y degradar clics simples de WhatsApp: - Unificar en un solo activador/evento por visita los clics al ícono flotante de WhatsApp y al botón del encabezado (excluyendo el botó",
+   "author": "",
+   "created": 1796859098.0,
+   "extra": "תקציב: 40.0-70.0 USD",
+   "kind": "post",
+   "id": "5882fbf5c24ecd6c",
+   "score": 4,
+   "matched": [
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Prosta-strona-ofert-podr",
+   "title": "Prosta strona ofert podróży",
+   "text": "Stworzenie strony internetowej WordPress + WooCommerce – portal podróżniczy Łowcy Podróży Poszukuję doświadczonego freelancera, który stworzy nowoczesną, przejrzystą i prostą w obsłudze stronę internetową dla rozwijającej się marki podróżniczej Łowcy Podróży. Strona referencyjna pod względem funkcjonalności: https://taniolocik.pl/ Zależy mi na podobnym modelu funkcjonalnym, jednak z własną identyfikacją wizualną i indywidualnym wyglądem strony. 1. Charakter działalności Łowcy Podróży to marka zajmująca się wyszukiwaniem atrakcyjnych cenowo podróży na własną rękę, obejmujących przede wszystkim loty i noclegi. Obecnie działalność prowadzona jest głównie za pośrednictwem Facebooka. Strona internetowa ma usprawnić prezentowanie ofert, komunikację z odbiorcami oraz sprzedaż usług. Nie potrzebuję automatycznej wyszukiwarki lotów, integracji API przewoźników ani systemu rezerwacji hoteli. Wszystkie propozycje wyjazdów będą wyszukiwane i dodawane przeze mnie ręcznie. 2. Strona główna Nowoczesny, estetyczny wygląd o charakterze podróżniczym. Sekcja najnowszych i wyróżnionych okazji podróżniczych. Sekcja indywidualnego wyszukiwania podróży. Krótkie przedstawienie marki oraz sposobu działania. Odnośniki do mediów społecznościowych. Przejrzysta nawigacja. 3. Katalog ofert podróżniczych Możliwość samodzielnego dodawania, edytowania, duplikowania i archiwizowania ofert z poziomu panelu WordPress. Każda oferta powinna posiadać własną podstronę oraz indywidualny adres URL, który będzie można",
+   "author": "",
+   "created": 1796835943.0,
+   "extra": "תקציב: 750.0-1250.0 USD",
+   "kind": "post",
+   "id": "91ac81918c798c04",
+   "score": 5,
+   "matched": [
+    "wordpress",
+    "woocommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/everyday-care",
+   "title": "everyday care",
+   "text": "I need a complete, affordable Shopify store focused on beauty, wellness, fitness, health, and personal care products. The store will primarily serve people focused on fitness, health, and personal care, with product categories covering Skincare products, Haircare products, and Fitness and self-care products. Please create a professional, easy-to-navigate storefront that is designed to build trust and support sales. I want the store setup to include a cohesive theme, clear product organization, engaging product pages, mobile-friendly design, and essential Shopify configuration needed for customers to browse and purchase smoothly. The finished store should feel polished and ready to launch, with a strong focus on conversion-friendly design and practical recommendations for products, apps, or features that can help improve its chances of generating sales.",
+   "author": "",
+   "created": 1796828600.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "748b93a6e869ee28",
+   "score": 4,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/adobe-lightroom/Product-Photo-Cleanup-Background-Removal",
+   "title": "Product Photo Cleanup and Background Removal - 09/12/2026 20:30 EST",
+   "text": "I need product photos prepared for social media, marketing, and online store use. The main focus is professional photo cleanup, retouching, color correction, and accurate background removal. Each final image should have a transparent background suitable for online stores, with clean edges around the product and a polished, natural appearance. Please use Adobe Photoshop, Lightroom, or equivalent professional tools to ensure consistent, high-quality results. Deliver the edited product images in a web-ready format with transparent backgrounds.",
+   "author": "",
+   "created": 1796867053.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "ce6ffa77a2144b02",
+   "score": 4,
+   "matched": [
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/customer-service/teri-Destek-Personeli",
+   "title": "Türkçe Müşteri Destek Personeli",
+   "text": "Web projelerimiz ve klinik yönetim programlarımız için sadece Türkçe müşteri desteği sağlayacak bir personel arıyorum. Görev kapsamında Telefon , WhatsApp, Canlı Chat ve E-posta üzerinden müşterilerimizin taleplerini karşılamanızı, özellikle web sitesi kullanımı ve teknik sorunlar konusunda yardımcı olmanızı bekliyorum. Müşterilerle nazik, anlaşılır ve çözüm odaklı iletişim kurabilmeniz önemlidir. Aranılan kriterler: Anadil olarak Türkçe konuşma, yazma, okuma. Daha önce sağlık konusunda satış, web sitesi yönetimi , uygulama satışı ve teknik destek konularında iş yapmış olmak tercih sebebidir. Çalışma saatleri: Pazar günü hariç haftanın her günü Türkiye (+3 GMT )saati ile 09:00-18:00 arası",
+   "author": "",
+   "created": 1796864507.0,
+   "extra": "תקציב: 2.0-8.0 USD",
+   "kind": "post",
+   "id": "eff4e7a0c25ce537",
+   "score": 4,
+   "matched": [
+    "web site"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/vue-js/Polish-Speaking-Junior-Web-Developer",
+   "title": "Polish Speaking Junior Web Developer Needed",
+   "text": "I need a Polish-speaking junior developer to work with me full-time on building web panels and web applications. You should be comfortable creating responsive interfaces using HTML, CSS i JavaScript, with practical knowledge of React lub Vue. The work will involve implementing frontend features, improving existing screens, and collaborating closely with me throughout the development process. Please share examples of web applications, dashboards, or interface work you have completed, along with your availability for full-time collaboration.",
+   "author": "",
+   "created": 1796857553.0,
+   "extra": "תקציב: 750.0-1500.0 USD",
+   "kind": "post",
+   "id": "06a1659557b5cd4d",
+   "score": 6,
+   "matched": [
+    "web app",
+    "web developer",
+    "frontend"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/video-editing/Social-Media-Marketer-for-CELPIPBRO",
+   "title": "Social Media Marketer for CELPIPBRO Web App (Reels + Regular Posts)",
+   "text": "About the product: CELPIPBRO (celpipbro.ca) is an AI-powered practice tool for the CELPIP General English test. Users practise Speaking and Writing tasks with real exam timers and get instant AI feedback and band-score estimates. What you'll do: Create 2 short videos per week (Instagram Reels, YouTube Shorts, TikTok) showing the tool's features in action Create and upload 3–5 regular posts per week (tips, carousels, feature highlights) Manage and grow our social media pages Promote the app in relevant online communities Suggest and test new content ideas Send a short weekly report (posts published, reach, clicks, sign-ups) Requirements: Proven social media marketing experience (please share links to past work) Comfortable with short-form video editing (CapCut, Canva, or similar) Strong written and spoken English Consistent and reliable with posting schedules Experience marketing education or app products is a plus To apply: Include a short sample reel idea or script (30–45 seconds) for promoting CELPIPBRO's Speaking practice feature. Generic proposals will not be considered. Structure: Paid 2-week trial to start, then an ongoing monthly arrangement based on performance.",
+   "author": "",
+   "created": 1796845585.0,
+   "extra": "תקציב: 20.0-50.0 CAD",
+   "kind": "post",
+   "id": "d0f3bc2c536e4fe7",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/full-stack-development/Secure-SaaS-Workflow-MVP-Development",
+   "title": "Secure SaaS Workflow MVP Development",
+   "text": "Freelance Project: Build a Secure SaaS Web App MVP Project Description I am looking for an experienced full-stack developer to help build the initial structure and MVP of a cloud-based business web application. The application will allow companies to manage internal requests and approval workflows through a simple, user-friendly interface. Initial Scope: * Modern, responsive web application. * User registration and company accounts. * User roles and permissions. * Custom request forms. * Configurable approval workflows. * Basic dashboard and request tracking. * Secure database and file storage. Technical Requirements: * Modern, scalable technology stack. * Clean, well-organized and documented source code. * GitHub repository under my ownership. * Full ownership and control of source code, database and deployment. * Secure architecture with proper data isolation between companies. * Easy handover so another developer can continue the project independently. Important: This is an initial MVP experiment. I prefer a cost-effective solution with a clear scope, rather than an expensive full-scale development. Please provide: 1. Your proposed technology stack. 2. Estimated development time. 3. Your fixed-price quotation. 4. Examples of similar projects. Budget: Please submit your most competitive fixed-price offer. I will consider developers who can deliver clean, secure and transferable code within a limited budget.",
+   "author": "",
+   "created": 1796843791.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "68fbc820666f4975",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%99%D7%AA%D7%95%D7%A8%20%D7%A0%D7%96%D7%99%D7%9C%D7%95%D7%AA&query_place_id=ChIJc3suQ3tLHRURwxBpKl9_4PQ",
+   "title": "איתור נזילות",
+   "text": "שרברב · דרך מנחם בגין 144, תל אביב-יפו, ישראל · ⭐ 5 (3 ביקורות) · 📞 ⁦+972 50-992-2292⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 50-992-2292",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "שרברב"
+   ],
+   "matched": [],
+   "id": "e21cd47e5db5afef",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%98%D7%95%D7%A8%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91%20-%20%D7%94%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%98%D7%95%D7%A8%20%D7%A9%D7%9C%D7%9A&query_place_id=ChIJ7RXTNHtNHRURwGbaEX7YvoU",
+   "title": "אינסטלטור תל אביב - האינסטלטור שלך",
+   "text": "שרברב · תל אביב · ⭐ 5 (10 ביקורות) · 📞 ⁦+972 3-375-1974⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 3-375-1974",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "שרברב"
+   ],
+   "matched": [],
+   "id": "cbfdefd21ff35253",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%98%D7%95%D7%A8%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91-%D7%A9%D7%A8%D7%91%D7%A8%D7%91%20%D7%9C%D7%95%D7%A7%D7%90%D7%9C%20%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%A6%D7%99%D7%94&query_place_id=ChIJc8FLh9VNHRURQWnIwnHw-Sk",
+   "title": "אינסטלטור בתל אביב-שרברב לוקאל אינסטלציה",
+   "text": "שרברב · בוגרשוב 47, תל אביב-יפו, 6314511, ישראל · ⭐ 4.8 (19 ביקורות) · 📞 ⁦+972 55-970-4343⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 55-970-4343",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "שרברב"
+   ],
+   "matched": [],
+   "id": "9884760c13a91981",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%9E%D7%95%D7%A1%D7%9E%D7%9A%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91&query_place_id=ChIJYca6WfJLHRURMvB4HkJ5JSY",
+   "title": "חשמלאי מוסמך תל אביב",
+   "text": "חשמלאי · תל אביב · ⭐ 5 (8 ביקורות) · 📞 ⁦+972 54-712-2851⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-712-2851",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "3695aa45180647af",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A8%20%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91&query_place_id=ChIJdUqlp059mUoRcmifHWgL48U",
+   "title": "אור חשמלאי תל אביב",
+   "text": "חשמלאי · תל אביב · ⭐ 5 (16 ביקורות) · 📞 ⁦+972 54-758-6144⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-758-6144",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "5b9332bd39574281",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A8%20%D7%95%D7%96%D7%99%D7%95%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%97%D7%A9%D7%9E%D7%9C&query_place_id=ChIJ3yHd2X1MHRURlp1Pboa4biA",
+   "title": "אור וזיו שירותי חשמל",
+   "text": "חשמלאי · שלמה אבן גבירול 96, תל אביב-יפו, 6404623, ישראל · ⭐ 4.7 (45 ביקורות) · 📞 ⁦+972 52-301-3000⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 52-301-3000",
+   "score": 9,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "b288f6761c37dd0c",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%94%D7%95%D7%93%20%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%9E%D7%95%D7%A1%D7%9E%D7%9A%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91&query_place_id=ChIJyc8WaDxLHRURp0n0GTLxXbw",
+   "title": "אהוד חשמלאי מוסמך בתל אביב",
+   "text": "חשמלאי · תל אביב · ⭐ 4.5 (8 ביקורות) · 📞 ⁦+972 55-999-2321⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 55-999-2321",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "95e537df9821ea4c",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%9E%D7%95%D7%A1%D7%9E%D7%9A%20%D7%90%D7%A8%D7%96%20%D7%A7%D7%9C%D7%99%D7%99%D7%9F&query_place_id=ChIJs1eIkr48JwsRJzfXMdz7Xm0",
+   "title": "חשמלאי מוסמך ארז קליין",
+   "text": "חשמלאי · תל אביב · ⭐ 5 (51 ביקורות) · 📞 ⁦+972 54-444-6268⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-444-6268",
+   "score": 10,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "e1eed11ab138da6e",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%9C%D7%95%D7%A0%D7%99%D7%9D+%D7%97%D7%95%D7%9E%D7%A8%D7%99+%D7%91%D7%A0%D7%99%D7%99%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "אלונים חומרי בניין",
+   "text": "hardware · גולדה מאיר 31 חיפה · 📞 ⁦04-677-1657⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-677-1657",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "hardware"
+   ],
+   "matched": [],
+   "id": "6b1aca64bbba2aae",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A6%D7%94+%D7%9E%D7%90%D7%A0%D7%A6%D7%B3+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "פיצה מאנצ׳",
+   "text": "מזון מהיר · מחניים 3 חיפה · 📞 ⁦+97248102091⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97248102091",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מזון מהיר"
+   ],
+   "matched": [],
+   "id": "6071b3e1c8c16043",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Lior+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Lior",
+   "text": "קוסמטיקה · חיפה · 📞 ⁦04839032⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04839032",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "קוסמטיקה"
+   ],
+   "matched": [],
+   "id": "624ead2e477407fa",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%92%D7%95%D7%90%D7%99%D7%A1%D7%98%D7%99%D7%AA+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "אגואיסטית",
+   "text": "מספרה · דרך הים 5 חיפה · 📞 ⁦+972523786386⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972523786386",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מספרה"
+   ],
+   "matched": [],
+   "id": "c64aa6456b23cfea",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%A2%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "שען",
+   "text": "hardware · דרך הים 5 חיפה · 📞 ⁦+972528029671⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972528029671",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "hardware"
+   ],
+   "matched": [],
+   "id": "a0f380729d268119",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%91%D7%99%D7%AA+%D7%A9%D7%9C+%D7%91%D7%90%D7%A0%D7%99+%D7%95%D7%93%D7%99%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "הבית של באני ודין",
+   "text": "גן ילדים · דרך הים 15 חיפה · 📞 ⁦+97248102271⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97248102271",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "גן ילדים"
+   ],
+   "matched": [],
+   "id": "137d3234b651052b",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%9E%D7%A8%D7%A7%D7%97%D7%AA+%D7%9C%D7%90%D7%95%D7%9F+%D7%A4%D7%90%D7%A8%D7%9D+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "בית מרקחת לאון פארם",
+   "text": "בית מרקחת · חיפה · 📞 ⁦+97248381979⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97248381979",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "בית מרקחת"
+   ],
+   "matched": [],
+   "id": "3eab6eaf2c18962a",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%91%D7%A8+%D7%A2%D7%9C+%D7%90%D7%A8%D7%91%D7%A2+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "חבר על ארבע",
+   "text": "חנות חיות · פיק\"א 5 חיפה · 📞 ⁦+97248340905⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+97248340905",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "חנות חיות"
+   ],
+   "matched": [],
+   "id": "b8a50c5740d9e4e2",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9B%D7%9C%D7%9C%D7%99%D7%AA+-+%D7%90%D7%A8%D7%9E%D7%95%D7%9F+-+%D7%9E%D7%A8%D7%9B%D7%96+%D7%9E%D7%A7%D7%A6%D7%95%D7%A2%D7%99+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "כללית - ארמון - מרכז מקצועי",
+   "text": "מרפאה · הנביאים 18 חיפה · 📞 ⁦04-8351666⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8351666",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מרפאה"
+   ],
+   "matched": [],
+   "id": "1a632a53cdbbff5b",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%99%D7%99%D7%91%D7%95%D7%A8%D7%99+%D7%94%D7%A7%D7%A8%D7%99%D7%95%D7%AA+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "אייבורי הקריות",
+   "text": "computer · החרושת חיפה · 📞 ⁦04-8422444⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8422444",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "computer"
+   ],
+   "matched": [],
+   "id": "377eec8ff84d8302",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%95%D7%95%D7%90%D7%A8%D7%9E%D7%94+%D7%A6%27%D7%A7+%D7%A4%D7%95%D7%A1%D7%98+%D7%97%D7%90%D7%96%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "שווארמה צ'ק פוסט חאזן",
+   "text": "מזון מהיר · שדרות ההסתדרות 58 חיפה · 📞 ⁦048416560⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "048416560",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מזון מהיר"
+   ],
+   "matched": [],
+   "id": "18a50e9b01590068",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%9E%D7%A8%D7%A7%D7%97%D7%AA+%D7%B4%D7%A2%D7%9C%D7%99%D7%94%D7%B4+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "בית מרקחת ״עליה״",
+   "text": "בית מרקחת · חיפה · 📞 ⁦+972 50-795-1840⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 50-795-1840",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "בית מרקחת"
+   ],
+   "matched": [],
+   "id": "64440e368cd91a70",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%A0%D7%93%D7%95%D7%95%D7%99%D7%A5%27+%D7%91%D7%A8+%D7%91%D7%A8%D7%9B%D7%94+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "סנדוויץ' בר ברכה",
+   "text": "מזון מהיר · שבתאי לוי 12 חיפה · 📞 ⁦048524394⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "048524394",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מזון מהיר"
+   ],
+   "matched": [],
+   "id": "8c842605d30c5952",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A2%D7%95%D7%A0%D7%95%D7%AA+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "עונות",
+   "text": "מסעדה · יוחאי בן נון חיפה · 📞 ⁦048550555⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "048550555",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מסעדה"
+   ],
+   "matched": [],
+   "id": "f22738c111fab2e7",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%95%D7%9C%D7%93%D7%99%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "רולדין",
+   "text": "מאפייה · חורב 18 חיפה · 📞 ⁦04-811-1445⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-811-1445",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "9104493dfe858581",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%99%D7%9E%D7%99+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "מימי",
+   "text": "מספרה · חיפה · 📞 ⁦048254367⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "048254367",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מספרה"
+   ],
+   "matched": [],
+   "id": "a820d7576bb7a10f",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%95%D7%A0%D7%93%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%94+%D7%9C%D7%99%D7%91%D7%9C+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "קונדיטוריה ליבל",
+   "text": "מאפייה · ארלוזורוב 8א חיפה · 📞 ⁦04-867-4002⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-867-4002",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "1d3cd243402503c9",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%96%D7%91%D7%A7%D7%A6%D7%94+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "אוזבקצה",
+   "text": "מסעדה · חיפה · 📞 ⁦0527598559⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "0527598559",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מסעדה"
+   ],
+   "matched": [],
+   "id": "aad3e18d073b459e",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Good+Baguette+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Good Baguette",
+   "text": "בית קפה · חיפה · 📞 ⁦+972 54-907-0242⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-907-0242",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "בית קפה"
+   ],
+   "matched": [],
+   "id": "6fc0353298519da6",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%98%D7%9C-%D7%9E%D7%99%D7%A8+%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99%D7%A7%D7%94+%D7%91%D7%A2%22%D7%9E+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "טל-מיר אלקטרוניקה בע\"מ",
+   "text": "radiotechnics · חיפה · 📞 ⁦+972 54-544-5616⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-544-5616",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "radiotechnics"
+   ],
+   "matched": [],
+   "id": "d35ba1dabdd432ec",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%9C%D7%99+%D7%91%D7%99%D7%98%D7%95%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "אלי ביטון",
+   "text": "מספרה · חיפה · 📞 ⁦+972 52-248-1373⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 52-248-1373",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מספרה"
+   ],
+   "matched": [],
+   "id": "53b05a06577ca634",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Zetsy+Burger+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Zetsy Burger",
+   "text": "מזון מהיר · חיפה · 📞 ⁦+972 8863⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 8863",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מזון מהיר"
+   ],
+   "matched": [],
+   "id": "4bad761ffec451e2",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A8%D7%A0%D7%99%D7%9D+%D7%A9%D7%95%D7%A7+%D7%A4%D7%99%D7%A8%D7%95%D7%AA+%D7%95%D7%99%D7%A8%D7%A7%D7%95%D7%AA+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "אורנים שוק פירות וירקות",
+   "text": "סופרמרקט · חיפה · 📞 ⁦+972 4-692-2255⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "יש רק: m.facebook.com",
+   "kind": "business",
+   "phone": "+972 4-692-2255",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "סופרמרקט"
+   ],
+   "matched": [],
+   "id": "6d3cb95274ddde9a",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%99%D7%99%D7%9F+%D7%95%D7%94%D7%A1%D7%99%D7%92%D7%A8+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "יין והסיגר",
+   "text": "alcohol · חיפה · 📞 ⁦+972 4-8104757⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 4-8104757",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "alcohol"
+   ],
+   "matched": [],
+   "id": "ef137139fb35efd3",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%91%D7%94+%D7%A4%D7%90%D7%A8%D7%98%D7%A1-+%D7%90%D7%91%D7%99%D7%96%D7%A8%D7%99%D7%9D+%D7%9C%D7%A8%D7%9B%D7%91+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "בבה פארטס- אביזרים לרכב",
+   "text": "car_parts · שדרות ההסתדרות 68 חיפה · 📞 ⁦04-8816337⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8816337",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "car_parts"
+   ],
+   "matched": [],
+   "id": "555c395ddb5470e0",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Amitea+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Amitea",
+   "text": "tea · חיפה · 📞 ⁦+972586622494⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "יש רק: www.facebook.com",
+   "kind": "business",
+   "phone": "+972586622494",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "tea"
+   ],
+   "matched": [],
+   "id": "319a7ec1164cc378",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A4%D7%A0%D7%99+%D7%91%D7%99%D7%92+%D7%93%D7%99%D7%9C+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "אופני ביג דיל",
+   "text": "bicycle · חיפה · 📞 ⁦+972 8525056⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 8525056",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "bicycle"
+   ],
+   "matched": [],
+   "id": "fd9ffe96d6a949c0",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Bujule+Haifa+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Bujule Haifa",
+   "text": "בית קפה · דרך בר יהודה 111 חיפה · 📞 ⁦+972 548112238⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 548112238",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "בית קפה"
+   ],
+   "matched": [],
+   "id": "df0433b267dc74b4",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%95%D7%9E%D7%95%D7%A1+%D7%96%D7%99%D7%95+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "חומוס זיו",
+   "text": "מסעדה · טרומפלדור 54 חיפה · 📞 ⁦04-8123336⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8123336",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מסעדה"
+   ],
+   "matched": [],
+   "id": "fa46f4287b262790",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Flavio+Fresh+Pasta+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Flavio Fresh Pasta",
+   "text": "מסעדה · סירקין 3 חיפה · 📞 ⁦+972772238002⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972772238002",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מסעדה"
+   ],
+   "matched": [],
+   "id": "18687a3ef626a644",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%95%D7%A1%D7%9A+%D7%A9%D7%9C%D7%99+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "המוסך שלי",
+   "text": "מוסך · הסדנה 5 חיפה · 📞 ⁦+972544886389⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972544886389",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מוסך"
+   ],
+   "matched": [],
+   "id": "199b625ca18342ff",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%95%D7%93%D7%99%D7%90%D7%95+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "רודיאו",
+   "text": "פאב · בלפור 23 חיפה · 📞 ⁦0544707952⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "0544707952",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "פאב"
+   ],
+   "matched": [],
+   "id": "18cf2cd771d108e9",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%95%D7%93%D7%99%D7%A1+MARKET+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "רודיס MARKET",
+   "text": "מכולת · חיפה · 📞 ⁦048122777⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "048122777",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מכולת"
+   ],
+   "matched": [],
+   "id": "22bc148dbb3b28c3",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%A9%D7%9E%D7%9C+%D7%9E%D7%A6%D7%94+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "חשמל מצה",
+   "text": "מוסך · חיפה · 📞 ⁦04-8254313⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8254313",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מוסך"
+   ],
+   "matched": [],
+   "id": "eea6f36a9f9643e9",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A6%D7%9E%D7%99%D7%92%D7%99+%D7%9E%D7%A6%D7%94+%D7%91%D7%A2%22%D7%9E+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "צמיגי מצה בע\"מ",
+   "text": "מוסך · משה גוטל לוין 34 חיפה · 📞 ⁦04-8247199⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8247199",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מוסך"
+   ],
+   "matched": [],
+   "id": "55b4bb295f8bf5c4",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Smart+Point+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Smart Point",
+   "text": "electronics_repair · אוסקר שינדלר 7 חיפה · 📞 ⁦054-3900358⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "054-3900358",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "electronics_repair"
+   ],
+   "matched": [],
+   "id": "f8c41bc6be7da85e",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%9C%D7%90%D7%A4%D7%9C+%D7%90%D7%95%D7%A8%D7%99%D7%95%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "פלאפל אוריון",
+   "text": "מזון מהיר · הרצליה 14 חיפה · 📞 ⁦0528055532⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "0528055532",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מזון מהיר"
+   ],
+   "matched": [],
+   "id": "beee525c7126ee56",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%AA+%D7%90%D7%A8%D7%99%D7%90%D7%9C+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "מאפיית אריאל",
+   "text": "מאפייה · חורב 13 חיפה · 📞 ⁦04-828-9278⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-828-9278",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מאפייה"
+   ],
+   "matched": [],
+   "id": "f7f2c6fef3efcd52",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9B%D7%9C%D7%9C%D7%99%D7%AA+-+%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F+%D7%91%D7%A8%D7%90%D7%95%D7%9F+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "כללית - בנימין בראון",
+   "text": "מרפאה · מרטין בובר 3 חיפה · 📞 ⁦04-8280300⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8280300",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מרפאה"
+   ],
+   "matched": [],
+   "id": "82c129b9a76bc136",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Victory+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Victory",
+   "text": "סופרמרקט · הרב רפאל אנקואה 32 חיפה · 📞 ⁦+972 4 833 0655⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 4 833 0655",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "סופרמרקט"
+   ],
+   "matched": [],
+   "id": "b6f1aa1ff7f9e593",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%95%D7%A4%D7%AA+%D7%97%D7%95%D7%9C%D7%99%D7%9D+%D7%9B%D7%9C%D7%9C%D7%99%D7%AA+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "קופת חולים כללית",
+   "text": "מרפאה · הבנים 7 חיפה · 📞 ⁦04-8232453⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8232453",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מרפאה"
+   ],
+   "matched": [],
+   "id": "4fd9c55d9a9c63ac",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A8%D7%99%D7%AA+%D7%97%D7%99%D7%99%D7%9D+%D7%90%D7%92%D7%95%D7%93%D7%94+%D7%94%D7%93%D7%93%D7%99%D7%AA+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "קרית חיים אגודה הדדית",
+   "text": "administrative · הגדוד העברי 52 חיפה · 📞 ⁦04-8413137, 1800-310-310⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8413137, 1800-310-310",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "administrative"
+   ],
+   "matched": [],
+   "id": "53cb104dfaf4ae69",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A8%D7%A7%D7%98+%D7%94%D7%A0%D7%99%D7%A6%D7%A0%D7%99%D7%9D+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "מרקט הניצנים",
+   "text": "סופרמרקט · ניצנים 16 חיפה · 📞 ⁦+972 52-8026970⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 52-8026970",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "סופרמרקט"
+   ],
+   "matched": [],
+   "id": "3ca87a66518b74e3",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9F+%D7%90%D7%A9%D7%9C+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "גן אשל",
+   "text": "גן ילדים · לסקוב, חיים (רא\"ל) 26 חיפה · 📞 ⁦04-8258643⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8258643",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "גן ילדים"
+   ],
+   "matched": [],
+   "id": "d7d865c53b6864a8",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=Maxim+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "Maxim",
+   "text": "מסעדה · הצדף 2 חיפה · 📞 ⁦04-8389919⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8389919",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "מסעדה"
+   ],
+   "matched": [],
+   "id": "69af9172c8f6d10d",
+   "found": 1796872284.3534
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A2%D7%93+%D7%91%27+%D7%97%D7%99%D7%A4%D7%94",
+   "title": "מועד ב'",
+   "text": "second_hand · שדרות שיקגו חיפה · 📞 ⁦04-8293067⁩",
+   "author": "",
+   "created": 1796872284.3534,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "04-8293067",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "second_hand"
+   ],
+   "matched": [],
+   "id": "c6b31005c63dd804",
+   "found": 1796872284.3534
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/web-development/Fix-Custom-Website-Menu-Links",
