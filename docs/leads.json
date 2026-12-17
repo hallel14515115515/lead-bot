@@ -1,16 +1,309 @@
 {
- "updated": 1797455279.336701,
+ "updated": 1797472077.2292273,
  "stats": {
   "reddit": 0,
-  "hackernews": 123,
+  "hackernews": 130,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
-  "apify_google_maps": 0,
-  "openstreetmap": 0
+  "apify_google_maps": 3,
+  "openstreetmap": 43
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-content-creation/Dental-Clinic-Prompt-Copywriting",
+   "title": "Dental Clinic AI Prompt Copywriting",
+   "text": "I need patient-focused AI prompts for a dental or cosmetic care clinic, designed specifically to create clear, SEO-friendly website pages for services and treatments. The prompts should guide AI-generated copy to be accurate, easy for patients to understand, and aligned with the tone and needs of a professional clinic website. They should support content that explains treatments, addresses common patient concerns, and encourages appropriate next steps without making unsupported medical claims. Please deliver well-structured, reusable prompts that can be adapted across different dental or cosmetic services.",
+   "author": "",
+   "created": 1797467323.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "1159f572de4dd0fc",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/3d-design/Cinematic-Dark-Luxury-Website",
+   "title": "Cinematic Dark Luxury 3D Website",
+   "text": "Design Competition: Immersive 3D & AI Website I’m looking for a talented web designer or creative developer to create an exceptional, immersive website. The vision is to build something that feels like entering a luxurious, fantasy-inspired world rather than visiting a conventional website. 1. Creative Direction The initial website should feature: * Overall aesthetic: Dark luxury, combining gothic romanticism, futuristic elements and sophisticated elegance. * Opening scene: An animated, lavish enchanted garden at night, featuring marble statues, ornate arches, reflective pools, glowing lanterns, roses and floating petals. * Cinematic animations: Smooth camera movements, magical particles, dynamic lighting and atmospheric visual effects. * 3D elements: Large iridescent glass spheres, floating translucent navigation panels and interactive visual elements. * Visual identity: Elegant typography, dark backgrounds, champagne-gold accents and holographic reflections. * Transitions: Smooth animations and scroll-triggered effects that gradually reveal different website sections. * Photography: Professional photographs displayed in elegant frames and gallery layouts, preserving their original backgrounds without artificial compositing. 2. 3D or AI Approach I’m open to different approaches to achieving the desired visual experience. You can use technologies such as Three.js and WebGL to create interactive 3D environments, or alternatively use AI-generated visuals, environments and anima",
+   "author": "",
+   "created": 1797466736.0,
+   "extra": "תקציב: 250.0-750.0 EUR",
+   "kind": "post",
+   "id": "8d7654652f23709f",
+   "score": 6,
+   "matched": [
+    "website",
+    "web designer",
+    "web design"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/seo/Marketing-Automation-for-Four-Websites",
+   "title": "AI Marketing Automation for Four Websites",
+   "text": "We are a UK-based construction group looking for an experienced AI automation developer and digital marketing specialist to build a centralised system for managing four business websites. Our objective is to use ChatGPT and OpenAI technology to manage daily SEO activities, website content, Google Ads PPC campaigns, keyword research, competitor analysis and performance reporting with minimal manual intervention. We require a complete working solution with ongoing automation. Our websites - Paverose.com – Driveways and landscaping - Paverose-Civils.com – Groundworks and civil engineering - Paverose-Env.com – Drainage and environmental services - PRLContracts.com – Refurbishment, bathrooms, kitchens and commercial refits Please also review the launch requirements for PRL Contracts. 1. ChatGPT and AI integration - OpenAI API integration. - WordPress REST API integration. - Make.com, n8n or equivalent automation platform. - Integration allowing us to manage marketing activities through ChatGPT. - Centralised management of all four websites. - Automated daily workflows. - Ability to issue instructions using natural language. - Approval controls for publishing and advertising expenditure. - Automated backups, activity logs and rollback functionality. 2. Automated daily SEO management Each website must have functionality for: - Tracking a minimum of 100 target keywords. - Daily keyword research and ranking monitoring. - Competitor keyword analysis. - Local and national UK SEO. - Auto",
+   "author": "",
+   "created": 1797463444.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "39c646a06569ceff",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sales/Close-Home-Service-Website-Sales",
+   "title": "Close Home Service Website Sales",
+   "text": "I need support identifying and contacting local home service businesses that do not have a website, with a focus on plumbers, electricians, cleaning services, landscaping services, contractors, and renovation businesses in any location. Your role will involve researching businesses with strong Google reviews, reaching out by phone, clearly explaining the value of a professional website, and closing sales for new website builds. The websites will help customers request bookings and wait for the business’s approval. Payment is $20 per completed sale. A successful sale is counted when a business agrees to purchase a new website through your outreach.",
+   "author": "",
+   "created": 1797460839.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "76b403dac9b5aedf",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-Creator-Subscription-Platform-40870414",
+   "title": "Build Creator Subscription Platform",
+   "text": "I need an adult-content creator profile and subscription website where members can pay monthly to access exclusive posts. The platform should include creator profiles, member registration and login, secure recurring subscription payments, and protected content access so only active subscribers can view exclusive posts. I will control creator onboarding, with only the site owner able to add new creators. Please build a clean, mobile-friendly website with an easy admin area for managing creators, memberships, subscriptions, and content. The finished site should be secure, straightforward to manage, and ready for creators to publish subscriber-only content.",
+   "author": "",
+   "created": 1797458577.0,
+   "extra": "תקציב: 50.0-None USD",
+   "kind": "post",
+   "id": "cd49b21b54d032f6",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Google-Ads-for-Queens-Dental",
+   "title": "Google Ads for Queens Dental Practice",
+   "text": "I am looking for professional digital marketing assistance for **Fedida Family Dentistry & Dental Spa** to develop a strong and effective Google Ads campaign, increase targeted website traffic, generate quality leads, and attract new patients. **Website:** https://fedidadentalspa.com/ ### 1. Target Locations Our dental office is conveniently located in the Jackson Heights Shopping Center, and we are currently welcoming new patients from the following areas: - Jackson Heights, NY - East Elmhurst, NY - Astoria, NY - Queens, NY - Flushing, NY - Sunnyside, NY - Woodside, NY - Long Island City, NY - Jamaica Estates, NY ### 2. Dental Services We Provide **Cosmetic Dentistry** - Invisalign - Porcelain Veneers - Teeth Bonding - Teeth Whitening **General Dentistry** - Custom Mouthguard - Emergency Dentistry - Family Dentistry - Laser Dentistry - Root Canal **Restorative Dentistry** - Dental Bridge - Dental Crown - Dental Implants - Dentures & Partials - TMJ Treatment ### 3. Google Ads Campaign Objectives - Create high-performing, location-based Google Ads campaigns. - Increase targeted website traffic. - Generate more phone calls and appointment bookings. - Attract new patients actively searching for dental services. - Conduct comprehensive keyword and competitor research. - Optimize campaigns to reduce cost per lead and maximize return on investment. - Set up conversion tracking for phone calls and appointment requests. - Provide regular campaign optimization and performance reports.",
+   "author": "",
+   "created": 1797455316.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "87c259b5d10e7b85",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-creation/Facebook-Removal-Reputation-SEO",
+   "title": "Facebook Removal & Reputation SEO",
+   "text": "Urgent: Online Reputation Manager – Facebook & SEO We need an experienced reputation management specialist to address harmful Facebook content and improve positive online visibility. Confidential project with an immediate start. Scope * Review the Facebook Page and content, preserve evidence, and identify policy violations. * Submit accurate reports and pursue legitimate escalation and removal options through Meta. * Audit Google search results and implement a reputation SEO strategy. * Create accurate, positive content and improve relevant websites and professional profiles. * Help collect genuine testimonials from customers and professional contacts. * Monitor online mentions and provide regular progress updates. Requirements * Proven experience with reputation management, Meta reporting and SEO. * Strong written English and discretion. * Available to start immediately. * Genuine content and legitimate reporting methods only. Please provide * Examples of similar projects. * Your proposed actions for the first 48 hours. * Expected timelines and realistic outcomes. * Initial project fee and ongoing monthly costs. Further details will be shared privately with shortlisted applicants. No guaranteed removal or ranking claims.",
+   "author": "",
+   "created": 1797467818.0,
+   "extra": "תקציב: 8.0-15.0 AUD",
+   "kind": "post",
+   "id": "36a2ab6ae1b8f127",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Packaging-design-counter-display-box",
+   "title": "Packaging design: counter display box + 2 product cards for a city audio-tour brand (Genoa, Italy)",
+   "text": "About the project ZenaWalk is an audio-guide web app for self-guided walking tours of Genoa, Italy. We are launching a physical sales channel: small counter display boxes at newsstands, hotel receptions and shops, holding cards that customers buy at the till. Think of scratch lottery tickets at a newsstand: each card promotes one tour and hides, under a scratch-off panel, a unique code that unlocks it. We need print-ready designs for: 1 counter display box (the lid folds back to become the display header) 2 cards, one per tour Brand direction ZenaWalk has a defined visual identity. Please follow it strictly: Logo: wordmark \"Zena\" in white + \"Walk\" in coral, with a teal wave (vector file provided) Main colours: Ocean Navy #0B2E3B (dominant background), Sand Beige #EADCC8, Sunset Coral #FF6B4A (accent) Secondary colours, used sparingly: Sea Teal #00B3A4, Golden Sun #FFD54F, Sky Blue #7EC8E3 Fonts: Bricolage Grotesque (headings), Instrument Sans (body text) Style: clean and confident, generous whitespace, very little text. Do not use all colours together: no rainbow stripes or multicolour bands. Navy, beige and coral should carry the design. 1. Display box: generic, brand only Printer: Vistaprint Italy, product \"Espositori in cartone da banco\", size 12 x 12 x 7.5 cm: https://www.vistaprint.it/packaging/packaging-per-prodotti/espositori-in-cartone-da-banco Download and use the official template from this page. The box must not mention specific tours or prices. The tours inside wi",
+   "author": "",
+   "created": 1797463554.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "331e8a5e96ce9728",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Deploy-Loveable-Landing-Page-Shopify",
+   "title": "Deploy Loveable Landing Page to Shopify",
+   "text": "I have a landing page built on the LOVEABLE platform and the source files are ready. I need it deployed to my Shopify store as the new homepage, replacing the current home page while preserving all existing store functionality. The new homepage must work smoothly with my Shopify product pages and shopping cart, payments, checkout, shipping, customer accounts, and order tracking. Please ensure the design is responsive and integrates properly with my existing Shopify theme and store setup. For navigation to existing products and collections, I am open to the approach that works best. We can discuss whether retaining the current menu, creating a new menu, or using homepage buttons provides the best user experience.",
+   "author": "",
+   "created": 1797461724.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "aa62be46aa6bccd5",
+   "score": 5,
+   "matched": [
+    "landing page",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "דף נחיתה",
+    "אפליקציית ווב"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-creation/Craft-Workshop-Marketing-Specialist",
+   "title": "Craft Workshop Marketing Specialist",
+   "text": "I'm looking for a marketing expert to help boost sign-ups for my crafts workshop, targeting adults interested in crafts. Key Responsibilities: - Create engaging content for Facebook and Instagram. - Post on local community websites and groups. - Design and distribute flyers and posters for local shops. Ideal Skills & Experience: - Proven track record in increasing event sign-ups. - Strong knowledge of social media marketing. - Excellent graphic design skills for promotional materials. - Familiarity with local community dynamics.",
+   "author": "",
+   "created": 1797463598.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "5c5b5f1ee0643dc3",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/cloud-computing/Cloud-Server-Management-Dashboard-40870458",
+   "title": "Cloud Server Management Dashboard Development -- 2",
+   "text": "I need a developer to create a new dashboard similar to the one on OceanLinux. The new dashboard should include: - Server list and status tracking The primary purpose of this dashboard is to manage cloud servers for our customers. Ideal skills and experience: - Experience in building similar dashboards - Proficiency in backend and frontend development - Knowledge of cloud server management - Strong UI/UX design skills - Ability to work within budget constraints Please provide examples of relevant work and ensure you can meet the project requirements efficiently.",
+   "author": "",
+   "created": 1797462157.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "7a58edd4d8171d95",
+   "score": 4,
+   "matched": [
+    "frontend"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/cloud-computing/Cloud-Server-Management-Dashboard",
+   "title": "Cloud Server Management Dashboard Development",
+   "text": "I need a developer to create a new dashboard similar to the one on OceanLinux. The new dashboard should include: - Server list and status tracking The primary purpose of this dashboard is to manage cloud servers for our customers. Ideal skills and experience: - Experience in building similar dashboards - Proficiency in backend and frontend development - Knowledge of cloud server management - Strong UI/UX design skills - Ability to work within budget constraints Please provide examples of relevant work and ensure you can meet the project requirements efficiently.",
+   "author": "",
+   "created": 1797462157.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "cc04cfa9aa4563b6",
+   "score": 4,
+   "matched": [
+    "frontend"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%93%D7%A0%D7%99%D7%90%D7%9C%20%D7%9E%D7%95%D7%A8%D7%94%20%D7%A0%D7%94%D7%99%D7%92%D7%94%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91&query_place_id=ChIJbYQgYOm6L28R6EfbemZ5A7o",
+   "title": "דניאל מורה נהיגה בתל אביב",
+   "text": "מורה נהיגה · תל אביב · ⭐ 5 (551 ביקורות) · 📞 ⁦+972 51-545-0430⁩",
+   "author": "",
+   "created": 1797472077.2292273,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 51-545-0430",
+   "score": 13,
+   "categories": [
+    "עסק בלי אתר",
+    "מורה נהיגה"
+   ],
+   "matched": [],
+   "id": "745b2c6a763f7492",
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA%20%D7%94%D7%A1%D7%A4%D7%A8%20%D7%9C%D7%A0%D7%94%D7%99%D7%92%D7%94%20%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91&query_place_id=ChIJr8z-G02h2SIRudLuId7BUXU",
+   "title": "בית הספר לנהיגה תל אביב",
+   "text": "מורה נהיגה · דרך הטייסים 25, תל אביב-יפו, ישראל · ⭐ 5 (37 ביקורות) · 📞 ⁦+972 58-456-1236⁩",
+   "author": "",
+   "created": 1797472077.2292273,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 58-456-1236",
+   "score": 9,
+   "categories": [
+    "עסק בלי אתר",
+    "מורה נהיגה"
+   ],
+   "matched": [],
+   "id": "33d76561bf20a54f",
+   "found": 1797472077.2292273
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%99%D7%A7%D7%99%20%D7%94%D7%A0%D7%93%D7%99%D7%9E%D7%9F%20%D7%91%D7%AA%D7%9C%20%D7%90%D7%91%D7%99%D7%91&query_place_id=ChIJxS8USQlLHRURSc7Jb-EgInU",
+   "title": "מיקי הנדימן בתל אביב",
+   "text": "הנדימן · תל אביב · ⭐ 5 (5 ביקורות) · 📞 ⁦+972 54-382-3330⁩",
+   "author": "",
+   "created": 1797472077.2292273,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-382-3330",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "הנדימן"
+   ],
+   "matched": [],
+   "id": "1ac4c326171ef69f",
+   "found": 1797472077.2292273
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/sales/Commission-only-sell-websites-phone",
@@ -29455,291 +29748,6 @@
    ],
    "matched": [],
    "id": "8d4e443a71802f26",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%9E%D7%97%D7%A0%D7%99%D7%9D+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "שמחנים",
-   "text": "religion · מאה שערים 3 ירושלים · 📞 ⁦+972 29404797⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 29404797",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "religion"
-   ],
-   "matched": [],
-   "id": "60d7483412474976",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%AA+%D7%94%D7%9B%D7%99%D7%9B%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "אות הכיכר",
-   "text": "gift · מאה שערים 3 ירושלים · 📞 ⁦+972 29400700⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 29400700",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "gift"
-   ],
-   "matched": [],
-   "id": "5fea186f901d4c86",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A8%D7%98+%D7%99%D7%95%D7%93%D7%90%D7%99%D7%A7%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "ארט יודאיקה",
-   "text": "religion · מאה שערים 3 ירושלים · 📞 ⁦+972 25022638⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25022638",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "religion"
-   ],
-   "matched": [],
-   "id": "ebe10b5113500041",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A6%D7%94+%D7%9B%D7%99%D7%9B%D7%A8+%D7%94%D7%A9%D7%91%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "פיצה כיכר השבת",
-   "text": "מזון מהיר · מאה שערים 2 ירושלים · 📞 ⁦+972 25780277⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25780277",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "54335eb9e42e1815",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%A4%D7%90%D7%9C+%D7%93%D7%94%D7%9F+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "רפאל דהן",
-   "text": "מספרה · ירושלים · 📞 ⁦+972 55-550-6551⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 55-550-6551",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מספרה"
-   ],
-   "matched": [],
-   "id": "f18a9c4b5cbdc8c6",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=David+J.+Friedman%2C+M.D.+Skin+%26+Laser+Center+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "David J. Friedman, M.D. Skin & Laser Center",
-   "text": "doctor · דיסקין 60 ירושלים · 📞 ⁦+972 25635673⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25635673",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "doctor"
-   ],
-   "matched": [],
-   "id": "0337c1c09b5829a3",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%99%D7%A2%D7%A7%D7%91+%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%A0%D7%99+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "יעקב בנימיני",
-   "text": "מכולת · אוסישקין 44 ירושלים · 📞 ⁦+972 25635730⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25635730",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכולת"
-   ],
-   "matched": [],
-   "id": "d67da8f2ba98eae4",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%9B%D7%91%D7%A1%D7%AA+%D7%90%D7%95%D7%A8+%D7%92%D7%99%D7%9C+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "מכבסת אור גיל",
-   "text": "ניקוי יבש · בית לחם 72 ירושלים · 📞 ⁦+972 26714827⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 26714827",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "ניקוי יבש"
-   ],
-   "matched": [],
-   "id": "db1da2b7adeb5839",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%99%D7%A0%D7%99%D7%9E%D7%A8%D7%A7%D7%98+%D7%A8%D7%9E%D7%95%D7%AA+%D7%A4%D7%95%D7%9C%D7%99%D7%9F+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "מינימרקט רמות פולין",
-   "text": "grocery · ועד ארבע ארצות 81 ירושלים · 📞 ⁦025860218⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "025860218",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "grocery"
-   ],
-   "matched": [],
-   "id": "385d9b351e3b9184",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%A9%D7%A8%D7%AA+%D7%94%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "השרת האלקטרוני",
-   "text": "electronics_repair · ש\"ץ 8 ירושלים · 📞 ⁦+972 26257127⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 26257127",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "electronics_repair"
-   ],
-   "matched": [],
-   "id": "73825aa604c75d06",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%9C%D7%99%D7%A4%D7%A1%D7%95%D7%9F+%D7%91%D7%93%D7%99%D7%9D+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "פיליפסון בדים",
-   "text": "fabric · שמואל הנגיד 2 ירושלים · 📞 ⁦+972 26255598⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 26255598",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "fabric"
-   ],
-   "matched": [],
-   "id": "029fdeffd00a683e",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Foot+Clinic+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Foot Clinic",
-   "text": "podiatrist · ירושלים · 📞 ⁦+972 58-639-2300⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 58-639-2300",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "podiatrist"
-   ],
-   "matched": [],
-   "id": "ee8f7c427247defa",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A4%D7%98%D7%99%D7%A7%D7%94+%D7%98%D7%9C+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "אופטיקה טל",
-   "text": "optometrist · ירושלים · 📞 ⁦+972 26738484⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 26738484",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "optometrist"
-   ],
-   "matched": [],
-   "id": "ad0f72860acabe23",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%9B%D7%9F+%D7%94%D7%AA%D7%9B%D7%9C%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "משכן התכלת",
-   "text": "religion · יחזקאל 7 ירושלים · 📞 ⁦+972 26503967⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 26503967",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "religion"
-   ],
-   "matched": [],
-   "id": "b0f5cd5239c1ab44",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Cohen%27s+deli+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Cohen's deli",
-   "text": "בית קפה · חזקיהו המלך 24 Jerusalem · 📞 ⁦02-5719050⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "02-5719050",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית קפה"
-   ],
-   "matched": [],
-   "id": "78d24b16a965840d",
    "found": 1796592615.5234156
   }
  ]
