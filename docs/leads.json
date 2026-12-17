@@ -1,16 +1,1024 @@
 {
- "updated": 1797472077.2292273,
+ "updated": 1797501413.459029,
  "stats": {
   "reddit": 0,
-  "hackernews": 130,
+  "hackernews": 135,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
-  "apify_google_maps": 3,
-  "openstreetmap": 43
+  "apify_google_maps": 0,
+  "openstreetmap": 0
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/advertising/Launch-Premium-Skincare-Brand-Growth",
+   "title": "Launch Premium Skincare Brand Growth",
+   "text": "We are about to launch Svarna Rituals, a premium skincare brand based in India, and are looking for an experienced freelancer or a marketing team to help us build and grow the brand. We are looking for someone who can understand our brand, its vision and our target audience, rather than simply running ads. Our requirements include: * Developing a marketing strategy for the launch and beyond. * Planning, running and optimising Meta Ads (Instagram and Facebook). * Understanding our target audience and competitors. * Coming up with creative marketing ideas and ad content. * Managing customer acquisition, retargeting and website conversions. * Setting up Meta Pixel and conversion tracking. * Providing regular performance updates and suggestions for improvement. We would prefer someone with experience in skincare, beauty or D2C brands who understands the Indian market. Since we are a premium skincare brand, maintaining our brand identity is extremely important to us. We want to build genuine customer trust and drive sales without relying heavily on discounts or aggressive marketing. We are open to suggestions and would love to understand how you would approach marketing a newly launched brand. Please share your previous work, relevant experience, proposed strategy, monthly charges and recommended ad budget. We are looking for a long-term association with someone who can grow with us.",
+   "author": "",
+   "created": 1797501161.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "a69df67a9206976c",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-website-optimizer/Fix-WordPress-Sitemap-Robots",
+   "title": "Fix WordPress Sitemap and Robots",
+   "text": "I need to fix an issue on my WordPress website where both the sitemap and robots.txt links return a 404 page not found error. The sitemap and robots files are currently not accessible, so I need the underlying configuration, plugin, permalink, or server-related issue identified and resolved. The work will be complete once both the sitemap link and /robots.txt load correctly in a browser without 404 errors.",
+   "author": "",
+   "created": 1797500880.0,
+   "extra": "תקציב: 10.0-30.0 AUD",
+   "kind": "post",
+   "id": "9d9e13a5a2ae602a",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Amazon-Furniture-Visual-Designer",
+   "title": "Amazon Furniture Visual Designer",
+   "text": "Amazon Furniture Visual Designer (Overseas / Remote) We are Sigma, a cross-border e-commerce company founded in 2015 with 160+ employees and around RMB 1.5B annual revenue, selling children's toys, furniture and US outdoor patio products on Amazon, Walmart, TikTok and Wayfair. We are looking for an overseas Amazon Furniture Visual Designer. Full-time or part-time / per-project contract is both acceptable; remote welcome. Responsibilities: - Independently handle full-link visual design for cross-border e-commerce: store homepages, product detail pages, campaign pages and landing pages, from requirement briefing and concept to final launch; control visual presentation and information hierarchy to improve conversion. - Deliver product 3D modeling, scene setup, high-definition rendering, image retouching and color grading for premium Listing main images, variant images and A+ content that match overseas user preferences. - Align with operation schedules and deliver all visual assets on time for new launches, Black Friday / Christmas and overseas holiday campaigns; keep a consistent brand visual style to boost click-through and conversion. - Review performance after launch and iterate designs; help build and maintain the company asset library and standardized design guidelines. - Translate product selling points into clear visual presentations; collaborate on revisions and ensure on-time, high-quality delivery. Requirements: - Bachelor's degree or above; at least 3 years of hands-",
+   "author": "",
+   "created": 1797500285.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "6948d6b770d556f4",
+   "score": 5,
+   "matched": [
+    "landing page",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "דף נחיתה",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-content-creation/Improve-Brand-Recommendations",
+   "title": "Improve AI Brand Recommendations",
+   "text": "I need to improve how ChatGPT and other AI search tools explain and recommend my products or services. The work should focus on GEO/AEO strategies that strengthen the accuracy, clarity, and visibility of my brand information across AI-driven search experiences. A key priority is ensuring AI tools can identify and reference trust signals, especially proven results, case studies, and success stories. I want practical recommendations and implementation support for improving relevant website content, structured information, entity signals, and supporting assets so AI answers can present my business more credibly and accurately. Please provide a clear strategy along with actionable optimizations that can be applied to my website and content.",
+   "author": "",
+   "created": 1797499985.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "a0a7550645e988a0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/competitor-analysis/Replicate-Competitor-PBN-Backlinks",
+   "title": "Replicate Competitor PBN Backlinks",
+   "text": "Our cometitor had used some PBN service that helped improve their ranking, I need the exact PBN backlinks used by our competitor to be identified and replicated for our website. Please analyze the competitor’s backlink profile, locate relevant PBN-style links, and build exact PBN backlinks for our client website. Note: Please don't apply if you can't replicate our competitor style backlinks, we need to copy exact competitor backlinks, need real link building expert who has technical background.",
+   "author": "",
+   "created": 1797499692.0,
+   "extra": "תקציב: 10.0-100.0 USD",
+   "kind": "post",
+   "id": "16b60a305d4dba2d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/python/Residential-Proxy-Session-Automation-App",
+   "title": "Residential Proxy Session Automation App",
+   "text": "automated desktop or web online tool using Shifter Residential Proxies Project: desktop app for automated sessions What I need: 1. A standalone desktop app for Windows . I install it and open it like any other program. 2. The app has its own built-in browser window. Every job starts a brand new, empty browser session, and when the job ends everything is deleted: history, cookies, cache and local storage. 3. Each job goes through a different IP address from my residential proxy provider, Shifter. The proxy login goes in a settings screen in the app, so nothing is hard-coded. 4. A simple screen where I can enter the website or list of sites, choose the country, set how many jobs run at the same time, and press Start and Stop. 5. Short random pauses between actions so it behaves like a normal visitor. 6. If a site shows a rate limit or CAPTCHA, the app closes that session, opens a fresh one with a new IP, waits a bit, and retries a few times before giving up. 7. A simple log showing each job as success or failed, and how long it took. Suggested tools: Electron (Node.js), or Python with Playwright and a simple window, packaged into an installer. Deliverables: the installable app, the source code, and a short README.",
+   "author": "",
+   "created": 1797499134.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "dedccd50ed7ffcdc",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Cookie-Brand-Ordering-Website",
+   "title": "Cookie Brand Ordering Website",
+   "text": "I need a polished, mobile-friendly website or landing page for my cookie brand that allows customers to order cookies online. The site should showcase my brand and make it easy for customers to select from ready-made cookie boxes, add them to their order, and complete checkout. Orders will be available for local delivery only, so the ordering flow should clearly support delivery details and local delivery requirements. I want a clean, appetising design that highlights the cookies and creates a smooth customer experience from browsing to placing an order. Please include the essential e-commerce functionality needed for online cookie sales, with an easy-to-manage setup for products, orders, and delivery.",
+   "author": "",
+   "created": 1797499100.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "021dbeeda67d24f6",
+   "score": 6,
+   "matched": [
+    "website",
+    "landing page",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "דף נחיתה"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/MediReport",
+   "title": "MediReport",
+   "text": "I need a modern, professional, fully responsive healthcare e-report management website for MediReport, a multi-specialty clinic management and digital medical reporting platform. Patients must be able to register themselves using a phone number or email, securely log in, and access their information online without needing to visit the clinic. The first version should allow patients to: - View and download medical reports - Book or manage appointments - View prescriptions and test results Reception and clinic staff only should be able to upload and manage patient reports, appointments, and prescriptions through a secure staff-facing area. The platform should prioritize secure handling of sensitive medical information, clear navigation, and a smooth responsive experience across desktop and mobile devices. The completed deliverable should be a functional full-stack website with patient authentication, role-based staff access, and the required reporting, appointment, and prescription management features.",
+   "author": "",
+   "created": 1797498996.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "10b96e236a1b9206",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-chatbot-development/Healthcare-Website-Chat-Prompt-Design",
+   "title": "Healthcare Website Chat Prompt Design",
+   "text": "I need a set of healthcare AI prompts for staff to use in website chat when responding to patient questions. The prompts should help provide clear, accurate, and professional answers for appointment scheduling, clinic hours, and general service inquiries. Please create practical prompt templates that staff can use consistently, with appropriate healthcare-friendly wording and clear boundaries for questions that require escalation to the clinic team.",
+   "author": "",
+   "created": 1797498918.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "4066cc2efeb94baa",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Promote-Marketing-Services-Website",
+   "title": "Promote Marketing Services Website",
+   "text": "I need improvements to the website at https://agent-6b22539229c5f248835cb--yuliacantiknyakmu.netlify.app/ so it clearly promotes my marketing and promotional services. The site should feel professional, attractive, and easy to navigate, with messaging that encourages visitors to contact me or request my services. While promotion and marketing services are the main focus, the website should also be flexible enough to showcase website services for weddings and other business or event needs. Please deliver a polished, responsive website with clear service information, strong calls to action, and a design suitable for promoting a range of services.",
+   "author": "",
+   "created": 1797498733.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "1773f67180155023",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/php/Excel-Driven-Form-Automation",
+   "title": "Excel-Driven Form Automation -- 2",
+   "text": "I need a web automation solution that uses cookies to complete and submit online forms using data from an Excel file. The automation should populate each form with a mix of contact details, such as name, email, and phone, along with product or service information such as item name, price, and description. It should use the provided cookies to handle the required website access/session steps. When required information is missing or a website error occurs, the automation should submit the form with blank fields wherever the website allows it. The final deliverable should include the working automation and clear instructions for running it with the Excel data and cookies.",
+   "author": "",
+   "created": 1797497982.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "7ec2aa54c4c5b880",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-marketing/Vietnamese-Dofollow-Backlink-Building",
+   "title": "Vietnamese Dofollow Backlink Building(1000 back links)",
+   "text": "I need 1000 high-quality dofollow backlinks for klive68.com to improve rankings for specific Vietnamese keywords, with a focus on brand name and website name keywords. Placements should come from a mix of relevant Vietnamese blogs, news sites, and business websites. Vietnamese-only sites are preferred; relevant multilingual websites are acceptable where necessary. Each backlink must be: - Dofollow - Direct, with no JavaScript redirects or click-to-redirect mechanisms - Published in crawlable, indexable articles with no noindex tags - Contextually relevant and naturally placed Quality matters more than volume. Please share examples of previous backlink-building work or a list of websites where you can secure placements.",
+   "author": "",
+   "created": 1797497438.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "12ccab8c23fd2dad",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/website-management/Real-Estate-Website-SEO-Manager",
+   "title": "Real Estate Website SEO Manager",
+   "text": "Hiring: Freelance Website Manager & SEO Specialist Project: Real Estate Website Website: PHP-Based Hosting: Hostinger Work Type: Freelance / Part-Time (Remote) We are looking for an experienced freelancer to manage and maintain our existing real estate website and generate organic leads through SEO. Responsibilities: - Website management and maintenance. - Manage and update real estate project listings. - Add and update website content and pages. - Keyword research and SEO strategy. - On-Page & Off-Page SEO. - Technical SEO and website optimization. - Google Search Console & Analytics management. - Improve organic traffic and generate genuine leads. - Monitor website ranking and performance. Requirements: - Strong experience in PHP website management. - Proven SEO experience. - Real estate industry SEO experience preferred. - Must have a portfolio or previous project results. Interested freelancers: Please share your portfolio, previous SEO results and quotation. Let's work together to grow our organic presence!",
+   "author": "",
+   "created": 1797497070.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "ac4d0e6f2a194501",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Fix-Homepage-Mobile-Layout",
+   "title": "Fix Homepage Mobile Layout",
+   "text": "I have built a website on squarespace but the mobile layout doesn’t properly sync with the images and text. I’ve tried to fix it myself but figured it’d be better letting someone more qualified fix it. It's just the homepage. www.wallux.com.au. Looking to pay around $50-70 because it's only shifting/adjusting some images/text around - probably less than 30 minutes of work for someone who knows what they're doing. Please keep the existing desktop design and make everything responsive so it fits the screen cleanly on mobile without breaking the visual layout. The final result should display text, sections, images, and spacing properly across common phone screen sizes.",
+   "author": "",
+   "created": 1797496943.0,
+   "extra": "תקציב: 30.0-250.0 AUD",
+   "kind": "post",
+   "id": "ba144bda6135bc27",
+   "score": 7,
+   "matched": [
+    "website",
+    "squarespace"
+   ],
+   "categories": [
+    "וויקס/סקוורספייס"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-content-writing/ChatGPT-Blog-Posts-That-Teach",
+   "title": "ChatGPT Blog Posts That Teach",
+   "text": "I need help creating website blog posts with ChatGPT. The content should build trust with readers by teaching them useful, clear information. Please use ChatGPT effectively while ensuring each article is well-structured, accurate, engaging, and written in a natural human tone. I will need polished, ready-to-publish blog content that provides genuine educational value rather than generic AI-generated text.",
+   "author": "",
+   "created": 1797496146.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "57ac30557af9af5b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Modern-Construction-Website-Development",
+   "title": "Modern Construction Website Development",
+   "text": "We are looking for an experienced website developer to develop a premium, modern and innovative website for a complete construction company. The website should feature: Attractive animated homepage with moving architectural buildings. Modern UI/UX with premium visual effects. Blueprint-to-building transformation animations. Smooth scrolling and page transitions. Residential, commercial, industrial and infrastructure service pages. Interactive project galleries with high-quality images and videos. About Us, Our Services, Projects and Contact pages. Responsive design for desktop, tablet and mobile. Basic admin panel to manage website content and projects. SEO and performance optimization. Important: We want a visually impressive website with innovative animations, not a traditional template-based construction website. Developers should share their previous website projects, especially animated and interactive websites, along with their proposed technology.",
+   "author": "",
+   "created": 1797495930.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "86802f1ca036e1da",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/payment-gateway-integration/Razorpay-Integration-for-Online-Store",
+   "title": "Razorpay Integration for Online Store",
+   "text": "I need Razorpay payment gateway integrated into my online store, with support for both Android and iPhone app users. The integration should provide a smooth, secure checkout flow and correctly process payment success, failure, and cancellation responses. Please ensure the payment flow is fully tested across the website and both mobile platforms, with reliable order/payment status updates after each transaction.",
+   "author": "",
+   "created": 1797495694.0,
+   "extra": "תקציב: 37500.0-75000.0 INR",
+   "kind": "post",
+   "id": "61a6a9bd222f93b7",
+   "score": 5,
+   "matched": [
+    "website",
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-management-system/Music-Video-Upload-Site",
+   "title": "Music & Video Upload Site",
+   "text": "I'm looking for a website where I can upload music and videos for others to download. Key features: - Only I or my team can upload content - Visitors can download without creating an account - Visitors can: - Search and filter by artist, genre, or title - Stream or watch before downloading - Leave comments and ratings Ideal skills and experience: - Web development - Experience with content management systems - Familiarity with media streaming and downloading functionalities - User-friendly interface design Looking forward to your proposals!",
+   "author": "",
+   "created": 1797495232.0,
+   "extra": "תקציב: 250.0-750.0 AUD",
+   "kind": "post",
+   "id": "64e3b21d43ab254a",
+   "score": 6,
+   "matched": [
+    "looking for a website",
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Google-Tag-Manager-Tracking-Setup",
+   "title": "Google Tag Manager Tracking Setup",
+   "text": "We are looking for an experienced tracking specialist to identify and fix issues in our existing conversion tracking setup across our website, Google Ads, and GA4. Responsibilities: Audit existing conversion tracking. Identify and fix tracking errors. Configure Google Ads conversion tracking. Review GA4 events and conversions. Fix missing or duplicate tracking events. Set up form submissions, phone calls, and button click tracking. Test and verify all conversion events. Requirements: Minimum 3+ years of tracking experience. Strong knowledge of Google Tag Manager (GTM). Expertise in GA4 and Google Ads conversion tracking. Experience troubleshooting WordPress website tracking issues. Please share examples of similar tracking projects you have completed",
+   "author": "",
+   "created": 1797495222.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "9f365097388c700c",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/keyword-research/Page-SEO-Website-Optimization",
+   "title": "On-Page SEO Website Optimization",
+   "text": "We are looking for an experienced SEO professional to optimize our website and improve its organic search performance. The freelancer should have practical experience in implementing on-page SEO strategies and optimizing website pages according to SEO best practices. Project Requirements: Perform keyword research and mapping. Optimize meta titles and descriptions. Improve H1, H2, and H3 heading structures. Optimize website content based on target keywords. Improve internal linking and URL structure. Optimize images, ALT tags, and image names. Implement relevant schema markup. Identify and fix on-page SEO issues. Skills & Experience Required: Strong understanding of on-page SEO techniques. Hands-on experience with WordPress. When Applying: Please share your previous SEO projects, websites you have optimized, and your approach to improving on-page SEO performance.",
+   "author": "",
+   "created": 1797495041.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "d6f854609fea2c14",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-image-generation/Luxury-Leather-Jacket-Collection",
+   "title": "AI Luxury Leather Jacket Collection",
+   "text": "Leather jackets AI-GENERATED LUXURY FASHION COLLECTION & E-COMMERCE PHOTOGRAPHY Project: 100 Original Leather Jacket Designs + 50 Fashion Editorial Images 1. PROJECT OVERVIEW We are developing a premium leather jacket e-commerce brand called LEZER JACKET. We are looking for an experienced AI fashion creative, AI image-generation specialist and digital fashion art director to create a complete collection of original leather jacket designs and commercial fashion imagery. IMPORTANT: This is an AI-generated image project. All designs, models, product photographs, close-up details and editorial campaign photographs must be generated using professional AI image-generation tools. There is no requirement for physical models, physical photography shoots or traditional fashion photography production. The images will be used commercially on our e-commerce website, including product listings, collection pages, homepage banners and brand campaigns. 2. BRAND POSITIONING & CREATIVE DIRECTION LEZER JACKET is an accessible luxury leather jacket brand. Our desired aesthetic is sophisticated European luxury fashion, with the visual language of contemporary Milan fashion editorials. The overall look should communicate: * Understated luxury. * Contemporary European fashion. * Sophisticated tailoring. * Minimalist design. * Confident and elegant styling. * Premium craftsmanship. * Timeless yet fashion-forward silhouettes. All colours should be black or brown. The designs should be original and com",
+   "author": "",
+   "created": 1797494528.0,
+   "extra": "תקציב: 30.0-32.0 SGD",
+   "kind": "post",
+   "id": "b3e614b855f1d4d4",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Business-Information-Website-Creation",
+   "title": "Business Information Website Creation",
+   "text": "I need a website or online page that clearly presents information about my business or service. The site should be easy to navigate, professional in appearance, and structured so visitors can quickly understand what I offer. Please create a clean, responsive website that works well across desktop and mobile devices. I will provide the business details, branding assets, copy, references, and any required links or disclaimers once the project begins.",
+   "author": "",
+   "created": 1797494259.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "a219e123628e862e",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Tour-Package-Business-Website",
+   "title": "Tour Package Business Website",
+   "text": "I need a website that presents my tour package business clearly and professionally. The site should help visitors understand the services and tour packages I offer, including relevant prices. Please include clear contact details and location information so potential customers can easily get in touch or find the business. The finished website should be easy to navigate, mobile-friendly, and designed to make the available tour services simple to explore. Also want the images and website logo as per the domain name.",
+   "author": "",
+   "created": 1797493710.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "206e51379604065a",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/social-media-management/Grow-Four-Brands-TikTok",
+   "title": "Grow Four Brands on TikTok",
+   "text": "I need ongoing support across four brands to build visibility, grow engaged online communities, and strengthen our digital presence. The work includes managing TikTok activity, uploading and maintaining products in TikTok Shop, updating website product listings, and handling related day-to-day tasks as needed. I also want help with outreach and networking to connect with potential customers, creators and influencers who can promote the brands, and business owners or partners for collaboration opportunities. My main goals are to grow followers, create an active community around each brand, keep product information accurate and up to date across TikTok Shop and our websites, and develop valuable relationships that support long-term growth.",
+   "author": "",
+   "created": 1797493093.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "2a9f04c12aed596c",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-processing/Excel-Driven-Form-Automation",
+   "title": "Excel-Driven Form Automation",
+   "text": "I need a web automation solution that uses cookies to complete and submit online forms using data from an Excel file. The automation should populate each form with a mix of contact details, such as name, email, and phone, along with product or service information such as item name, price, and description. It should use the provided cookies to handle the required website access/session steps. When required information is missing or a website error occurs, the automation should submit the form with blank fields wherever the website allows it. The final deliverable should include the working automation and clear instructions for running it with the Excel data and cookies.",
+   "author": "",
+   "created": 1797492912.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "841cfdb6a79bf03d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-chatbot-development/Seller-Lead-Generation-Strategy",
+   "title": "AI Seller Lead Generation Strategy",
+   "text": "I want to use AI to increase the number of homeowners instructing my estate agency to sell their properties. My focus is on people planning to sell soon within one specific town or postcode area. I need a practical AI-driven lead generation strategy that identifies likely sellers, reaches them through suitable marketing channels, and directs qualified prospects to a website form. Please outline the recommended tools, setup, campaign approach, messaging, automation opportunities, and how results will be tracked. The final deliverable should be an actionable plan I can implement to generate more seller enquiries in my target area.",
+   "author": "",
+   "created": 1797492069.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "766d66b9a9974793",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Recreate-Four-Page-Website",
+   "title": "Recreate Four-Page Website",
+   "text": "I need an existing four-page website recreated on my current website platform. The finished site should closely reflect studio design and branding structure while working properly within the existing platform. Please ensure all four pages are built cleanly, are responsive across desktop and mobile devices, and are ready for review and publishing on the platform.",
+   "author": "",
+   "created": 1797491810.0,
+   "extra": "תקציב: 20.0-250.0 GBP",
+   "kind": "post",
+   "id": "4a6178a370486a66",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Modern-Business-Website-Development-40871061",
+   "title": "Modern Business Website Development",
+   "text": "I need a professional, responsive website with a clean, modern, and attractive design to showcase my business or services. Visitors should be able to view my services and request a quote easily. The website must provide a user-friendly experience across desktop, tablet, and mobile devices, with smooth navigation, fast loading performance, and reliable frontend and backend functionality. I also need secure database integration where required. Please deliver clean, well-organized, maintainable code and complete thorough testing and bug fixing before final delivery.",
+   "author": "",
+   "created": 1797491673.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "4bcdea8f958e3215",
+   "score": 5,
+   "matched": [
+    "website",
+    "frontend"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-Comprehensive-Ecommerce-Website",
+   "title": "Build a Comprehensive Ecommerce Website",
+   "text": "I need a skilled developer to create an ecommerce website for selling physical products directly to customers. Key Requirements: - Product search and filters - Customer accounts with order tracking - Product reviews and ratings Ideal Skills and Experience: - Proven experience in building ecommerce websites - Strong understanding of user experience and interface design - Expertise in integrating customer account features and order tracking systems - Ability to implement product review and rating functionalities Please include examples of previous ecommerce projects in your bids.",
+   "author": "",
+   "created": 1797491549.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "562e337fda3ae4cf",
+   "score": 5,
+   "matched": [
+    "website",
+    "ecommerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/website-development/Duplicate-Website-Into-WordPress",
+   "title": "Duplicate Website Into WordPress",
+   "text": "I need my existing website, currently built in VS Code, duplicated in WordPress within a short timeframe. The WordPress version must copy all pages and features exactly as they are on the current site. I have all existing website files, images, text, and other content available for use. The completed WordPress site should closely match the current design, layout, functionality, and user experience, while being properly set up for use in WordPress.",
+   "author": "",
+   "created": 1797489535.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "c722de514261561d",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/debugging/Laravel-Bagisto-Maintenance-Debugging",
+   "title": "Laravel Bagisto Maintenance and Debugging",
+   "text": "I need ongoing maintenance, debugging, and optimization for a Laravel Bagisto website. The immediate priority is fixing errors or broken website features affecting server or website-wide functionality, including error pages, emails, slow loading, and availability issues. You will investigate root causes, resolve Laravel/Bagisto code and server-related issues, and ensure the site is stable and reliable. The work should also include performance improvements and technical SEO optimization where needed, while keeping the existing website functionality intact. Please be comfortable working with Laravel, Bagisto, PHP, database performance, server logs, email configuration, caching, and technical SEO.",
+   "author": "",
+   "created": 1797489450.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "d130f3b9d55cb3a2",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/full-stack-development/Build-Scalable-Multi-Vendor-Commerce",
+   "title": "Build Scalable Multi-Vendor E-Commerce Platform",
+   "text": "We are looking for an experienced full-stack developer to build a modern and scalable multi-vendor e-commerce platform with a responsive website and two Android applications. *Web Platform:* - Customer website with product browsing, search, cart, checkout, and order tracking. - Super Admin dashboard to manage sellers, customers, delivery partners, products, orders, commissions, and reports. - Seller dashboard for product management, inventory, orders, and earnings. - Secure authentication and role-based access control. *Android Applications:* - Customer app for product browsing, ordering, online payments, push notifications, and order tracking. - Delivery partner app for managing assigned deliveries, updating delivery status, and navigation. *Preferred Technology Stack:* - Next.js, React.js, TypeScript, and Tailwind CSS. - Node.js and Express.js. - PostgreSQL database. - Flutter for Android applications only. - REST APIs and Firebase push notifications. - Payment gateway integration. - Docker-based deployment. The entire platform should have a modern and professional UI/UX, secure architecture, optimized performance, and a scalable codebase. Complete source code, documentation, testing, and deployment are required. Please share your relevant experience, previous projects, estimated timeline, and development approach.",
+   "author": "",
+   "created": 1797489113.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "c3a14ca9a5d38078",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/keyword-research/Multi-Platform-Wellness-Product-Listings",
+   "title": "Multi-Platform Wellness Product Listings",
+   "text": "# Job Title: E-commerce Product Listing Expert Required for Amazon, Flipkart, Meesho & Shopify – 10–15 Product Listings ## Project Overview We are looking for an experienced e-commerce product listing specialist to create professional, SEO-optimized product listings for our wellness brand, **BALVYN**. BALVYN is a wellness brand offering botanical infusions, natural powders and other wellness products. We currently have 6 products and plan to create approximately 10–15 individual product listings across multiple e-commerce platforms. We need someone who can create attractive, keyword-rich, conversion-focused product listings that follow the guidelines of each marketplace. ## Platforms Required 1. Amazon India – Seller Central 2. Flipkart – Seller Hub 3. Meesho – Supplier Panel 4. Shopify – Our brand website (optional, but preferred) ## Scope of Work The freelancer will be responsible for the following: ### 1. Product Listing Creation - Create 10–15 unique product listings based on the products and information provided. - Write SEO-friendly product titles. - Create compelling product descriptions. - Prepare product highlights and key features. - Research relevant keywords for each product. - Add relevant backend search terms wherever applicable. - Select appropriate product categories and browse nodes. - Fill in all mandatory product attributes and specifications. - Recommend relevant product tags and search keywords. ### 2. SEO & Content Optimization - Conduct keyword research",
+   "author": "",
+   "created": 1797488770.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "dda1a0bc313b987a",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Builder-LinkedIn-Specialist",
+   "title": "Social Media Builder & B2B LinkedIn Specialist (Off-the-Plan Property)",
+   "text": "About the Role: I am a property marketing agent specializing in off-the-plan house and land packages. With my new website nearly complete, I am looking for a hands-on Social Media & LinkedIn Specialist to build my brand presence from scratch, link all channels back to my website, and drive consistent weekly results across two distinct channels: 1. Facebook & Instagram (Sales Enquiries): Build and maintain engaging pages that showcase house and land opportunities to attract direct buyer and investor enquiries. 2. LinkedIn (Referral Partners): Build my personal and business LinkedIn presence to connect with mortgage brokers and accountants and establish strong, long-term referral partnerships. Key Responsibilities: • Full Channel Setup & Website Integration: Set up, brand, and optimize my Facebook, Instagram, and LinkedIn profiles so they look cohesive, trustworthy, and seamlessly link back to my website and lead capture forms. • Weekly Facebook & Instagram Management (Sales Focus): Create and schedule weekly posts (project renders, floorplans, suburb growth insights, and buyer/investor highlights) designed to generate direct DMs and website enquiries. • LinkedIn B2B Networking (Referral Focus): Position my LinkedIn profile to attract finance professionals, publish weekly value-driven posts (e.g., construction timelines, investor yields, tax/depreciation benefits of off-the-plan), and run targeted, relationship-focused outreach to Australian mortgage brokers and accountants. • ",
+   "author": "",
+   "created": 1797487441.0,
+   "extra": "תקציב: 30.0-250.0 AUD",
+   "kind": "post",
+   "id": "c89dfc1d594129ad",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/facebook-ads/Meta-Ads-Specialist-for-WooCommerce",
+   "title": "Meta Ads Specialist for WooCommerce Website",
+   "text": "I’m looking for an experienced Meta Ads specialist to manage and grow sales for my WooCommerce website through Facebook and Instagram advertising. Responsibilities: Set up and manage Facebook & Instagram ad campaigns. Install and configure Meta Pixel and Conversion API. Set up product catalogue and dynamic retargeting ads. Create high-converting ad campaigns and audiences. Optimise campaigns to increase purchases and reduce CPA. Monitor ROAS, conversions, and campaign performance. Provide regular performance reports and recommendations. Requirements: Proven experience running Meta Ads for WooCommerce stores. Strong understanding of eCommerce sales funnels and retargeting. Experience with Meta Business Manager, Ads Manager, and Pixel. Ability to demonstrate previous campaign results. Goal: Generate consistent, profitable sales and scale the website's revenue through Meta Ads. Share your previous eCommerce campaign results and your proposed strategy.",
+   "author": "",
+   "created": 1797486388.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "7f32d5f8322bb175",
+   "score": 6,
+   "matched": [
+    "website",
+    "ecommerce",
+    "woocommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/photography/Industrial-Product-Photography-Chakan",
+   "title": "Industrial Product Photography at Chakan, Pune",
+   "text": "PRODUCT PHOTOGRAPHY & VIDEOGRAPHY REQUIREMENTS Company: Uptech Precision Pvt. Ltd. Location: Chakan, Pune 1. Project Overview We are looking for a professional photography and videography team to showcase our range of magnetic work holding and lifting instruments. This is a manufacturing product shoot intended for our product catalogues, brochures, website, LinkedIn and other marketing platforms. Since our products are heavy and difficult to transport, the shoot will need to be conducted at our manufacturing facility in Chakan, Pune. 2. Product Photography • Professional photography of approximately 30–35 products, with around 4–5 photographs per product, covering different angles, features and details wherever relevant. • Proper professional lighting, clean presentation and consistent backgrounds. • Basic editing, colour correction and background cleaning. • Actual product appearance, dimensions, colour, finish and features must be accurately represented. Deliverables: Approximately 120–175 professionally edited, high-resolution photographs in JPEG format, suitable for catalogues, brochures, websites and social media.",
+   "author": "",
+   "created": 1797486337.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "f463c8eedf7063eb",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/full-stack-development/Build-Secure-Peptide-Distribution",
+   "title": "Build Secure Peptide Distribution Platform",
+   "text": "We are looking for an experienced full-stack developer to develop and improve a professional B2B/B2C website for a peptide and research products distribution company. Our goal is to develop a modern, secure, scalable, and mobile-friendly platform with a private client portal and a comprehensive administrative dashboard. Required features - Premium, clean and responsive website design. - Private customer registration and login. - Manual customer approval by administrators. - Customer profile and address management. - Role-based access permissions. - Internal inventory management. - Product categories and subcategories. - Batch and lot management. - Certificate of Analysis (COA) document management. - Advanced search and filtering. - Administrative activity logs. - Portuguese,spanish and English language support. - Data protection and regulatory compliance. Technical requirements - Secure authentication. - Scalable database architecture. - Support for at least 200 simultaneous users. - Automated backups. - Full source code ownership. - Complete administrative access. - Deployment on our own accounts and infrastructure. - Technical documentation. - Minimum 30 days of post-launch bug-fixing support. Previous experience developing B2B/B2C platforms, private customer portals, inventory management systems, and websites for regulated industries is preferred. Please include your portfolio, recommended technology stack, estimated completion time, total project cost and ongoing maintena",
+   "author": "",
+   "created": 1797484829.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "5e557390675d067e",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "תיק עבודות",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/figma/Clean-Modern-Design",
+   "title": "Clean Modern UI/UX Design",
+   "text": "I’m building a new digital product that must feel sharp and intuitive on every screen. The project covers both a full-width, responsive website and companion mobile apps for iOS and Android, so every component needs to translate smoothly across desktop, tablet, and phone breakpoints. Here’s what I need: • High-fidelity, modern interface designs created in Figma • Consistent typography, balanced colour palette, and pixel-perfect spacing • Basic UX flow diagrams and low-fidelity wireframes to show user journeys before we lock visuals • Final screens optimised for Web, iOS, and Android resolutions, clearly organised in the Figma file I already have rough feature notes; you’ll turn them into a polished UI that feels clean, professional, and easy to navigate. Please include a link to your portfolio showcasing comparable website and mobile projects so I can gauge your visual style and process. Hand-off is complete when the Figma source file is delivered with all pages, components, and responsive variants labelled and ready for developer inspection.",
+   "author": "",
+   "created": 1797484336.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "2e85a423c44f679b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-development/SEO-Copy-for-Key-Website",
+   "title": "SEO Copy for Key Website Pages",
+   "text": "I need SEO-focused content written for my website’s About and Contact pages. The main goal is to bring more visitors to my website through clear, engaging copy that is optimized for relevant search terms while still sounding natural and trustworthy to readers. Please create polished page content that communicates my business effectively, includes appropriate on-page SEO elements, and is ready to publish.",
+   "author": "",
+   "created": 1797484094.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "3a7e0328a05c3fdf",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/game-development/Premium-Aviator-Crash-Game-Platform",
+   "title": "Premium Aviator Crash Game Platform",
+   "text": "I am looking for an experienced full-stack developer to build a premium, mobile-first Aviator Crash Game website. The project requires: - Professional Aviator airplane animation and attractive gaming UI. - Real-time multiplier and crash game engine. - Manual Cashin and Cashout functionality. - Two betting slots per player. - User registration, login and profile management. - Individual player wallet and transaction ledger. - Manual deposit and withdrawal request management. - Telegram Bot integration for admin notifications and transaction status updates. - Complete Admin Dashboard. - User management, game history and financial reports. - Secure backend, database and API. - WebSocket-based real-time gameplay. - Provably Fair game engine and independent testing compatibility. - Email otp verification needed for regitration - Mobile, tablet and desktop compatibility. I require complete source code, database access, API documentation, hosting access, deployment and full project ownership. Please provide: 1. Your previous Aviator/Crash Game projects. 2. Proposed technology stack. 3. Complete development timeline. 4. Fixed-price quotation. 5. Maintenance and support terms. Only experienced developers with proven crash-game development experience should apply.",
+   "author": "",
+   "created": 1797483583.0,
+   "extra": "תקציב: 4000.0-5000.0 INR",
+   "kind": "post",
+   "id": "b821aa1502de9387",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Build-Finished-Website",
+   "title": "Build a Finished Website",
+   "text": "I need a finished website or digital product completed and ready to use. Please create a functional, polished result with a clear layout, reliable performance, and a smooth user experience.",
+   "author": "",
+   "created": 1797483324.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "5b2272deff577bde",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/android/Photos-editing-grafix-desijine-EST",
+   "title": "Photos editing grafix desijine - 16/12/2026 23:09 EST",
+   "text": "Mujhe Website ya app ka kaam urgently karwana hai. Apna relevant experience, available timeline, aur aap is requirement ko jaldi kaise handle karenge, zaroor batayein.",
+   "author": "",
+   "created": 1797481231.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "2ec448695c5f3475",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-content-creation/Boost-Search-Brand-Visibility",
+   "title": "Boost AI Search Brand Visibility",
+   "text": "I need to improve my brand’s visibility in AI-powered search experiences, including ChatGPT and other generative search platforms, with the goal of driving more website visits and qualified leads. The work should focus on reaching people who are actively comparing different options and ensuring AI tools clearly recognize and communicate our lower cost or better value compared with competitors. Please assess our current AI search presence and recommend and implement an effective GEO/AEO strategy. This may include optimizing website content, structured data, entity signals, comparison-focused pages, citations, and other relevant measures that help AI systems accurately surface and recommend our brand.",
+   "author": "",
+   "created": 1797480067.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "fc5e099658ce6d21",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/market-research/Find-Gulf-Buyers-for-Indian",
+   "title": "Find Gulf Buyers for Indian Exports",
+   "text": "I export food and agricultural products from India and need verified importers or buyers in Middle East and Gulf countries. Please identify relevant companies that actively import these products and provide reliable contact details, including company name, buyer or procurement contact, email, phone number where available, website, country, and a brief note on their importing activity. The leads should be genuine, relevant to Indian food and agricultural exports, and suitable for direct business outreach.",
+   "author": "",
+   "created": 1797477862.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "a1351ac8cf19324b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "מסעדה/אוכל"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/html/Jamaica-Mountain-Reception-Website",
+   "title": "Jamaica Mountain Reception Website",
+   "text": "I need a website designed for a reception that shares event information and photo galleries. The visual direction should feel inspired by Ralph Lauren, adapted to the mountains of Jamaica, with a refined, timeless atmosphere and strong natural character. The finished design should present the reception experience clearly through well-organized event details and an engaging gallery layout. I want a polished, responsive website design that feels cohesive across desktop and mobile.",
+   "author": "",
+   "created": 1797477190.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "17c4fa685a5a51c6",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ab-testing/Build-AEO-Audit-Tool-Prototype",
+   "title": "Build AEO Audit Tool Prototype",
+   "text": "AEO audit tool — prototype. Quotes only: please bid with your total fixed price and timeframe; no award or payment is being made from this posting yet. Build a working prototype demo of an AEO (Answer Engine Optimization) audit tool that takes a sample website/page or pasted content and scores how ready it is to be cited in AI answers, with checks and plain-English recommendations (sample/mock data only, no paid APIs or paid services). Include an input view, overall score, category checks (e.g. clear answers, headings, FAQ/schema, facts/citations, readability), prioritized fixes, and a clear demo flow I can click through. Deliver all files: source code, README with setup/run instructions, and a demo link and/or screenshots/video. Worldwide freelancers welcome. Fixed-price project at the lowest budget range for quoting purposes — quote your real total and delivery time in your bid. No paid upgrades.",
+   "author": "",
+   "created": 1797475785.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "247cdf96e76f7d71",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sql/Power-Retail-Sales-Dashboard",
+   "title": "Power BI Retail Sales Dashboard -- 2",
+   "text": "I'm seeking a Business Intelligence and Power BI specialist to design, model, and implement a comprehensive sales dashboard for a retail chain with both physical stores and an e-commerce channel. Context and Data Sources: - The primary sales data source is SAP Business One (on SAP HANA), which will be accessed via API or SQL queries. - Additionally, files containing sales targets and master data (stores, salespeople, products) in Excel format will be integrated. - The dataset must be configured for automatic daily updates within Power BI Service. Scope and Metrics to Visualize: - A single-page executive view tailored for senior management. - Sales and gross margin by day, week, and month, compared against budgeted targets and the previous year (YoY). - Key performance indicators (KPIs): average ticket size, unit sales volume, discounts granted, and sales mix by price range. - Performance breakdowns and rankings by store, salesperson, brand, and product category. - Interactive filters for time period, store, geographic region, salesperson, and brand. Expected Deliverables: 1. Robust, optimized data modeling (star or snowflake schema) and the necessary DAX measures. 2. Documented connection and ETL process from SAP HANA and supplementary files. 3. A Power BI Desktop report featuring a professional, intuitive, and responsive visual design. 4. Deployment to Power BI Service, including the configuration of a scheduled daily refresh. Timeline: The first functional version is expect",
+   "author": "",
+   "created": 1797479032.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "36275b69d8b252fe",
+   "score": 4,
+   "matched": [
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/css/Desarrollador-WordPress-Claude-Code",
+   "title": "Desarrollador WordPress + Claude Code / Codex con atención al cliente (remoto, tiempo completo)",
+   "text": "Descripción Exito Innovation Group, empresa de tecnología y servicios con 24 años de operación y base en Puerto Rico, busca a una persona para sumarse a su equipo remoto. El puesto combina desarrollo web, desarrollo de software asistido por IA y atención al cliente. Trabajarás en proyectos reales de nuestras marcas, entre ellas Exitosites (diseño web y hosting) y Getworkly (SaaS). Qué harás Desarrollar y mantener sitios web en WordPress: instalación, temas, plugins, ajustes de rendimiento y seguridad. Construir sitios web y software usando Claude Code y Codex como herramientas principales de desarrollo. Atender a clientes por chat, correo y llamadas: resolver dudas, recibir solicitudes de cambios y dar seguimiento hasta cerrarlas. Documentar tu trabajo y comunicar avances con claridad. Requisitos Experiencia comprobable en WordPress, con portafolio de sitios publicados. Experiencia práctica con Claude Code y/o Codex. Pedimos ejemplos de proyectos hechos con ellos. Conocimientos sólidos de HTML, CSS y JavaScript. Se valoran PHP y nociones de bases de datos. Español fluido, hablado y escrito. Inglés funcional es un plus. Buena presencia y trato profesional en llamadas con clientes. Computadora e internet estables, y disponibilidad para cumplir el horario completo. Condiciones Modalidad: 100% remoto. Horario: lunes a viernes, de 8:00 a.m. a 5:00 p.m., hora de Puerto Rico (AST, UTC-4). Compensación: $650 USD mensuales. Cómo aplicar Envía tu propuesta con: (1) enlaces a 2 o 3 siti",
+   "author": "",
+   "created": 1797479048.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "f799992c224dc82a",
+   "score": 6,
+   "matched": [
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-development/commerce-Architecture-Mentor-Needed",
+   "title": "AI E-commerce Architecture Mentor Needed",
+   "text": "# Technical Mentor / Solution Architect for AI-Assisted E-commerce Platform Development **Project Type:** Part-time / Consulting / Long-term Guidance **Experience Required:** 7+ years preferred **Engagement:** Flexible, milestone-based consulting ## About the Project I'm building a next-generation Diamond & Jewellery E-commerce Platform, with plans to start in India and eventually expand internationally. The platform will have a sophisticated backend architecture, including product and catalogue management, dynamic pricing engines, order management, multiple sales channels, third-party integrations, and AI-powered capabilities. I'm planning to leverage AI coding tools such as OpenAI Codex, Claude, Cursor and similar platforms for actual software development. **I'm NOT looking to hire someone to do the coding or build the application for me.** Instead, I'm looking for an experienced technology professional who can guide me in making the right technical decisions and help ensure that the product is architected and developed correctly. ## What I Need From You 1. **Technical Architecture:** Help design the overall system architecture, modules, technology stack and development roadmap. 2. **System Design:** Guide database design, backend structure, APIs, integrations and communication between modules. 3. **AI-Assisted Development:** Help establish the right workflow for building complex software using AI coding agents. 4. **Code & Architecture Reviews:** Review AI-generated code, ",
+   "author": "",
+   "created": 1797499474.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "bc0bd69edaf47edc",
+   "score": 4,
+   "matched": [
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-agents/Build-agent-team-for-online",
+   "title": "Build a 90-agent AI team for an online tech store (local AI + Claude) - fixed price, max 3,000",
+   "text": "Budget: fixed price, 3,000 maximum for the full installation, paid by milestones. About the project We are Foster Swiss SA, a company in Geneva. We want an online store for advanced technology products to be run by a team of AI agents, with a person approving only what matters: prices, refunds, contracts and any payment going out. We have already designed the whole team: 90 agents in six departments. Each agent has a written card that says what it does, what it reads, what it delivers, what it must never do, who approves its work and how it is tested. You build what is written; the design is done. Departments: Marketing 37 agents; Revenue 12 (chatbot for first contact, lead qualification, CRM and pipeline, follow-up); Budget and projects 16 (supplier prices, landed cost and margin, quotes, project budgets for business buyers); Operations 12 (product research, catalogue of at least 400 active references, orders, shipping papers, support and returns); Finance 4 (payment matching card, bank, crypto; invoices, reminders, quote to cash); Management and control 9 (cost meter, claims check, health and security, local AI, morning report, evaluations). What you will deliver 1. The agent platform installed on our own dedicated machine (128 GB of memory), self-hosted with Docker. An open-source base is welcome; tell us which one you would use. 2. Local AI (for example Qwen through Ollama or similar) for routine and private work, and Claude through the API only where it is needed, with a",
+   "author": "",
+   "created": 1797489795.0,
+   "extra": "תקציב: 1500.0-3000.0 EUR",
+   "kind": "post",
+   "id": "aa89d6e48aca9851",
+   "score": 4,
+   "matched": [
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/mern/MERN-Role-Based-Admin-Dashboard",
+   "title": "MERN Role-Based Admin Dashboard",
+   "text": "I need a MERN Stack web application with secure user authentication and a role-based admin dashboard focused on managing users and their access. The app must support three user roles: Admin, manager, and regular user. Admins should be able to manage user accounts, assign or update roles, and control access based on permissions. The interface should be clean, responsive, and easy to use across devices. Please build both the frontend and backend using the MERN stack, including authentication, authorization, protected routes, and an admin dashboard that clearly separates access for each role.",
+   "author": "",
+   "created": 1797487069.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "3d5a2dd083c537ad",
+   "score": 5,
+   "matched": [
+    "web app",
+    "frontend"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797501413.459029
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/ai-content-creation/Dental-Clinic-Prompt-Copywriting",
@@ -28779,975 +29787,6 @@
    ],
    "matched": [],
    "id": "9de2add2724cef5b",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=MultiZone+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "MultiZone",
-   "text": "סלולר · שמאי 23 ירושלים · 📞 ⁦026221333⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "026221333",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "סלולר"
-   ],
-   "matched": [],
-   "id": "221eaa4d826a3c66",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%94%D7%9B%D7%A8%D7%9D+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "בית הכרם",
-   "text": "מרפאה · הארזים 4 ירושלים · 📞 ⁦+972-2-6547555⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972-2-6547555",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מרפאה"
-   ],
-   "matched": [],
-   "id": "c92bc7fb702b62f5",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D9%86%D8%B5%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D9%8A%D8%A9+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "القنصلية السويدية",
-   "text": "diplomatic · יבנ ג'אבאיר 5 Jerusalem · 📞 ⁦+972 2 646 58 60⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 2 646 58 60",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "diplomatic"
-   ],
-   "matched": [],
-   "id": "8cc2f1f4cfb2624d",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%90%D7%95%D7%9C%D7%99%D7%91%D7%A8+%D7%98%D7%95%D7%95%D7%99%D7%A1%D7%98+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "האוליבר טוויסט",
-   "text": "בר · הנביאים 59 ירושלים · 📞 ⁦0545709400⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0545709400",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "89f30fe9d4f72d85",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%94+%D7%A4%D7%9C%D7%90%D7%A4%D7%9C+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "משה פלאפל",
-   "text": "מזון מהיר · ירושלים · 📞 ⁦052-6757391/2⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "052-6757391/2",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "f981eddebe26b07e",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%9C%D7%90%D7%A4%D7%95%D7%9F+%D7%A9%D7%98%D7%A8%D7%90%D7%95%D7%A1+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "פלאפון שטראוס",
-   "text": "מזון מהיר · ירושלים · 📞 ⁦+972 50 2777404⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 50 2777404",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "1455a44cb933aae1",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B1%D8%A7%D9%85%D9%8A+%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9+%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "رامي التجارة الإلكترونية",
-   "text": "מכולת · 0523303323 ירושלים · 📞 ⁦0523303323⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0523303323",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכולת"
-   ],
-   "matched": [],
-   "id": "b1661a00bf3248bc",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Grill+House+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Grill House",
-   "text": "מסעדה · שמעון הצדיק 15 ירושלים · 📞 ⁦+972 2 999 1200⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 2 999 1200",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "8e30cfc86c7ad5bd",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Angel%27s+Veterinary+Clinic+for+Small+%26+Exotic+Animals+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Angel's Veterinary Clinic for Small & Exotic Animals",
-   "text": "וטרינר · הפלמ\"ח 40 Alef ירושלים · 📞 ⁦0778866990⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0778866990",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "וטרינר"
-   ],
-   "matched": [],
-   "id": "1034e080ac158ead",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A0%D7%92%D7%A8%D7%99%D7%99%D7%AA+%D7%94%D7%A2%D7%A5+-+%D7%93%D7%95%D7%93+%D7%92%D7%A8%D7%99%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "נגריית העץ - דוד גרינשטיין",
-   "text": "רהיטים · בית הדפוס 30 ירושלים · 📞 ⁦026519636⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "026519636",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "רהיטים"
-   ],
-   "matched": [],
-   "id": "32ba9f5a673c6d1a",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85+%D8%A7%D9%84%D8%B9%D9%85+%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "مطعم العم الشارب",
-   "text": "בית קפה · Herod's Gate Ascent Jerusalem · 📞 ⁦+972-2-6273631⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972-2-6273631",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית קפה"
-   ],
-   "matched": [],
-   "id": "8d2151896f28bee6",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=The+supermarket+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "The supermarket",
-   "text": "סופרמרקט · שלומציון המלכה 17 ירושלים · 📞 ⁦02 6242564⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "02 6242564",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "סופרמרקט"
-   ],
-   "matched": [],
-   "id": "1da155a2bb544a4a",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%A9%D7%95%D7%A7%D7%90+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "השוקא",
-   "text": "בר · האגוז 17 ירושלים · 📞 ⁦0536130211⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0536130211",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "194922d7540e4969",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A7%D7%95%D7%A0%D7%95%D7%9C+%D7%91%D7%A9%D7%95%D7%A7+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "אוקונול בשוק",
-   "text": "בר · עץ חיים 63 ירושלים · 📞 ⁦026232232⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "026232232",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "df00c925a741a511",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%96%D7%91%D7%95%D7%98%D7%99%D7%A0%D7%A1%D7%A7%D7%99+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "הזבוטינסקי",
-   "text": "בר · בן שטח 1 ירושלים · 📞 ⁦026244725⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "026244725",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "200cda0a5bc9307f",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Super-Pharm+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Super-Pharm",
-   "text": "בית מרקחת · ירושלים · 📞 ⁦+972-77-888-1210⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972-77-888-1210",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית מרקחת"
-   ],
-   "matched": [],
-   "id": "d48a20970dc4bd01",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%92%D7%A8%D7%99%D7%A8%D7%95%D7%AA+%D7%92%D7%95%D7%95%D7%90%D7%98%D7%9E%D7%9C%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "שגרירות גוואטמלה",
-   "text": "diplomatic · אגודת ספורט מכבי 2 ירושלים · 📞 ⁦+972 26307625⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 26307625",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "diplomatic"
-   ],
-   "matched": [],
-   "id": "45117b345c15f08b",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Adham+Barbershop+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Adham Barbershop",
-   "text": "מספרה · Aqabat El-Khanqa 51 Jerusalem · 📞 ⁦+972 54 5476091⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 54 5476091",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מספרה"
-   ],
-   "matched": [],
-   "id": "a2fc2bfee1a2373a",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%A9+%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "عيادة البلدة القديمة",
-   "text": "מרפאה · קאזה נובה 2 ירושלים · 📞 ⁦+97226287852⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97226287852",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מרפאה"
-   ],
-   "matched": [],
-   "id": "b059b6ac3efe8228",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A1%D7%A2%D7%93%D7%AA+%D7%90%D7%99%D7%A9%D7%98%D7%91%D7%97+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "מסעדת אישטבח",
-   "text": "מסעדה · השקמה 1 ירושלים · 📞 ⁦0097226232997⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0097226232997",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "a16aa1bd579f84b8",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A0%D7%95%D7%99%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "נויה",
-   "text": "מסעדה · שלומציון המלכה 3 ירושלים · 📞 ⁦+972 2-625-7311⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 2-625-7311",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "7545bbc960ef3ce2",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%9E%D7%A8%D7%A7%D7%97%D7%AA+%D7%A7%D7%95%D7%A4%22%D7%97+%D7%9E%D7%90%D7%95%D7%97%D7%93%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "בית מרקחת קופ\"ח מאוחדת",
-   "text": "בית מרקחת · פארן 5 ירושלים · 📞 ⁦02-5324080⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "02-5324080",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית מרקחת"
-   ],
-   "matched": [],
-   "id": "b5706062eb4e598d",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Kangaroo+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Kangaroo",
-   "text": "מסעדה · ירושלים · 📞 ⁦026250618⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "026250618",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "a5688c1bf4d25ac2",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%95%D7%A9%D7%99%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "שושית",
-   "text": "cosmetics · נוף הרים 6 ירושלים · 📞 ⁦0543969628⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0543969628",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "cosmetics"
-   ],
-   "matched": [],
-   "id": "162863474b2630ce",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Saint+Dimitri%E2%80%99s+Kindergarten+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Saint Dimitri’s Kindergarten",
-   "text": "גן ילדים · Saint Dimitri's Road 8 Jerusalem · 📞 ⁦+972 2 6283010⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 2 6283010",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "גן ילדים"
-   ],
-   "matched": [],
-   "id": "4f4a7fdbcad620cc",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Rami+Beauty+Salon+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Rami Beauty Salon",
-   "text": "מספרה · Bab El-Jadid Road Jerusalem · 📞 ⁦0543157434⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0543157434",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מספרה"
-   ],
-   "matched": [],
-   "id": "96437354d3377465",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Garo+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Garo",
-   "text": "צלם · ירושלים · 📞 ⁦0505585828⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0505585828",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "צלם"
-   ],
-   "matched": [],
-   "id": "60d254009cb62c47",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Royal+2000+Communications+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Royal 2000 Communications",
-   "text": "telecommunication · ירושלים · 📞 ⁦026262403⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "026262403",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "telecommunication"
-   ],
-   "matched": [],
-   "id": "620234e1edd6d683",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Eithar+Insurance+Agency+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Eithar Insurance Agency",
-   "text": "ביטוח · Al Zahra 8 Jerusalem · 📞 ⁦+972 2-6280005⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 2-6280005",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "ביטוח"
-   ],
-   "matched": [],
-   "id": "e6a62d50975c88f4",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Coco+Vanille+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Coco Vanille",
-   "text": "בית קפה · ירושלים · 📞 ⁦+972 54 637 9634⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 54 637 9634",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית קפה"
-   ],
-   "matched": [],
-   "id": "9b7f1cc942c105d0",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Automatic+Grocery+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Automatic Grocery",
-   "text": "מכולת · שמעון הצדיק 2 ירושלים · 📞 ⁦+972 2 582 8583⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 2 582 8583",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכולת"
-   ],
-   "matched": [],
-   "id": "390364eb36aa0cd9",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Istanbul+Samer+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Istanbul Samer",
-   "text": "מסעדה · ירושלים · 📞 ⁦+97226275511⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97226275511",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "31577878b20f1adc",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Nemirov%27s+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Nemirov's",
-   "text": "סופרמרקט · הקרן הקיימת לישראל 26 ירושלים · 📞 ⁦+972 25663826⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25663826",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "סופרמרקט"
-   ],
-   "matched": [],
-   "id": "f452980ab354c4c2",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Gold+Pizza+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Gold Pizza",
-   "text": "מזון מהיר · יואל 23 ירושלים · 📞 ⁦+972 25838712⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25838712",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "871b9edca26b0be7",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%A7%D7%95%D7%9D+%D7%94%D7%A0%D7%9B%D7%95%D7%9F+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "המקום הנכון",
-   "text": "חנות בגדים · תובל 8 ירושלים · 📞 ⁦02-538-9179⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "02-538-9179",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חנות בגדים"
-   ],
-   "matched": [],
-   "id": "e424acdff848df0b",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Missy+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Missy",
-   "text": "תכשיטים · פארן 7 ירושלים · 📞 ⁦+972 50-461-5000⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 50-461-5000",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "תכשיטים"
-   ],
-   "matched": [],
-   "id": "459303723d2a0705",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%9C%D7%91+%D7%95%D7%93%D7%91%D7%A9+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "חלב ודבש",
-   "text": "מכולת · ירושלים · 📞 ⁦+972506031444⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972506031444",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכולת"
-   ],
-   "matched": [],
-   "id": "f2f946fa5bed5955",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Maistet+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Maistet",
-   "text": "חנות בגדים · חבקוק 6 ירושלים · 📞 ⁦+972 25378442⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25378442",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חנות בגדים"
-   ],
-   "matched": [],
-   "id": "468e23b7ea321d53",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=NUMBER1+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "NUMBER1",
-   "text": "סלולר · מאה שערים 19 ירושלים · 📞 ⁦+972 52-588-1213⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 52-588-1213",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "סלולר"
-   ],
-   "matched": [],
-   "id": "564d98168f70710c",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%95%D7%A4%D7%A8+%D7%9E%D7%9B%D7%95%D7%9C%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "סופר מכולת",
-   "text": "מכולת · אבן שפרוט 1 ירושלים · 📞 ⁦+972 54-626-8628⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 54-626-8628",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכולת"
-   ],
-   "matched": [],
-   "id": "879e992a0f3195ce",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Pick+A+Deli+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "Pick A Deli",
-   "text": "קצביה · תובל 1 ירושלים · 📞 ⁦+972 25328888⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25328888",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "קצביה"
-   ],
-   "matched": [],
-   "id": "a30c45d8a1217a50",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%90%D7%91%D7%A2%D7%A1BISTRO+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "שאבעסBISTRO",
-   "text": "מסעדה · אבן שפרוט 5 ירושלים · 📞 ⁦+972 54-877-7347⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 54-877-7347",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "3b070ee3999e1089",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A4%D7%A0%D7%AA+%D7%A2%D7%93%D7%9F+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "אופנת עדן",
-   "text": "חנות בגדים · מאה שערים 7 ירושלים · 📞 ⁦+972 25001889⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25001889",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חנות בגדים"
-   ],
-   "matched": [],
-   "id": "bb999340743ae320",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%AA%D7%A0%D7%95%D7%AA+%D7%93%D7%99%D7%A0%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "מתנות דינה",
-   "text": "religion · מאה שערים 13 ירושלים · 📞 ⁦+972 25001625⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25001625",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "religion"
-   ],
-   "matched": [],
-   "id": "b1cad99380502f57",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%9F+%D7%90%D7%99%D7%9C%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "חן אילת",
-   "text": "gift · מאה שערים 11 ירושלים · 📞 ⁦+972 25370128⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25370128",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "gift"
-   ],
-   "matched": [],
-   "id": "085cc633d735e394",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%94%D7%9E%D7%9C%D7%90%D7%9B%D7%94+%D7%A9%D7%9C+%D7%A4%D7%A8%D7%A1%D7%98%D7%A8+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "בית המלאכה של פרסטר",
-   "text": "fashion_accessories · מאה שערים 11 ירושלים · 📞 ⁦+972 25000640⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25000640",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "fashion_accessories"
-   ],
-   "matched": [],
-   "id": "ce897fcbf097bec5",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A8+%D7%94%D7%99%D7%95%D7%93%D7%90%D7%99%D7%A7%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "אור היודאיקה",
-   "text": "religion · מאה שערים 11 ירושלים · 📞 ⁦+972 74-777-1730⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 74-777-1730",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "religion"
-   ],
-   "matched": [],
-   "id": "a81c8c55e558904a",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%A0%D7%A1%D7%99%D7%9B%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "הנסיכה",
-   "text": "חנות בגדים · מאה שערים 9 ירושלים · 📞 ⁦+972 25381192⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25381192",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חנות בגדים"
-   ],
-   "matched": [],
-   "id": "73ca4f9ccaf9b5d4",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%99%D7%99%D7%A0%D7%A1+%D7%A1%D7%98%D7%95%D7%A7+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "שיינס סטוק",
-   "text": "toys · מאה שערים 7 ירושלים · 📞 ⁦+972 25853000⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25853000",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "toys"
-   ],
-   "matched": [],
-   "id": "b7a8d9c2ea418c58",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%9C%D7%90%D7%9B%D7%AA+%D7%9E%D7%97%D7%A9%D7%91%D7%AA+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "מלאכת מחשבת",
-   "text": "yes · מאה שערים 5 ירושלים · 📞 ⁦+972 25370026⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 25370026",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "yes"
-   ],
-   "matched": [],
-   "id": "dd5bb5f19d4c545d",
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A2%D7%91%D7%93%D7%AA+%D7%92%D7%90%D7%95%D7%9C%D7%94+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
-   "title": "מעבדת גאולה",
-   "text": "computer · מאה שערים 5 ירושלים · 📞 ⁦+972 54-842-5292⁩",
-   "author": "",
-   "created": 1796592615.5234156,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 54-842-5292",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "computer"
-   ],
-   "matched": [],
-   "id": "8d4e443a71802f26",
    "found": 1796592615.5234156
   }
  ]
