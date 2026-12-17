@@ -1,16 +1,496 @@
 {
- "updated": 1797530195.909444,
+ "updated": 1797545391.497571,
  "stats": {
   "reddit": 0,
-  "hackernews": 142,
+  "hackernews": 140,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
   "apify_google_maps": 0,
-  "openstreetmap": 58
+  "openstreetmap": 69
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/branding/Refine-Logo-Business-Card",
+   "title": "Refine Logo and Business Card",
+   "text": "I need my existing reference logo refined while keeping its overall shape and layout closely aligned with the original concept. The final identity should feel clean and modern, communicating both reliability and speed. Please also design a matching business card that carries the same visual style. The card should include: - Name - Job title - Phone number - Email I need final logo and business card files suitable for professional print and digital use. Website design is not part of this project.",
+   "author": "",
+   "created": 1797544985.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "bf3dd5c8a83c25dc",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/machine-learning/Data-Engineer-Data-Specialist-for-40872440",
+   "title": "Data Engineer / AI Data Specialist for AI Agent & Chatbot Development",
+   "text": "We are currently developing a marketing website and planning to integrate an intelligent AI agent and chatbot subsystem capable of delivering accurate, context-aware, and personalized responses to users. We have a large volume of raw data that needs to be collected, processed, cleaned, structured, and optimized for use within our AI system. We are looking for an experienced Data Engineer with a strong understanding of AI/ML data pipelines and LLM-based applications who can help us build a scalable and reliable data infrastructure. The ideal candidate should understand how to transform large, heterogeneous datasets into high-quality, AI-ready data and support the development of an effective knowledge retrieval and training system. Key Responsibilities - Design and implement scalable ETL/ELT data pipelines. - Process large volumes of structured and unstructured data from multiple sources. - Perform data cleaning, normalization, deduplication, classification, and enrichment. - Develop automated data ingestion and transformation workflows. - Prepare and optimize datasets for LLM fine-tuning and Retrieval-Augmented Generation (RAG). - Implement document chunking, metadata extraction, and embedding generation pipelines. - Design and maintain vector databases and AI knowledge bases. - Ensure data quality, consistency, security, and integrity. - Optimize data processing performance, scalability, and infrastructure costs. - Collaborate with AI and full-stack developers to integrate th",
+   "author": "",
+   "created": 1797544912.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "a6f5847dec4d9c64",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/excel/project-40872421",
+   "title": "قاموس أشجار بالصور",
+   "text": "موقع إلكتروني يرغب في جمع قاموس شامل لكل الأشجار بشتى أنواعها، البرية والمزروعة وغيرها، وتقسيمها إلى أقسام واضحة، مع وضع 4 صور لكل شجرة: صورة الشجرة كاملة، وصورة الأوراق عن قرب، وصورة الثمرة أو الزهرة، وصورة الساق. الشروط: 1. أن تكون الصور حقيقية وواضحة وعالية الجودة وبلا علامات مائية. 2. أن تكون الصور مسموحًا باستخدامها، تجنبًا لمشكلات الحقوق. 3. أن توضع كل شجرة مع بياناتها (الاسم والصور) في ملف Excel جاهز لإدخاله في الموقع. 4. أن يوضع كل قسم من الأشجار في ملف مستقل. 5. أن تكون الصور بصيغة WebP بمقاس 1200×900 بكسل (نسبة 4:3)، وألا يزيد حجم الصورة على 200 كيلوبايت، مع الاحتفاظ بالنسخة الأصلية بصيغة JPG. ملاحظة: يُفضَّل استخدام الذكاء الاصطناعي لجمع أكبر قاعدة بيانات لأسماء الأشجار، مع مراعاة الحقوق عند الأخذ من المواقع والمؤلفات. ولا تُقبل الصور المولّدة بالذكاء الاصطناعي. التسليم: ملف Excel لكل قسم بأسماء الأشجار، ومجلد للصور تحمل فيه كل صورة اسم شجرتها. يرجى ذكر المدة والتكلفة في العرض. A website is looking to build a comprehensive dictionary of all trees in , every type (wild, cultivated, and others), organized into clear categories. Each tree needs 4 photos: the whole tree, a close-up of the leaves, the fruit or flower, and the trunk. Requirements: 1. Photos must be real, clear, high quality, and free of watermarks. 2. Photos must be licensed for use, to avoid copyright issues. 3. Each tree and its data (name and photos) must be entered in an Excel file, ready to import into the website. 4. Each category of trees must be in a separate file. 5. Photos must be in WebP forma",
+   "author": "",
+   "created": 1797544793.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "14b62147cb0f16e9",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/javascript/Modern-WordPress-Business-Website",
+   "title": "Modern WordPress Business Website Development",
+   "text": "Experienced WordPress Developer Needed for Business Website Development I'm looking for a skilled and reliable WordPress developer to build a modern, professional business website. The website should be visually appealing, fully responsive, fast-loading, and easy to manage. Project Scope - Develop and customize WordPress pages based on project requirements. - Customize themes and integrate necessary plugins. - Implement contact forms and third-party integrations. - Improve website performance, security, and SEO. - Ensure compatibility across desktop and mobile devices. Requirements - Proven experience in WordPress development. - Strong knowledge of PHP, HTML, CSS, and JavaScript. - Experience with Elementor or Gutenberg. - Good communication skills and attention to detail. - Ability to work independently and meet deadlines. This is an hourly project with flexible working hours. I'm also interested in establishing a long-term working relationship with the right developer for future projects. Developers from all countries are welcome to apply. Please include relevant portfolio examples, your expected hourly rate, and weekly availability in your proposal.",
+   "author": "",
+   "created": 1797544674.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "858b7f694a369788",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אתר תדמית לעסק",
+    "תיק עבודות"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Modern-WordPress-Business-Website-Design-40872447",
+   "title": "Modern WordPress Business Website Design",
+   "text": "I need a professional WordPress website designed to showcase my business and services. The site should have a modern and clean look that presents my brand clearly and makes it easy for visitors to understand what I offer. Please include a well-organized Services and Prices section. The completed website should be responsive, visually polished, and easy for me to manage through WordPress.",
+   "author": "",
+   "created": 1797544114.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "5573c5c88a4cf267",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Google-Ads-Puppy-Lead-Campaign",
+   "title": "Google Ads Puppy Lead Campaign",
+   "text": "I need a one-time Google Ads setup to promote puppies for sale from a breeder and generate website leads. Please create three high-quality, policy-conscious ad variations with excellent ad copy, set up the campaign structure, targeting, keywords, and conversion tracking for enquiry or form submissions. The campaign should be configured so I can clearly measure leads after launch. The final delivery should include the completed Google Ads campaign, three ad variations, and tested conversion tracking.",
+   "author": "",
+   "created": 1797543948.0,
+   "extra": "תקציב: 10.0-14.0 USD",
+   "kind": "post",
+   "id": "deed610fb7cae3e1",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/frontend-development/Build-Community-Discussion-Platform",
+   "title": "Build a Community Discussion Platform",
+   "text": "I need a website or online system focused on building a community through discussion groups and member posts. The platform should make it easy for members to participate in conversations, share posts, and engage with one another in an organized, user-friendly environment. Please develop a responsive, reliable solution with a clean interface that works well across desktop and mobile browsers. The final deliverable should include the complete working website or online system, ready for members to use.",
+   "author": "",
+   "created": 1797543848.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "fb4957fc385fe90e",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-website-optimizer/Technical-SEO-for-More-Sales",
+   "title": "Technical SEO for More Sales",
+   "text": "I need technical SEO improvements that help my website generate more enquiries or sales. Please audit and fix technical issues affecting Google rankings, with priority given to my service or product pages. The work should identify key crawlability, indexing, page speed, mobile usability, metadata, structured data, and internal linking issues where relevant. I expect clear implementation of the recommended fixes and a concise report outlining the issues found, completed changes, and any remaining actions needed to improve search visibility and conversions.",
+   "author": "",
+   "created": 1797543633.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "1eea046e91f6e91f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/adobe-premiere-pro/Recreate-Two-Website-Showcase-Videos",
+   "title": "Recreate Two Website Showcase Videos",
+   "text": "I need two silent website showcase videos recreated to closely match the examples on https://jshwebdesigns.com/. One video should follow the hero-section example, and the other should follow the example shown below it. The videos must match the sample style, motion, pacing, website screen layouts, device mockups, text treatment, and transition effects as closely as possible, but feature our own website examples. There should be no sound. I will provide all website links in the exact order they should appear. The final videos should mirror the corresponding sample videos while accurately displaying our supplied websites. Websites to be used in the video in order. https://royaloaktreeservicesfl.com/ https://coastalchartersofcharlestonsc.com/ https://michaelsgaragedoorsllc.com/ https://davemottapainting.com/ https://charlestonbridalhairandmakeup.com/ https://summervillegutterinstallation.com/ https://glynnsearch.com/ https://hudsonbutlerdesign.com/ https://purposevending.com/ https://spinksgc.com/ https://gellyballpalmbeach.com/ https://belleplumbingllc.com/ https://canebayroofing.com/ https://cypressfencingsc.com/ https://thedancefirm.com/ https://solomonlawsc.com/",
+   "author": "",
+   "created": 1797543216.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "0c8a913840f9cd5f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/video-editing/Beginner-Website-Tutorial-Screen",
+   "title": "Beginner Website Tutorial Screen Recordings",
+   "text": "I need clear, engaging screen-recorded tutorials that show new customers how to use our website for the first time. As you record and go through the site, please provide a friendly, simple voiceover in clear English, explaining each step as you go. There are 3 main areas I am hoping you can record, logging in and editing photos, viewing your online portfolio website, as well as using the Resume building tool. See attached for what I would need. The tutorial should cover using account settings and getting help. The final recordings should be easy for beginners to follow, with a professional voice and clean screen capture. Please provide a sample of your voice to help me choose someone to help - and/or similar videos youve done.",
+   "author": "",
+   "created": 1797542784.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "36c5bb3d27037229",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/english-translation/Translate-Website-Pages-Hello-interested",
+   "title": "Translate Website Pages to Hello, I am interested in your marketing text translation project. I am a dedicated freelancer with an interest in language translation. I can help translate your content into clear, natural, and easy-to-understand English. I am",
+   "text": "I need marketing website pages translated into clear, natural, and easy-to-understand English. The translation should preserve the original meaning while reading smoothly for an English-speaking audience. Accuracy, quality, and reliable delivery are important. Please provide polished English website copy that is ready to use.",
+   "author": "",
+   "created": 1797541198.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "250e8386be00c6da",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/woocommerce/Modern-WooCommerce-Redesign-PHP-Upgrade",
+   "title": "Modern WooCommerce Redesign & PHP Upgrade",
+   "text": "We need an experienced WordPress/WooCommerce developer to redesign our online store, www.PerfectSleepPad.com, and move it to a modern, PHP 8-compatible theme. Our current theme is old and does not support newer PHP versions. Scope of work: 1. Website Audit & Backup: Review the existing theme, plugins, custom functionality and hosting environment. Create a complete website and database backup. 2. Modern Website Redesign: Redesign all existing website pages with a clean, premium and modern look, improving layouts, typography, navigation and user experience. 3. New Theme Installation: Install and configure a lightweight, PHP 8-compatible WordPress theme with Elementor compatibility. 4. Full Page Rebuilding: Rebuild all existing pages, headers, footers, menus and sections with a consistent, professional design while retaining the existing website content and branding. 5. WooCommerce Functionality: Ensure all existing products, variations, shopping cart, checkout, payment gateways, shipping and USD/CAD currency functionality continue working correctly. 6. PHP 8 Compatibility: Test the website on PHP 8.3 or the latest suitable supported version and resolve theme, plugin and custom-code compatibility issues. 7. Performance & SEO: Optimize loading speed, mobile responsiveness and preserve existing URLs, SEO metadata and important search engine settings. 8. Final Testing & Launch: Test all pages and functionality on staging before moving the approved website to the live server. The li",
+   "author": "",
+   "created": 1797539658.0,
+   "extra": "תקציב: 200.0-250.0 USD",
+   "kind": "post",
+   "id": "df8f0e195912d4ee",
+   "score": 8,
+   "matched": [
+    "website redesign",
+    "website",
+    "online store",
+    "wordpress"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/facebook-ads/Grow-Our-Crowdfunding-Platform",
+   "title": "Grow Our Crowdfunding Platform",
+   "text": "Marketing Team Needed to Promote Crowdfunding / Fundraising Platform - Meta Ads + SEO + Growth *CATEGORY:* Marketing / Internet Marketing / Facebook Marketing *SKILLS TO ADD:* Facebook Ads, Instagram Ads, SEO, Social Media Marketing, Lead Generation, Content Marketing, Email Marketing *JOB DESCRIPTION:* I own a live fundraising platform: http://Myfunddaddy.com It allows individuals, charities, and businesses to create fundraising campaigns, share their story, and receive donations from supporters. I need a professional marketing team to help me promote the platform and get NEW CAMPAIGN CREATORS to sign up and start campaigns. This is NOT about promoting one single campaign. This is about growing the PLATFORM. *What I Need You To Do:* 1. *Meta Ads (Facebook + Instagram):* Create and manage ads to get campaign signups. Target people who want to fundraise for personal causes, charity, medical, education, business, and community projects. 2. *SEO + Web Visibility:* Help http://Myfunddaddy.com get seen on Google. Keyword research, on-page SEO, backlinks, blog content. 3. *Social Media Growth:* Daily content, reels/shorts, and community growth to build trust. 4. *Content + PR:* Help create landing pages, ad creatives, videos, and outreach to get featured online. 5. *Weekly Reporting:* Show me signups, cost per signup, and what is working. *Requirements - You MUST Have:* - Proven experience promoting a website / platform / app (not just a single product) - Proven experience with Met",
+   "author": "",
+   "created": 1797538271.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "81bfdfdfb4c49fc6",
+   "score": 5,
+   "matched": [
+    "website",
+    "landing page"
+   ],
+   "categories": [
+    "דף נחיתה",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/branding/Modern-Banking-Startup-Logo-Design",
+   "title": "Modern Banking Startup Logo Design",
+   "text": "I need a modern, innovative logo for my banking startup, designed primarily for use across a mobile app and website. The logo should use a simple icon with the company name, creating a clear and professional identity that works well at small app-icon sizes as well as on web pages. Please provide the final logo in high-quality, scalable formats suitable for digital use.",
+   "author": "",
+   "created": 1797538148.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "89ab9510caf6b260",
+   "score": 5,
+   "matched": [
+    "website",
+    "web page"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-creation/Sales-Focused-Website-Content-Writing",
+   "title": "Sales-Focused Website Content Writing",
+   "text": "I need clear, engaging website content designed to get more sales or enquiries, starting with services or product pages. The copy should explain each offering in simple, persuasive language, highlight key benefits, and encourage visitors to take the next step. I value original writing, proper grammar, easy-to-understand messaging, and content that fits my brand voice. Please provide polished, ready-to-publish website copy with clear calls to action.",
+   "author": "",
+   "created": 1797536460.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "34f14cbcf5116cf4",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/wordpress-plugin/Fix-WordPress-Form-Submission",
+   "title": "Fix WordPress Form Submission",
+   "text": "I need the form on my WordPress website fixed because it currently does not send or submit. Please diagnose the issue, implement the required fix, and ensure that a success message is displayed on the page once the form is submitted successfully. The completed form should submit reliably without errors and show the success message as expected.",
+   "author": "",
+   "created": 1797536184.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "78b5e0abdbefc340",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-Physical-Product-Online-Store",
+   "title": "Build Physical Product Online Store",
+   "text": "I need a complete online store for selling physical products that require shipping. The website should be easy to use, visually professional, and work smoothly on desktop and mobile devices. Customers must be able to browse products, add items to a cart, and pay online with card or digital wallet. Please set up a secure checkout process and ensure the store is ready for me to add and manage products, pricing, inventory, and orders.",
+   "author": "",
+   "created": 1797536167.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "172bef27002847b1",
+   "score": 5,
+   "matched": [
+    "website",
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/app-store-optimization/Grow-Elite-PDF-Downloads-Revenue",
+   "title": "Grow Elite PDF Downloads and Revenue",
+   "text": "## Mobile App Growth Expert – ASO, Marketing & Revenue Growth for Elite PDF We are Lakvanta Technologies, the developer of **Elite PDF**, a PDF editing, scanning, and document management application available on iOS and Android. We are looking for an experienced freelancer who can actively work on improving our app's visibility, downloads, user engagement, and subscription revenue. ### Scope of Work **1. App Store Optimization (ASO)** - Conduct keyword research for iOS and Android. - Optimize app title, subtitle, descriptions, and keywords. - Identify high-volume and low-competition keywords. - Improve organic search visibility. - Identify countries with strong growth potential. **2. Competitor Analysis** - Analyze competitors such as Adobe Acrobat, CamScanner, iLovePDF, and Smallpdf. - Compare features, pricing, subscriptions, and store listings. - Identify missing features and market opportunities. **3. App Store Listing Improvement** - Improve screenshot content and presentation. - Suggest promotional graphics and app preview videos. - Improve store listing conversion rates. - Recommend localization for international markets. **4. Organic Marketing & User Acquisition** - Promote Elite PDF through relevant online communities and social media channels. - Identify relevant websites, blogs, and app directories for promotion. - Create a content and organic marketing strategy. - Develop strategies to acquire genuine users without fake installs or incentivized reviews. **5. Monet",
+   "author": "",
+   "created": 1797536111.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "e3b9ab33cfce83a4",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/payment-gateway-integration/Razorpay-Website-Checkout-Integration",
+   "title": "Razorpay Website Checkout Integration",
+   "text": "I need Razorpay integrated into my website checkout page to accept One-time product or service payments. The integration should provide a smooth, secure checkout experience and correctly process payment responses. Please ensure the implementation is ready to test and works reliably within the existing website flow.",
+   "author": "",
+   "created": 1797531129.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "82b5505d0eb3bdf0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Study-Materials-PDF-Store-Website",
+   "title": "Study Materials PDF Store Website -- 2",
+   "text": "I need a website where I can upload and sell my own PDFs and study materials directly to customers. Each product should display a short description, price, and preview before purchase. Customers should be able to pay using credit or debit card, PayPal, bank transfer, or UPI. Once a payment is successfully received, the purchased PDF must be automatically delivered to the customer by email. I also need an easy-to-manage admin area where I can upload, update, and organize study materials and monitor orders and payments.",
+   "author": "",
+   "created": 1797530452.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "3d076ed18b5d486e",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Vibrant-Design-Web-Development",
+   "title": "Vibrant UI/UX Design and Web Development",
+   "text": "UI/UX Design: Translated client ideas and business requirements into wireframes, user flows, and interactive prototypes using tools like Figma, Adobe XD, or Sketch.Responsive Development: Built and maintained fully responsive, cross-browser compatible websites and landing pages using HTML, CSS, and JavaScript.Visual Identity: Designed visual imagery, logos, and layouts consistent with brand guidelines to create a cohesive digital presence.Optimization & Testing: Conducted usability testing to identify pain points, and optimized web pages for fast loading times, performance, and SEO.Collaboration: Partnered closely with marketing teams, back-end developers, and stakeholders to translate design hand-offs into functional, polished web applications.Impact & AchievementsQuantify your results to demonstrate value:Increased site traffic by 50% via UI improvements.Enhanced developer collaboration to shorten project timelines by 15%.Boosted lead generation by 30% through effective marketing collateral design.Improved user retention and increased average session duration by 20%.Key Skills SectionTools: Figma, Adobe XD, Photoshop, SketchTechnical: HTML5, CSS3, JavaScript, CMS (WordPress, Webflow)Core: UI/UX, Responsive Design, SEO, Usability Testing",
+   "author": "",
+   "created": 1797531350.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "50a21b550c6eddc9",
+   "score": 6,
+   "matched": [
+    "website",
+    "web page",
+    "landing page"
+   ],
+   "categories": [
+    "דף נחיתה",
+    "וורדפרס",
+    "וויקס/סקוורספייס",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-chatbot-development/Automa-Imobili-ria-com",
+   "title": "Automação Imobiliária com IA",
+   "text": "Quero estruturar e gerenciar uma operação imobiliária com avatares, anúncios e automação de atendimento para reduzir bloqueios e agilizar a conversão de interessados. O foco principal é automatizar o atendimento e o agendamento com IA. A solução deve receber informações atualizadas dos imóveis a partir do site WordPress e dos portais de anúncios, respondendo aos contatos com dados corretos e atualizados. A IA deverá: - Responder dúvidas iniciais sobre os imóveis; - Qualificar interessados e coletar dados; - Agendar visitas diretamente no Google Calendar. Preciso de experiência comprovada com FastZap ou API Oficial do WhatsApp integrada a Agente de IA, Google Calendar e CRM. Também é importante dominar Facebook Marketplace, Grupos, gestão de avatares e portais como OLX, Zap Imóveis e WebQuartos, além de WordPress, SEO e criação ágil de posts, stories e vídeos curtos. Na proposta, informe se já realizou integrações semelhantes, compartilhe 1 ou 2 casos ou resultados relevantes e apresente seu prazo estimado e modelo de trabalho.",
+   "author": "",
+   "created": 1797531045.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "1ec1358bc5de5fe7",
+   "score": 4,
+   "matched": [
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/wpf/Upgrade-ASP-NET-MVC-Application",
+   "title": "Upgrade ASP.NET MVC Application",
+   "text": "I need ongoing maintenance and substantial upgrade work on an existing multi-interface C# project over the next few months. The first priority is the ASP.NET MVC web application, with a focus on improving the codebase, security, and overall performance. The initial work should include improving login, user permissions, and data protection, implementing a new design, and adding features. The project uses C#, ASP.NET MVC, SQL, EF Core, and Azure deployment, so strong hands-on experience with these technologies is essential. I also expect deep knowledge of MVVM, WPF, and WinUI 3 for future desktop application work as the project evolves.",
+   "author": "",
+   "created": 1797539003.0,
+   "extra": "תקציב: 2.0-8.0 USD",
+   "kind": "post",
+   "id": "a3e239b2048eb4b4",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797545391.497571
+  },
+  {
+   "source": "OpenStreetMap",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%91%D7%90%D7%A4%D7%95%D7%9F+%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D",
+   "title": "סבאפון",
+   "text": "סלולר · פארן 15 ירושלים · 📞 ⁦+972 26505520⁩",
+   "author": "",
+   "created": 1797545391.497571,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 26505520",
+   "score": 7,
+   "categories": [
+    "עסק בלי אתר",
+    "סלולר"
+   ],
+   "matched": [],
+   "id": "fccdd838f5cc35f2",
+   "found": 1797545391.497571
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/web-design/Premium-Website-Redesign-Minimalistic",
@@ -29221,543 +29701,6 @@
    "categories": [
     "וורדפרס",
     "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Deploy-Secure-Contact-App-IONOS",
-   "title": "Deploy Secure Contact App on IONOS",
-   "text": "Before You Hand Off Access (Safety Checklist) Create a dedicated SFTP/SSH user or access scope: In your IONOS account under Menu > Hosting > SFTP & SSH, set up SFTP credentials (hostname, username, password, port 22) so the developer can upload files cleanly rather than editing live files blindly. (Verification: You can view the SFTP host, port, and username in the IONOS SFTP & SSH details screen.) Back up existing files first: Before any file upload or WordPress/site edit, have the coder download or archive the target directory so existing site pages remain intact. (Verification: A backup copy of the target folder exists outside the live web directory.) Developer Handoff Steps: Deploying & Finishing on IONOS 1 Confirm Target URL & Hosting Architecture Prerequisite Determine whether the contact card app (v16) should live as a standalone HTML page (for example, [https://yourdomain.com/contacts.html](https://yourdomain.com/contacts.html) or in a subfolder) or be embedded inside an existing WordPress site without theme CSS/JS collisions. Verification: The exact target URL path and WordPress vs. standalone hosting setup are confirmed in writing. 2 Connect to IONOS Webspace via SFTP 10 min Use the IONOS SFTP host, port 22, username, and password in an SFTP client (such as FileZilla) to locate the document root or target folder mapped to the domain/subdomain. Verification: The SFTP client connects successfully and displays the target directory files on the server. 3 Deploy the v16 ",
-   "author": "",
-   "created": 1796440078.0,
-   "extra": "תקציב: 10.0-30.0 USD",
-   "kind": "post",
-   "id": "108d91b0aa9de38c",
-   "score": 4,
-   "matched": [
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Tennessee-Law-Firm-Website-SEO",
-   "title": "Tennessee Law Firm Website and SEO",
-   "text": "I need a new website for a Tennessee law office. I am 2 months behind on this project due to anlocal company putting this off. I have now used WIX to generate a website, it did okay. It needs some work. Also, the back end stuff needs attention; I don't know much about that stuff. I have not published that site. I have a website for my Missouri practice, it is moorelawoffice.com. After the TN site is up and running, I want to redo or duplicate what we do in TN in MO. I am missing out on business in MO, it is not generating the traffic it should, but the TN site is urgent. I have had an office in TN for 5 months. Basically no clients. I'm not sure how that is even possible. Anyway..... I've already been quoted high prices and long term contracts to get this done; I'm not interest in that. I am willing to move to Wordpress; based on looking at this App, a lot of you seem to like and work using their platform. Fine with me. I want to pay as I go and establish a long term relationship with these 2 offices/websites. I think regular maintenance is necessary for this project to be successful over the next 12 to 24 months. At the end of the day, I need to generate 2 clients a week from each office, Chapter 7 bankruptcies. There is a lot of work out there, I need my phone to ring. I like the option for people to schedule a free 30 minute consultation using a calendar for times I set aside for those. Maybe I can turn on a live chat option when time allows. Thank you. John David Moore",
-   "author": "",
-   "created": 1796434234.0,
-   "extra": "תקציב: 25.0-50.0 USD",
-   "kind": "post",
-   "id": "28e18370923e8ef2",
-   "score": 8,
-   "matched": [
-    "need a new website",
-    "website",
-    "wordpress",
-    "wix"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס",
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Landing-Page-Chat-WhatsApp",
-   "title": "Landing Page Chat WhatsApp",
-   "text": "Saya ingin membangun satu landing page WordPress baru dari nol yang berfokus pada satu hal: membuat pengunjung langsung menekan tombol WhatsApp untuk bertanya atau memesan. Ruang lingkup utama • Desain modern satu halaman, responsif penuh di ponsel dan desktop. • Tombol chat/pesan WhatsApp terpampang jelas sebagai call-to-action utama. • Kecepatan pemuatan dioptimalkan; target PageSpeed & GTmetrix hijau. • Teks, gambar, dan elemen visual ditata rapi agar brand terlihat profesional. • Plugin penting (cache, keamanan, anti-spam) terpasang serta dikonfigurasi tanpa error. Yang saya harapkan sebagai hasil akhir 1. Landing page aktif di domain/hosting saya, siap menerima pesan WhatsApp. 2. File tema anak atau page-builder template yang mudah saya edit sendiri. 3. Dokumentasi singkat (pdf atau video singkat) cara mengganti teks, gambar, dan warna. 4. Audit kecepatan & keamanan setelah live, berikut penyesuaian terakhir bila perlu. Konten dasar (logo, warna brand, copy singkat) sudah saya siapkan; Anda membantu merapikan tata letaknya agar optimal. Saya terbuka pada saran plugin atau tool desain yang Anda kuasai. Siap bekerja segera—silakan jelaskan pengalaman WordPress Anda dan perkiraan waktu penyelesaian.",
-   "author": "",
-   "created": 1796422556.0,
-   "extra": "תקציב: 3.0-5.0 USD",
-   "kind": "post",
-   "id": "795bb17c57c3003c",
-   "score": 5,
-   "matched": [
-    "landing page",
-    "wordpress"
-   ],
-   "categories": [
-    "דף נחיתה",
-    "וורדפרס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Quick-Two-Page-WordPress-Refresh",
-   "title": "Quick Two-Page WordPress Refresh",
-   "text": "I have a very small WordPress site—just a landing page and a secondary page—that needs a light but tidy refresh. The priorities are straightforward: • Landing page tweaks: I’d like to add or remove a few content sections. Specifically, the contact details/address block and our brief “Services / Key Information” area need an update, and there may be a single image swap to keep the visuals consistent. No deep redesign—just sensible edits so the flow feels cleaner. • Copy & address edits: Small text corrections and an updated street address must be worked into both pages. • New disclaimer page: Please spin up a simple page that outlines the “Terms for using the website or services,” then drop a link to it in the lower navigation so it’s visible but unobtrusive. The site is already built in WordPress, so you’ll be working directly in the admin dashboard. Once done, I’d like a brief note of what you changed so I can keep internal records up to date. That’s the whole scope—quick, clear, and ready to start.",
-   "author": "",
-   "created": 1796413626.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "89a7b312cb0f0652",
-   "score": 6,
-   "matched": [
-    "website",
-    "landing page",
-    "wordpress"
-   ],
-   "categories": [
-    "דף נחיתה",
-    "וורדפרס",
-    "אפליקציית ווב",
-    "עיצוב מחדש / תיקון"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Law-Firm-Website-Development-40850676",
-   "title": "Law Firm Website Development",
-   "text": "I’m Brandon Scott, a licensed U.S. attorney getting ready to open my own practice online. My top priority is turning visitors into booked consultations, so the heart of the build is a clean, prominent “Book a Consultation” flow: a form that gathers name, phone, email, the legal issue they’re facing, and their preferred contact time. When someone hits “submit,” I need their details stored securely, an automatic confirmation sent to them, and the full form data dropped straight into my inbox (or a lightweight CRM you recommend). Around that, I want a professional yet modern site—Home, About, Practice Areas, Blog/Articles, and Contact—on a stack that lets me add pages and publish future articles without touching code. WordPress with a custom theme, a React front end on a headless CMS, or another full-stack approach is fine as long as it remains fast, secure, and easy to maintain. Responsive design, ADA compliance, SSL, and basic on-page SEO setup are must-haves from day one. What I’m expecting from you • End-to-end development: wireframes, visual design, coding, content migration, and launch • Secure consultation form with the exact fields noted above • Mobile-first performance, clean typography, and a professional aesthetic suitable for a boutique law firm • Google Analytics integration and guidance on hosting if needed In your proposal, please share: 1. Links to recent full-stack sites you built—legal or other professional service sectors preferred 2. A short overview of the t",
-   "author": "",
-   "created": 1796406690.0,
-   "extra": "תקציב: 25.0-50.0 USD",
-   "kind": "post",
-   "id": "4a339a636529111a",
-   "score": 5,
-   "matched": [
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "וורדפרס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Budget-Education-Consultancy-Website",
-   "title": "Budget Education Consultancy Website",
-   "text": "I have drafted a basic layout (the Claude sample I can share) and now need it turned into a small, polished website that stays within roughly ₹5,000-6000. The site’s single, clear goal for this first phase is to capture student enquiries through a contact form. Scope of the build • A clean home page introducing the consultancy • A “Services” section where students can read about: – Study-abroad guidance, university applications, and visa help – Career counselling, course selection, and admission support – Exam preparation, document help, and education loans • An enquiry form that collects name, phone number, email address, and preferred study country • Basic mobile responsiveness and fast loading times • Room in the codebase or CMS for a payment module that we will bolt on later, once students can pay online for specific services I’m happy with a lightweight stack—something like WordPress, Webflow, or a simple custom build—so long as it is easy for me to update text and images myself. Please include any free or low-cost themes or plugins you plan to use so the total cost stays inside the limit. Once the site is live and tested, I’ll handle content tweaks; I simply need the initial build, form setup, and enough documentation so I can edit pages without touching code.",
-   "author": "",
-   "created": 1796404629.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "0e2f62510b7fca7f",
-   "score": 10,
-   "matched": [
-    "budget",
-    "website",
-    "wordpress",
-    "webflow"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Basic-Business-Profile-Website",
-   "title": "Basic Business Profile Website",
-   "text": "I need a clean, straightforward company profile site that focuses on introducing our business and the services we offer. The structure is already clear in my mind: Home, About Us, Services, and Contact. All brand assets—logo, copy, service list, and imagery—are ready for you, so you can dive straight into design and build without waiting on content. What matters most is a modern, responsive layout that loads quickly and looks polished on desktop and mobile. Feel free to work in WordPress, Webflow, or pure HTML/CSS—whichever lets you deliver a lightweight, easy-to-maintain site with a simple back-end area where I can update text or swap images later. Deliverables • Fully developed four-page website • Integration of supplied copy, photos, and logo • Mobile-first responsiveness • Basic on-page SEO (meta titles, descriptions, alt tags) • Contact form routed to our business email • Short hand-off guide or video showing how to update content Once the build is complete and I sign off, please migrate everything to our hosting account and ensure SSL is active. If this fits your skill set, I’m ready to start right away and aim for a quick turnaround.",
-   "author": "",
-   "created": 1796402468.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "c5262dc5ebca6d58",
-   "score": 6,
-   "matched": [
-    "website",
-    "wordpress",
-    "webflow"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Lead-Generating-Business-Website-Design-40850558",
-   "title": "Lead-Generating Business Website Design",
-   "text": "I need a clean, modern business website whose single purpose is to turn visitors into enquiries. The site should guide users smoothly toward a prominent contact form that appears throughout the key pages, so every click feels like a step closer to reaching me. No e-commerce or booking modules—just a fast, persuasive experience that showcases what we do and invites prospects to start a conversation. Here’s what I expect: • Fully responsive design built in WordPress (Elementor, Divi or similar are fine) • Core pages: Home, Services, About, Testimonials, Contact • Conversion-focused layout with persuasive copy blocks and clear calls to action • Secure, spam-protected contact form that sends enquiries straight to my email • Basic on-page SEO, Google Analytics setup and speed optimisation • Easy-to-edit back-end so my team can update text and images later I will provide branding assets and draft copy; you handle the rest—from installing the theme and recommended plugins to deploying the finished site on my hosting. Once it’s live I’ll test the form, review the layout on desktop, tablet and mobile, and sign off when everything feels intuitive, loads quickly and drives visitors to contact me.",
-   "author": "",
-   "created": 1796400188.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "e6ba0455e1b28097",
-   "score": 6,
-   "matched": [
-    "website",
-    "e-commerce",
-    "wordpress"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "וורדפרס",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Website-Design-for-Small-Development",
-   "title": "Website Design for a Small AI Development Team-US only",
-   "text": "The task is to design and build a polished website that introduces my AI development team, outlines the services we provide, and—most importantly—lets visitors dive into our past work. When someone lands on the site, I want them to quickly explore the projects we have delivered and understand exactly how we can help them. Key content to spotlight • Detailed case studies with measurable results • A clear, well-structured list of our AI services and capabilities • Engaging project images, demos, or short videos that bring our solutions to life I am completely open to discussing layout, navigation, copy, and visual style together before any coding begins; collaboration on wireframes or mood boards is welcome. A responsive build, smooth performance, basic on-page SEO, and an intuitive CMS for future updates are all part of the brief. Tools are flexible—whether you prefer WordPress, Webflow, or a lightweight React setup, I’m happy to hear your recommendations. Because I’d like to support emerging talent, I’m giving priority to U.S.-based developers who are still building their portfolios and eager to form a long-term professional relationship. Reliability, creativity, and clear communication matter more to me than a long résumé. Deliverables • Approved design mockups (desktop & mobile) • Fully developed, live site with all agreed pages and media • CMS access with brief hand-off documentation Before we start, we will outline milestones, timelines, and the best channels for staying ",
-   "author": "",
-   "created": 1796399488.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "39a6308884d25b30",
-   "score": 6,
-   "matched": [
-    "website",
-    "wordpress",
-    "webflow"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס",
-    "תיק עבודות"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Wedding-Restaurant-Digital-Platform",
-   "title": "Wedding & Restaurant Digital Platform",
-   "text": "I’m bringing a new concept to life that fuses a full-service restaurant with dedicated wedding services, and I need a polished online presence that makes it simple for guests to explore, fall in love with, and ultimately book what we offer. The first priority is a responsive website that elegantly separates—but still cross-promotes—the wedding packages and the everyday dining experience. Key functions should include a visual menu, photo/video galleries of the venue, table reservations, and an easy way for couples to submit wedding enquiries. I’m open to the CMS or framework you’re most comfortable with (WordPress, Webflow, custom code, etc.) as long as the final build is easy for my team to update. Deliverables • Fully designed and developed website ready for launch • Built-in booking/enquiry forms tied to email or my preferred CRM • Basic on-page SEO, Google Analytics, and mobile optimisation • Clear hand-over documentation and a brief walkthrough session If you think a companion mobile app or brand style package would take the project further, let me know—those can be scoped as additional milestones. Please share hospitality or event-focused sites you’ve launched, outline your timeline, and tell me how you’d approach the booking workflow.",
-   "author": "",
-   "created": 1796399311.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "af807d96252b7fb5",
-   "score": 6,
-   "matched": [
-    "website",
-    "wordpress",
-    "webflow"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס",
-    "מסעדה/אוכל",
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/elementor/Agency-Website-Design-With-Elementor",
-   "title": "Agency Website Design With Elementor",
-   "text": "I’m looking for a WordPress expert to design and build a premium-looking website for my creative agency using Elementor and WooCommerce. Objectives • Showcase our services and portfolio in an engaging, visually rich layout. • Capture qualified leads through clear enquiry and contact forms. • Sell fixed-price service packages online through a secure shopping cart and checkout. Audience The site must appeal to entrepreneurs, startups, and small-to-medium businesses that value clean design and a smooth user experience. Core Sections & Functionality • Services & Pricing page with easy package comparison. • Portfolio & Client Results gallery that loads fast and looks great on mobile. • About Us, Testimonials, and a friction-free Contact Form. • WooCommerce-powered Online Store with service packages, cart, and secure checkout. • Lead-capture forms linked to the email address I provide. • Fully responsive design, SEO-ready structure, and basic on-page optimisation. Deliverables 1. Custom Elementor templates for all pages. 2. WooCommerce setup with up to five service products and test payment gateway. 3. Final site migrated to my hosting and a brief hand-off guide so I can update content myself. If you have a portfolio of Elementor-based agency sites, I’d love to see it.",
-   "author": "",
-   "created": 1796397612.0,
-   "extra": "תקציב: 100.0-130.0 USD",
-   "kind": "post",
-   "id": "d6f1ea111f98da07",
-   "score": 6,
-   "matched": [
-    "website",
-    "online store",
-    "wordpress"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "וורדפרס",
-    "אתר תדמית לעסק",
-    "תיק עבודות"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Personal-Blog-Website-Development-Needed-40850420",
-   "title": "Personal Blog Website Development Needed",
-   "text": "I’m ready to launch a personal blog and need a developer to build a clean, responsive site designed for regular personal-post publishing. The site should feel like a modern blog or news outlet where visitors can effortlessly read, search, and navigate through my articles. Core features I need built in: • Full-text search so readers can quickly locate posts • Commenting system (native, Disqus, or another reliable option) • Email signup form that connects to a service like Mailchimp or ConvertKit Beyond those essentials, the site must load fast, display flawlessly on mobile, and offer an intuitive editor so I can add new posts, categories, and tags without touching code. I’m comfortable with WordPress, Ghost, or any open-source CMS you recommend—as long as future maintenance is straightforward. Please share: • Links to at least two blog-style sites you’ve recently produced • A short outline of your proposed tech stack, plugin choices for comments and email capture, and estimated timeline from kickoff to launch Once we agree on the approach, I’ll provide branding assets and initial content so you can set up a few sample posts for testing. Looking forward to working together to get this blog live.",
-   "author": "",
-   "created": 1796394655.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "913fcb18443d2f18",
-   "score": 5,
-   "matched": [
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/seo/German-Speak-requirement-SEO-AEO",
-   "title": "German Speak requirement - SEO- & AEO-Spezialist für deutschsprachige B2B-Software gesucht | 5–10 Std./Woche",
-   "text": "SEO- & AEO-Spezialist für deutschsprachige B2B-Software gesucht | 5–10 Std./Woche Wir suchen ab Januar 2027 jemanden, der hirekt.de langfristig in SEO und AEO/GEO betreut. Sie analysieren unsere Sichtbarkeit, setzen Verbesserungen in WordPress um und werten regelmäßig aus, was die Maßnahmen gebracht haben. Start · Januar 2027 Umfang · 5–10 Stunden pro Woche Projektdauer · zunächst 6–12 Monate Bei erfolgreicher Zusammenarbeit möchten wir das Projekt gerne ausbauen. Je nach Bedarf können wir den Umfang schrittweise auf bis zu 40 Stunden pro Woche erhöhen. Auch eine Festanstellung in Vollzeit ist perspektivisch möglich. Über HIREKT HIREKT ist eine cloudbasierte Recruiting-Software für Personalvermittler, Personalberater und Personaldienstleister, mit Schwerpunkt Deutschland. Die Plattform bündelt Kandidatenverwaltung, Talentpool, Recruiting-CRM, Kundenfeedback, Vertrieb und Rechnungswesen. Mit dem Stellenradar können Personalvermittler offene Stellen aus über 150 Quellen finden und als Vertriebschancen weiterverfolgen. Wo wir heute stehen Unsere Website läuft auf WordPress mit Astra und Yoast SEO. Eine XML-Sitemap und Google Search Console sind vorhanden. Wir haben bereits Produkt-, Funktions- und Preisseiten sowie einen FAQ- und Ratgeberbereich aufgebaut und erste relevante Suchbegriffe in bestehende Seiten eingearbeitet. GA4 und Google Tag Manager bilden die Grundlage für die Erfolgsmessung. Ob Demo-Anfragen und Testregistrierungen zuverlässig erfasst werden, soll zu Beginn ge",
-   "author": "",
-   "created": 1796390439.0,
-   "extra": "תקציב: 2.0-15.0 EUR",
-   "kind": "post",
-   "id": "21433c45ce4de510",
-   "score": 5,
-   "matched": [
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Lead-Generating-Business-Website-Build-40850314",
-   "title": "Lead-Generating Business Website Build",
-   "text": "I need a clean, fast and conversion-focused business website built from the ground up. The sole purpose of the site is to generate more customer enquiries, so every element—from layout and copy placement to load speed—has to push visitors toward getting in touch. You’ll handle the full build: planning the site structure, designing a professional look that matches my brand, developing the pages, and setting up all enquiry-driving features such as clear calls-to-action, an intuitive contact form, click-to-call buttons and basic on-page SEO. WordPress, Webflow or another modern CMS is fine as long as it lets me edit content easily later. Please share recent sites you’ve launched for service-based businesses, outline your proposed approach, and include a realistic turnaround time. I’m ready to start as soon as I find the right fit and I’m available for quick feedback to keep things moving smoothly.",
-   "author": "",
-   "created": 1796389233.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "36a68bf892cf6f4e",
-   "score": 6,
-   "matched": [
-    "website",
-    "wordpress",
-    "webflow"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/lead-generation/Build-Automated-Email-Lead-Generation",
-   "title": "Build an Automated Email Lead Generation System | Instantly, Outlook & Claude",
-   "text": "Required: hands-on experience using Instantly, Outlook/Microsoft 365 and Claude together. Start your proposal with a brief example of that workflow and one measured inbox placement result for Microsoft 365 or Outlook. Belltentshop is a Dutch specialist in premium Bell tents. We sell through our WooCommerce webshop and offer physical showroom visits in Schijndel and virtual appointments. We are looking for an experienced remote freelancer to build, test and document an automated email marketing and lead generation system. The goal is to add qualified, verified leads to Instantly every working day, run approved campaigns with minimal supervision, and track which campaigns generate webshop purchases, quote requests and physical or virtual showroom appointments. We will start with one focused B2B campaign. The current pre-order campaign is a starting point. The system should support different audiences, languages, offers and campaigns throughout the year, including eligible B2C audiences. We welcome proposals for seasonal promotions and new campaign ideas based on your experience. Fixed-price milestone 1. Automate lead sourcing, qualification and import. Reuse our existing research and source new leads where needed. Verify audience fit, email address, contact language, website, contact name and role where available, and the facts used in personalised opening lines. Record the source and basis for outreach, prevent duplicates and reimports of opted-out contacts, and route qualifie",
-   "author": "",
-   "created": 1796383566.0,
-   "extra": "תקציב: 250.0-750.0 EUR",
-   "kind": "post",
-   "id": "4d99a0636550a861",
-   "score": 5,
-   "matched": [
-    "website",
-    "woocommerce"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/woocommerce/Commerce-Website-Development-40850161",
-   "title": "E-Commerce Website Development",
-   "text": "I need a clean, responsive online store that lets visitors browse products, add them to a cart, and check out securely. The primary objective is to generate sales, so smooth navigation and a friction-free payment flow are essential. Visitors must be able to reach me instantly. Please make sure the site includes: • Contact form • Phone call button • WhatsApp chat button Feel free to suggest the most suitable platform—whether that’s WordPress + WooCommerce, Shopify, or a custom build—as long as it supports easy product management, secure payments, and good mobile performance. I will provide branding assets, product details, and any copy you need once we kick off. When you deliver, I should be able to: • Add or update products on my own • Track orders and receive payment notifications • See that each contact method sends inquiries directly to my chosen inbox or number If you have recent e-commerce work to showcase, a quick link would help me gauge style and functionality. Let’s create a store that converts visitors into customers with minimal hassle.",
-   "author": "",
-   "created": 1796381009.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "77dda32f3bc489bd",
-   "score": 6,
-   "matched": [
-    "website",
-    "online store",
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "וורדפרס",
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/api-integration/Urgent-WHMCS-WordPress-Integration",
-   "title": "Urgent WHMCS-WordPress Integration",
-   "text": "I need my standalone WHMCS installation fully connected to my existing WordPress site right away. Visitors should be able to browse my hosting plans and place their orders without ever leaving the current pages; everything has to load seamlessly inside the WordPress layout they already know. The job covers: • Installing and configuring any bridge plugin, API hook, or custom template code required to call WHMCS product groups, pricing tables, cart, and checkout directly inside the site’s pages. • Matching fonts, colours, and buttons so the embedded WHMCS sections look native, not framed or iframed. • End-to-end testing: a test order must flow from plan selection through to WHMCS order confirmation and email notifications with no styling breaks or 404s. I will provide WordPress admin access, WHMCS credentials, and a staging subdomain if you need to experiment before pushing live. The integration should be clean, secure, and completed as soon as possible.",
-   "author": "",
-   "created": 1796378921.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "eb7222b59c414015",
-   "score": 4,
-   "matched": [
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/email-marketing/Dubai-CFO-SEO-Marketing-Support",
-   "title": "Dubai CFO SEO and Marketing Support",
-   "text": "Local SEO, WordPress and email marketing support for a Dubai part-time CFO (monthly retainer) I need a reliable freelancer to handle local SEO, email marketing and the WordPress website of CA Sandeep Hisaria, a Chartered Accountant in Dubai who offers part-time (fractional) CFO services to owner-led UAE businesses. The goal is more qualified enquiries from business owners searching online. I'm looking for a long-term monthly retainer, not a one-off project. Budget: INR 10,000 per month. Please tell me what you can realistically deliver within this, and suggest what to prioritise in the first 3 months. Website: https://www.casandeephisaria.com/ (a WordPress site with services, a contact form, and WhatsApp and LinkedIn links) What we need each month Local SEO Set up and optimise a Google Business Profile (services, posts, Q&A, reviews) and keep our business details consistent across UAE directories Keyword research and on-page SEO for terms like \"part-time CFO Dubai\", \"fractional CFO UAE\", \"cash flow consultant Dubai\", \"FP&A\" and \"restructuring\" One new service page or article per month (e.g. UAE VAT, cash flow, fundraising) Help to collect and respond to client reviews A simple monthly report on rankings, traffic and enquiries, in plain English Email marketing Set up an email platform (e.g. Mailchimp, Brevo or similar) connected to the contact form and a newsletter sign-up Write and send one monthly newsletter with practical finance topics for business owners, based on points ",
-   "author": "",
-   "created": 1796378402.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "305a39774854c8d6",
-   "score": 7,
-   "matched": [
-    "budget",
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס",
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/google-analytics/Commerce-SEO-Checkout-Optimization",
-   "title": "E-Commerce SEO & Checkout Optimization",
-   "text": "**Website Manager – E-commerce Website Management, SEO & Digital Marketing** ## **Job Description** We are looking for an experienced and reliable Website Manager to manage, maintain, and improve our website. The candidate will be responsible for daily website management, product updates, SEO optimization, performance monitoring, and implementing new features to improve website traffic, user experience, and enquiries. Our website is built using **Python / Django**, so experience with Django and website development is highly preferred. ## **Key Responsibilities** 1. Manage and maintain the website on a daily basis. 2. Upload, update, and manage product listings, images, prices, and descriptions. 3. Maintain website content, banners, landing pages, and categories. 4. Implement SEO strategies and improve Google search rankings. 5. Manage Google Analytics 4 and Google Search Console. 6. Implement Google Tag Manager and conversion tracking. 7. Improve website speed, performance, and mobile responsiveness. 8. Identify and fix website bugs and technical issues. 9. Manage product schema, structured data, and Google product feeds. 10. Improve website UI/UX and overall customer experience. 11. Monitor website traffic, performance, and enquiry conversions. 12. Provide regular performance reports and recommendations. ## **Required Skills** - Python / Django - HTML, CSS, JavaScript - WordPress or CMS experience (additional advantage) - Technical SEO and On-page SEO - Google Analytics 4 - ",
-   "author": "",
-   "created": 1796373457.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "7f73a3bd16b6eb3a",
-   "score": 6,
-   "matched": [
-    "website",
-    "landing page",
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "דף נחיתה",
-    "וורדפרס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/flutter/Service-Booking-Website-App-Build",
-   "title": "Service-Booking Website & App Build",
-   "text": "I’m ready to launch an online platform where customers can browse my services, book the ones they need, and pay securely—all from one place. Here’s what I need to make that happen: • A modern, responsive website that clearly showcases each service, lets visitors check real-time availability, and guides them through a simple, secure checkout. • A companion mobile app (iOS and Android) that mirrors the same booking flow so clients can schedule on the go. • An intuitive admin dashboard where I can add or edit services, set pricing and time slots, view bookings, and manage payouts. • Built-in payment processing, automated email/SMS confirmations, and calendar sync so both clients and staff stay updated. I’m flexible on the tech stack—whether you prefer WordPress + WooCommerce, Shopify + Bookings, or a custom React / Flutter build with Firebase or Node.js on the back end—so long as the final product is fast, secure, and easy for me to maintain. When you apply, please tell me: • Which framework or CMS you recommend for this kind of service-booking flow and why. • A similar site or app you’ve launched, with links or screenshots. • Rough milestones you’d follow to get us from kickoff to launch. My decision will be based on how well your experience matches these goals and the clarity of your proposed approach. I’m excited to get this rolling and see your ideas!",
-   "author": "",
-   "created": 1796369602.0,
-   "extra": "תקציב: 12500.0-37500.0 INR",
-   "kind": "post",
-   "id": "163d88e68a78a641",
-   "score": 6,
-   "matched": [
-    "website",
-    "shopify",
-    "wordpress"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "וורדפרס",
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Business-Showcase-Website-Build-40849899",
-   "title": "Business Showcase Website Build",
-   "text": "I am ready to move my business presence online and need a full website built from the ground up. All branding assets, written copy, and photos are already prepared, so you can focus entirely on design and development. Here is what I expect: • A clean, modern look that stays consistent with my existing logo and colour palette. • Mobile-first, responsive layout so pages load quickly and read well on any device. • Simple, intuitive navigation that lets visitors find key information in as few clicks as possible. • Contact form with clickable phone and email links, plus embedded Google Maps if it helps usability. • Sections for customer reviews, an image gallery, and prominent social-media icons to encourage engagement. I want best-practice fundamentals in place—SEO-ready markup, fast loading times, basic security hardening, and analytics integration. Whether you prefer WordPress, a lightweight framework, or a custom Java solution, I’m open; just outline why your choice fits the brief and how long it will take. The deadline we agree on is important to me, so please include a clear timeline with milestones through to final hand-over and any post-launch support you provide. Let’s build a site that represents my services professionally and converts visitors into enquiries from day one.",
-   "author": "",
-   "created": 1796369179.0,
-   "extra": "תקציב: 750.0-1250.0 INR",
-   "kind": "post",
-   "id": "80bfc2b145840e5d",
-   "score": 5,
-   "matched": [
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Business-Website-Design-Build-40849854",
-   "title": "Business Website Design Build",
-   "text": "I’m ready to launch a completely new website that introduces my business and clearly explains the services I offer. From the ground up, I need a clean, modern, and responsive design that works flawlessly on desktop and mobile. I’ll supply branding assets, images, and core copy; your role is to translate them into an engaging site with intuitive navigation, concise service pages, and a contact funnel that encourages enquiries. I’m open to your recommendation on platform—WordPress, Webflow, or another CMS—so long as updates are straightforward once the site is live. Deliverables • Full-stack design and build of a multi-page site (home, services, about, contact, plus any supporting pages we agree on). • Basic on-page SEO setup and fast-loading images. • Deployment to my hosting and a brief hand-off guide so I can manage content afterward. If this fits your skill set, let’s discuss timeline and the best way to bring my business presence online.",
-   "author": "",
-   "created": 1796367567.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "a8a58aa7ab49a025",
-   "score": 6,
-   "matched": [
-    "website",
-    "wordpress",
-    "webflow"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס",
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Trust-Focused-Personal-Injury-Law",
-   "title": "Trust-Focused Personal Injury Law firm Website",
-   "text": "I need a new website that instantly positions our firm as the go-to team for personal injury cases. My top priority is building trust, so every element—from the home page to the attorney bios—has to reinforce credibility and proven results. Core focus The site will highlight personal injury work (accidents, claims, and related litigation). Other practice areas exist, but they should sit in the background while personal injury takes center stage. Lawyer profile requirements Each attorney page must feature the following, presented cleanly and consistently: • Photo, biography, and legal experience • Education, licenses, and professional memberships • Client testimonials, case results, and awards Structure & functionality – A visually engaging home page that briefly explains our personal injury services and guides visitors toward a contact form or free-consultation scheduler. – An attorneys section that auto-generates individual profile pages using the fields above. – A results section showcasing landmark verdicts and settlements, ideally tied back to the relevant lawyer’s profile. – Fast, responsive design that looks polished on mobile and desktop. – Simple back-end editing (WordPress, Webflow, or another mainstream CMS you are comfortable with) so we can update bios, add testimonials, and publish new results without coding. Deliverable A fully deployed, secure website with all pages populated, ready for launch, and a short hand-over guide so my staff can manage content going fo",
-   "author": "",
-   "created": 1796360224.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "71fe99df94dec77d",
-   "score": 8,
-   "matched": [
-    "need a new website",
-    "website",
-    "wordpress",
-    "webflow"
-   ],
-   "categories": [
-    "וורדפרס",
-    "וויקס/סקוורספייס"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Cafe-Menu-Location-Website-40849448",
-   "title": "Cafe Menu & Location Website",
-   "text": "I’m ready to launch a simple, visually appetising site that lets visitors see exactly what we serve and how to find us. The priorities are clear: • A clean landing page that welcomes guests with one of our professional food shots. • A structured menu section where each item appears with price and the matching photo I provide. • A location block featuring our address, opening hours, and an embedded Google Map so customers can tap for directions instantly. All photos are already retouched and sized; just guide me on optimal dimensions and I’ll send them over. No online ordering or reservation modules are needed right now, but I’d like the build to be flexible enough to add those later without a full redesign. Please craft it to load quickly on mobile, follow basic SEO best practices, and hand off with clear instructions so I can update prices or hours myself—WordPress, Webflow, or a lightweight static framework are fine as long as edits stay straightforward. Send a brief outline of your approach and an estimated timeline, and we can get started.",
-   "author": "",
-   "created": 1796349157.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "e1396741ecf3c574",
-   "score": 6,
-   "matched": [
-    "website",
-    "landing page",
-    "wordpress"
-   ],
-   "categories": [
-    "דף נחיתה",
-    "וורדפרס",
-    "וויקס/סקוורספייס",
-    "מסעדה/אוכל",
-    "עיצוב מחדש / תיקון"
    ],
    "found": 1796592615.5234156
   }
