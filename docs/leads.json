@@ -1,16 +1,793 @@
 {
- "updated": 1797598370.5612144,
+ "updated": 1797623270.616554,
  "stats": {
   "reddit": 0,
-  "hackernews": 140,
+  "hackernews": 110,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
   "apify_google_maps": 0,
-  "openstreetmap": 20
+  "openstreetmap": 15
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/lead-generation/Hindi-Telecaller-for-Website-Sales",
+   "title": "Hindi Telecaller for Website Sales",
+   "text": "I need a Hindi-speaking telecaller to contact tour and travel businesses in India and generate interested leads for our website packages. I will provide the business list, phone numbers, calling script, and website demo link. Your role is to speak confidently with business owners and explain how a professional website can help them get more customer enquiries, receive more booking enquiries from Google, display tour packages and prices clearly, and build trust through customer reviews and photos. The goal is to book interested leads for website sales. This is a work-from-home, commission-only opportunity with flexible hours of around 2–3 hours per day. You will receive Rs. 2,000 for each completed website sale, with increased commission after the first 3–4 sales. There is no fixed salary. Good Hindi communication, confidence when speaking with business owners, and access to a smartphone or laptop are required. Freshers and students are welcome. Please send a short voice note introducing yourself and mention your daily availability.",
+   "author": "",
+   "created": 1797621157.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "d592e1c3f6174f1a",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/fastapi/Build-Multi-Tenant-Concierge",
+   "title": "Build Multi-Tenant AI Concierge",
+   "text": "We need a multi-tenant AI concierge platform built using FastAPI, LiveKit, and WhatsApp Business Cloud API integration. The concierge must support website chat, voice calls (mobile browser WebRTC click-to-talk plus SIP phone routing; text and recorded voice notes only on WhatsApp so UAE deployments work without VoIP blocks), and WhatsApp messages, providing a consistent customer experience across all channels. The main purpose is to answer customer questions about each business’s services, opening hours, and prices, and attach Zoom or Microsoft Teams links when qualified leads book human follow-ups. Each business should be able to manage its own knowledge through a dashboard where it can add and update the information the AI uses when responding. Deliverables include the core automation and AI voice workflow (with first-sentence AI and recording disclosure), strict multi-tenant data separation, channel integrations, and a business dashboard for maintaining concierge information. All code and prompts must be built clean-room from scratch and assigned to us upon milestone payment. To apply, send: (1) a link or recording of a live LiveKit/WebRTC voice agent you built, (2) a fixed-price Phase 1 quote broken into milestones, and (3) confirmation you will sign an NDA and IP assignment.",
+   "author": "",
+   "created": 1797620070.0,
+   "extra": "תקציב: 20.0-250.0 GBP",
+   "kind": "post",
+   "id": "2a6a7d9372cc7cdc",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/logo-design/Engineered-Animated-Logo-for-Tekton",
+   "title": "Engineered Animated Logo for Tekton",
+   "text": "Project: Animated logo for Tekton Solutions Including Typography and Color Branding I run Tekton Solutions (tektonsolutions.us), a tech/software company. I need a custom animated logo for the website — a wordmark (\"TEKTON\" / \"Tekton Solutions\") with a short, professional intro animation. The vibe: clean, precise, \"built/engineered.\" The name comes from the Greek téktōn (builder/craftsman — root of architect and tectonic), so I like motion that suggests construction: pieces assembling, a mark being drafted, or two halves locking together. Think confident and flashy. What I need delivered: A finished logo and animation that will interact with the page. A few variations of the animations to put on each website page (website logo, custom software, integrations, contact form) A looping version of the same animation Source as inline SVG + CSS so it embeds directly in my site and stays sharp at any size (no video/GIF). Lightweight, no heavy JS libraries. Color driven by a single variable so I can recolor easily; I'll supply the accent hex A static (non-animated) SVG version for favicon / small placements Reference: https://digitalsynopsis.com/wp-content/uploads/2015/12/creative-logo-animations-13.gif (my favorite) https://afterstaticadvisorygroup.com/ https://digitalsynopsis.com/wp-content/uploads/2015/12/creative-logo-animations-22.gif Please include in your proposal: timeline, price, how many concept rounds and revisions, and whether you can match the embed format above.",
+   "author": "",
+   "created": 1797619452.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "06b684a9b5179049",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/instagram-marketing/Instagram-Promotion-for-Brand-Awareness",
+   "title": "Instagram Promotion for Brand Awareness",
+   "text": "I need a promotion on your Instagram influencer page to build awareness for my website, app, or social media page. Your audience should be a broad general audience. Please share the details of your Instagram account in your bid, including your follower count, audience demographics, average reach and engagement, promotion format, and examples of previous sponsored posts.",
+   "author": "",
+   "created": 1797616769.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "e8f84d662e9560b5",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/sourcing/India-Product-Discovery-Launch",
+   "title": "India D2C Product Discovery & Launch",
+   "text": "Project Title: D2C Product Discovery (2027–2030 Growth), Sourcing & Revenue Launch — India Overview: I am planning to launch a new D2C brand in India starting in 2027 with a lean budget, scaling gradually once revenue and unit economics are proven. The product is not decided yet. I am looking for a sharp D2C researcher and launch strategist to first identify what product we should launch based on 2027–2030 market growth, low overcrowding, and strong unit economics—and then help kickstart operations and generate first revenue once we finalize it. Phase 1: Product Discovery & 2030 Market Research (Week 1–2) Goal: Identify what to sell, why it is likely to grow through 2030, and confirm the math works on a lean budget. Macro & Category Screening: Identify 3 high-growth, non-overcrowded D2C niches in India projected to scale between 2027 and 2030 (focus on low-risk, white-label friendly, non-perishable/easy-to-ship products with high repeat potential and healthy gross margins, typically 60%+). Elimination Matrix: Score each of the 3 options on competition intensity, customer acquisition cost (CAC) feasibility, Return-to-Origin (RTO) risk, regulatory friction, and Quick Commerce / Tier-2 & Tier-3 expansion potential. Final Single-Product Recommendation: Pick 1 hero wedge product (1–2 SKUs max) that can be launched lean—covering initial testing, packaging, website, and early marketing—and start generating revenue quickly. Phase 2: White-Label Sourcing & Unit Economics (Week 3) Goal",
+   "author": "",
+   "created": 1797616147.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "6d1f85ef8c2108b8",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/css/Fix-WordPress-Social-Media-Integration",
+   "title": "Fix WordPress Social Media Integration",
+   "text": "I need to review and troubleshoot the LinkedIn and Facebook connection for our completed WordPress website, www.nconconstructiongroup.com, for NCON Construction Group in Charlotte, North Carolina. The priority is ensuring the website connects properly to our business social media presence. Please set up or correct the social media integration so the site can: - Show links to our business pages - Display recent social media posts on the website - Add sharing buttons for website pages and blog posts Please review the existing setup, identify any issues preventing proper functionality, and complete the required configuration. The final implementation should work correctly on desktop and mobile, with all links, feeds, and sharing features tested before delivery.",
+   "author": "",
+   "created": 1797616110.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "6ea2da9e3c233272",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/3d-animation/Premium-Intimate-Wellness-Website",
+   "title": "Premium 3D Intimate Wellness Website",
+   "text": "I need an elegant, premium 3D animated website for an intimate wellness brand. The site should clearly explain the brand and its products from the first visit, while also supporting ecommerce and strong SEO visibility. The experience should feel polished, informative, and trustworthy, with 3D animation used thoughtfully to showcase the products without affecting usability or page performance. Visitors should be able to explore each product’s benefits and how it works, ingredients, materials, and safety information, plus customer reviews and real-life results. I also need a clear ecommerce journey so users can browse products and purchase easily. Please build a responsive, SEO-friendly landing page and website structure with clean navigation, product-focused content areas, and an elevated visual identity appropriate for the intimate wellness space.",
+   "author": "",
+   "created": 1797615439.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "e8bc638e4eae5758",
+   "score": 6,
+   "matched": [
+    "website",
+    "landing page",
+    "ecommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "דף נחיתה"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/video-editing/Herbal-Tea-Brand-Content-Creator",
+   "title": "Herbal Tea Brand Content Creator Needed",
+   "text": "Earn Up To 25,000 - 30,000 INR Per Month - Join With Us Need a Video Editor / Content Creator For My Herbal Tea Brand I am launching a new Herbal Tea Brand in India. This Project Is A Golden Opportunity For New Freelancers! If you are new, you have no portfolio, no client, no experience - don't worry. This is your chance to start. You will get real brand work, real experience, and real income from home. Many freelancers start with a small project like this and later get big clients. This project can be your first big break! How Will You Get Payment? You will get payment when the product is sold. You will get 15% Commission on every product sold. The more you sell, the more commission you get. What Else Will You Get? 1. Free Herbal Tea + Herbal Oil every month 2. If the brand grows, you will be taken in the permanent team What Will Be Your Work? 1. You have to make realistic videos with AI using my product - It must look 100% real, it should not look like AI 2. You have to make product videos with that video - Making tea, pouring tea, opening packet type videos 3. You have to make a Website - Simple, beautiful, order-taking website 4. You have to make Facebook + Instagram Page - Logo, Bio, Profile, everything set up 5. You have to do SEO - When someone searches Herbal Tea on Google, my brand should come up 6. You have to add WhatsApp - WhatsApp button on Website, Facebook, Instagram, so that when any order comes, it comes directly to my WhatsApp 7. You have to do Marketing - V",
+   "author": "",
+   "created": 1797614826.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "b34695f9ae60a6be",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/Digital-Marketing-Performance-40873898",
+   "title": "Digital Marketing, Performance Advertising & CRM Automation",
+   "text": "Engagement: Freelance / Project-Based / Potential Long-Term Association 1. Project Overview We are looking for an experienced Digital Marketing and Marketing Automation Specialist to strengthen its digital presence, improve audience engagement, generate qualified enquiries and build an integrated customer relationship management (CRM) system. The project involves developing and managing performance-driven marketing campaigns across Meta platforms, optimising website conversion journeys, implementing CRM solutions and establishing automated email and WhatsApp communication workflows. We are looking for someone who can combine creative marketing, audience research, performance advertising, technology integration and data-driven optimisation. The engagement will include a performance-linked incentive component based on measurable organisational outcomes. 2. Scope of Work A. Digital Marketing & Meta Advertising - Develop and execute Facebook and Instagram advertising strategies. - Plan audience targeting, segmentation and retargeting. - Manage Meta Ads campaigns and budgets. - Develop campaign-specific advertising strategies. - Conduct A/B testing of creatives, messaging and audiences. - Optimise campaigns based on engagement, enquiries and conversion performance. - Monitor CPC, CPM, CTR, CPL and conversion rates. - Prepare regular campaign performance reports. B. Creative Strategy & Content Development - Develop advertising concepts and campaign themes. - Create static posters, ",
+   "author": "",
+   "created": 1797614325.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "8e916016d05d62d4",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Self-Drive-Car-Rental-Website",
+   "title": "Self-Drive Car Rental Website",
+   "text": "I need a website similar to https://tropicdrive.com/ with comparable functionality, initially focused on a single country. The platform will support car rental with self-drive pickup. Customers should be able to choose pickup and return dates and locations, view available vehicles and pricing, pay online during booking, and create an account to manage their bookings. Available cars, availability, and prices must automatically sync with an existing car rental system. I need a polished, responsive booking experience along with the required integration so the website can display current rental inventory and process bookings reliably.",
+   "author": "",
+   "created": 1797613917.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "4ea31941a263811e",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/woocommerce/Premium-Bilingual-Agency-WordPress",
+   "title": "Premium Bilingual Agency WordPress Website",
+   "text": "We are a Miami-based creative and digital agency looking for a highly skilled and experienced WordPress developer to design and develop our official corporate website. This website will serve not only as our commercial platform but also as our primary showcase of creative, design, and technological capabilities. We require a premium, elegant, modern, and visually distinctive website. IMPORTANT: We are strictly looking for experienced professionals with a proven portfolio. This project is not suitable for beginners or amateur developers. 1. WEBSITE STRUCTURE The website must include seven main pages: - Home - Services - Portfolio - Shop - About Us - Blog - Contact Additional functional pages must include the shopping cart, checkout, customer account, and designated legal policy pages. 2. DESIGN AND CREATIVE DIRECTION - Premium creative agency aesthetic. - Modern, elegant, and minimalist visual identity. - Thoughtful use of the golden ratio in visual composition. - Professional typography and visual hierarchy. - Refined animations and smooth transitions. - Professional integration of photography, video, and animated logos. - Fully responsive design for desktop, tablet, and mobile. - No generic-looking templates or excessive visual effects. The website must reflect the quality of a premium international creative agency. 3. BILINGUAL FUNCTIONALITY - Complete English and Spanish versions of all seven main pages. - Professional language selector. - English as the default language. ",
+   "author": "",
+   "created": 1797612027.0,
+   "extra": "תקציב: 120.0-150.0 USD",
+   "kind": "post",
+   "id": "f016300f2c691b8e",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "תיק עבודות",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/internet-marketing/Remote-Commerce-Sales-Growth-Agent",
+   "title": "Remote E-Commerce Sales and Growth Agent",
+   "text": "Job Description: ODMS Sales Agent Position Title: ODMS Sales Agent Location: Remote / Digital Storefront Department: Sales & Growth Operations Compensation / Pay Rate: 2,700 INR per month Role Overview We are seeking a highly motivated and versatile ODMS Sales Agent to manage and drive both online B2C storefront sales and B2B wholesale client accounts. In this role, you will be responsible for executing end-to-end sales processes—from handling inbound website customer inquiries to leading targeted B2B outreach. You will ensure email marketing campaigns and promotional strategies are executed accurately, manage incoming email correspondence, and directly collaborate with Business Growth Specialists to achieve revenue targets. Key Responsibilities Website & Inbound Sales Management: Actively manage online storefront interactions, live chat, and incoming digital inquiries. Guide consumers through product features, resolve purchase hesitations, optimize shopping cart conversions, and cross-sell complementary items. B2B & Wholesale Account Executive Operations: Prospect and initiate targeted outbound outreach to corporate clients, boutique retailers, and bulk buyers. Lead initial product presentations, negotiate bulk pricing structures, manage contract closures, and foster long-term wholesale relationship growth. Email Marketing & Campaign Execution: Design, draft, schedule, and execute high-converting promotional email campaigns, product launch newsletters, and automated lead-nur",
+   "author": "",
+   "created": 1797611163.0,
+   "extra": "תקציב: 1500.0-2500.0 INR",
+   "kind": "post",
+   "id": "128939c0a2f918f8",
+   "score": 6,
+   "matched": [
+    "website",
+    "online store",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-marketing/Build-Edu-Dofollow-Backlinks",
+   "title": "Build 10 .Edu Dofollow Backlinks",
+   "text": "I need 10 high-quality, dofollow .edu backlinks for a kids learning website https://kidslearningapp.com. The links should come specifically from education resource pages intended for parents and teachers and should point naturally to my printable worksheets and activities. The placements must be relevant, contextual, and live on legitimate .edu domains. I do not want spammy, automated, or low-quality links. Please provide a report with each live backlink URL, the linking .edu page, anchor text used, and confirmation that the link is dofollow.",
+   "author": "",
+   "created": 1797610850.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "02f3b19f08977c9b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Powered-Test-Case-Creation",
+   "title": "AI-Powered Test Case Creation",
+   "text": "I need an AI-driven test automation solution that can create test cases automatically. I can provide written requirements or user stories, screenshots or design files, and access to an existing app or website to support the test case creation process. The application is based on QT and Web The deliverable should be clear, usable test cases derived from the available documentation, designs, and application behavior.",
+   "author": "",
+   "created": 1797610576.0,
+   "extra": "תקציב: 150000.0-250000.0 INR",
+   "kind": "post",
+   "id": "f75c274462f77c7d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Modern-Hotel-Website-With-Direct",
+   "title": "Modern Hotel Website With Direct Bookings",
+   "text": "Project Overview: Build a modern, responsive website for a hotel that attracts guests, showcases the property, and enables direct bookings. Key Objectives: Drive direct bookings and reduce reliance on OTA commissions Showcase the hotel through professional imagery and compelling descriptions Generate leads for events, conferences, and group bookings Build brand identity that reflects the hotel's character and service quality Improve search visibility so travelers find the hotel easily Target Audience: Leisure travelers (couples, families, solo adventurers) Business travelers and corporate clients Event planners and wedding coordinators Local customers for restaurants, spa, and banquet facilities Essential Pages: Home – Hero section with strong imagery, quick booking widget, featured amenities, guest testimonials, and clear calls-to-action Rooms & Suites – Detailed pages for each room type with high-quality photos, amenities lists, rates, and booking options About Us – Hotel history, mission, team, awards, and unique selling points Amenities & Facilities – Restaurant, pool, spa, gym, conference rooms, parking, Wi-Fi, pet-friendly policies Dining – Restaurant menus, bar, breakfast options, chef's profile, reservation details Events & Weddings – Venue spaces, capacity charts, sample setups, inquiry form Gallery – Photo and video galleries organized by category (rooms, events, property, surroundings) Offers & Packages – Seasonal deals, honeymoon packages, extended stay discounts ",
+   "author": "",
+   "created": 1797609120.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "e682256de2562581",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "מסעדה/אוכל"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/erp-software/School-ERP-SaaS-Development",
+   "title": "School ERP SaaS Development",
+   "text": "I'm looking to build a comprehensive ERP system for schools. The first version of the system should handle: - Student admissions, attendance, and report cards - Fees, payments, and accounting - Staff, payroll, and timetable management The system will be primarily used by: - School administrators and office staff - Teachers and staff members - Parents and students Access should be via both a website and a mobile app (for Android and iPhone). Ideal skills and experience: - Experience in developing ERP systems, especially for educational institutions - Proficiency in both web and mobile app development - Strong understanding of user experience for multiple user groups (admins, teachers, parents, students) - Knowledge of integrating accounting and payroll systems Please provide examples of similar projects you've completed.",
+   "author": "",
+   "created": 1797608099.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "bace2e8d9a39f94e",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Packaging-Label-Designer-for",
+   "title": "Packaging Label Designer for Agricultural Products",
+   "text": "We are looking for an experienced graphic designer to create professional and attractive packaging labels for our agricultural product range. Important: All designs must be original and human designed. AI-generated artwork will not be accepted. 1. Products and Packaging Sizes • Cocopeat – Loose: 1 kg, 5 kg, 25 kg • Cocopeat Blocks: 1 kg, 5 kg, 10 kg • Cocopeat Briquettes / Bricks: 250 g, 500 g, 1 kg • Coconut Husk: 250 g, 500 g, 1 kg • Vermicompost: 1 kg, 5 kg, 25 kg 2. Two Design Sets Required Set 1 – Two-Colour Screen Printing • 5 master designs (one per product), with variations for all packaging sizes. • Simple, economical two-colour artwork suitable for transparent plastic packaging. • Separate colour layers for screen printing. Set 2 – Full-Colour Printing • 5 master designs (one per product), with variations for all packaging sizes. • Attractive designs with suitable illustrations, graphics, and professional typography. • High-resolution artwork suitable for packaging, websites, and digital catalogues. Design Consistency: Both sets must maintain consistent branding. Only size-specific details, such as net weight and MRP, should change between pack sizes. Each product must have a distinct visual identity. 3. Mandatory Label Information • Brand Name and Logo • Product Name • MRP (blank space for overprinting) • Net Weight • Shelf Life • Product Properties / Key Benefits • Other relevant product information 4. Budget and Timeline • Total Budget: ₹500–₹2,000 • Delivery: Wi",
+   "author": "",
+   "created": 1797607950.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "57630e075f051e72",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-Grocery-Commerce-Platform",
+   "title": "Build Grocery E-Commerce Platform",
+   "text": "Project Title Complete E-Commerce Grocery Website with Admin Panel, Inventory & Delivery Management Project Description We are looking for an experienced developer to build a complete, fully functional e-commerce website for Annapoorna Traders, a grocery and kirana store based in Bengaluru, India. Key Requirements - Modern, responsive and user-friendly website. - Customer registration, OTP login and profile management. - Product categories, search, filters and weight variations. - Shopping cart, wishlist and checkout. - Complete backend and admin dashboard. - Product, inventory, supplier and store management. - Bulk product upload and price updates through Excel. - Order processing, tracking, returns and refunds. - Delivery partner login, assignment and live tracking. - PIN code-based delivery charges and time slots. - Online payments, UPI, Razorpay and Cash on Delivery. - GST billing and automatic invoice generation. - Monthly grocery lists, quick reorder and grocery list uploads. - WhatsApp, SMS and email integration. - Coupons, discounts, offers and loyalty programs. - Sales, revenue, profit and inventory reports. - Staff management with role-based access. - SEO, security, database backups and hosting setup. - English and Kannada language support. The website should be scalable, secure and easy to manage without technical knowledge. Reference websites: BigBasket, JioMart, Blinkit and DMart Ready. Expected Deliverables Complete website development, testing, deployment, sour",
+   "author": "",
+   "created": 1797607884.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "dc89e2c949ad078c",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Luxury-Jewellery-Website-Design",
+   "title": "Luxury Jewellery Website Design",
+   "text": "I need a professional, modern, responsive website for my jewellery shop with a premium Black & Gold theme that conveys luxury and builds customer trust. The website should feature an attractive homepage, elegant animations, and an easy-to-navigate layout that works smoothly on mobile devices. It should showcase jewellery collections through high-quality product galleries, with categories for Gold, Diamond, Silver, and Bridal Jewellery. Each product should include a clear description and pricing. Please include customer enquiry and contact forms, WhatsApp contact, and social media links. I also need an appointment request form where customers can provide their name, phone number, preferred date and time, and jewellery interest. Appointment requests must be sent directly to the shop email. The completed website should present the collections beautifully, make it simple for customers to get in touch or request an appointment, and help attract new customers.",
+   "author": "",
+   "created": 1797607258.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "ccd0392fde43ee4f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-website-optimizer/Fix-WordPress-Property-Submit-Timeout",
+   "title": "Fix WordPress Property Submit Timeout",
+   "text": "I need the “Submit Property” form on my WordPress website fixed. Currently, after clicking the “Submit Property” button, the page continues loading for up to 30 seconds before eventually displaying a timeout error instead of redirecting to the account page. Previously, the submission process completed successfully and redirected to the account page within approximately 5–7 seconds. Please focus exclusively on resolving this issue. Identify the underlying cause of the delay or timeout, fix the problem, and ensure that property submissions process successfully and redirect users to their account page within the normal timeframe. Please do not make any unrelated changes to the website or its functionality.",
+   "author": "",
+   "created": 1797606967.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "73055a5a9453d4c4",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/Promotional-Posters-for-Lead-Generation",
+   "title": "Promotional Posters for Lead Generation",
+   "text": "I need engaging digital posters to advertise a product or service on social media or a website. The designs should clearly encourage viewers to contact us or sign up. Please create polished, attention-grabbing visuals that are easy to read online and include a strong call to action. The final posters should be supplied in web-ready formats suitable for social media and website use.",
+   "author": "",
+   "created": 1797606926.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "83744faf0b973f6e",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Complete-Webflow-Golf-Event-Website",
+   "title": "Complete Webflow Golf Event Website",
+   "text": "We are seeking an experienced Webflow designer/developer to complete and polish an existing website for Fairway2YOU, a premium mobile golf simulator rental and event entertainment company. We use the Boat Rental 128 Home Demo 2 template and have already developed our brand direction, page content, images and navigation plan. We are not looking for a new template or a full redesign. The project includes completing and refining page layouts, organizing navigation and CMS collections, replacing remaining template content, building two business-development pages and a Locations page, optimizing mobile responsiveness, and configuring approved forms, booking and ecommerce functions. Please review the detailed scope, provide relevant Webflow examples, and submit an itemized proposal with milestones, timeline, integration assumptions and post-launch support. All final copy, pricing, images, functional scope and publication require owner approval. We will provide the existing Webflow project and approved content/assets to the selected specialist. Please refine the existing design, improve responsiveness across mobile screen sizes, and ensure the final Webflow build looks polished, consistent, and ready for visitors.",
+   "author": "",
+   "created": 1797606159.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "01cd263e285cea08",
+   "score": 6,
+   "matched": [
+    "website",
+    "ecommerce",
+    "webflow"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וויקס/סקוורספייס",
+    "אתר תדמית לעסק",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/copywriting/Data-Entry-Website-Copy",
+   "title": "Data Entry and Website Copy",
+   "text": "I need support with data entry and website copywriting. The work will involve accurately organizing information and creating clear, engaging text for website content. Please ensure all entries are accurate and the written copy is polished, easy to read, and suitable for an online audience.",
+   "author": "",
+   "created": 1797605891.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "f6f77ee35ad0c967",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/keyword-research/Local-Google-SEO-for-Services",
+   "title": "Local Google SEO for Services",
+   "text": "I need Google SEO for my business services website to get more visitors from Google search in my local city or nearby area. The work should focus on improving local search visibility through relevant keyword research, on-page SEO, local SEO optimization, and practical recommendations for improving rankings. Please review the current website, identify priority opportunities, and implement or clearly document the required changes. The final deliverable should include completed SEO improvements and a summary of the work done, target local keywords, and any next steps needed to continue growing organic traffic.",
+   "author": "",
+   "created": 1797602680.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "bdc91db349ca3894",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/video-editing/Herbal-Tea-oil-Brand-Content",
+   "title": "Herbal Tea an oil Brand Content & Marketing Partner",
+   "text": "Earn Up To 25,000 - 30,000 INR Per Month - Join With Us Need a Video Editor / Content Creator For My Herbal Tea Brand I am launching a new Herbal Tea Brand in India. This Project Is A Golden Opportunity For New Freelancers! If you are new, you have no portfolio, no client, no experience - don't worry. This is your chance to start. You will get real brand work, real experience, and real income from home. Many freelancers start with a small project like this and later get big clients. This project can be your first big break! How Will You Get Payment? You will get payment when the product is sold. You will get 15% Commission on every product sold. The more you sell, the more commission you get. What Else Will You Get? 1. Free Herbal Tea + Herbal Oil every month 2. If the brand grows, you will be taken in the permanent team What Will Be Your Work? 1. You have to make realistic videos with AI using my product - It must look 100% real, it should not look like AI 2. You have to make product videos with that video - Making tea, pouring tea, opening packet type videos 3. You have to make a Website - Simple, beautiful, order-taking website 4. You have to make Facebook + Instagram Page - Logo, Bio, Profile, everything set up 5. You have to do SEO - When someone searches Herbal Tea on Google, my brand should come up 6. You have to add WhatsApp - WhatsApp button on Website, Facebook, Instagram, so that when any order comes, it comes directly to my WhatsApp 7. You have to do Marketing - V",
+   "author": "",
+   "created": 1797601396.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "6dd6d5984127c2e2",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/3d-printing/STL-Model-Creation-for-Printing",
+   "title": "STL Model Creation for 3D Printing",
+   "text": "I've been using a particular product to display my funko pop collection but the company seems to have gone out of business. Several messages on various platforms have gone unanswered, their website has been done for months, and no posts on social media in nearly a year. I'm looking to get precise STL files created for several separate parts of each of the 3 pieces. The original item can be mailed or inspected. Ideal skills and experience: - Expertise in 3D modeling - Experience with creating STL files for 3D printing - Attention to detail - Ability to work from physical items or measurements",
+   "author": "",
+   "created": 1797601313.0,
+   "extra": "תקציב: 10.0-100.0 USD",
+   "kind": "post",
+   "id": "99faa6178e954608",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/banner-design/Tuy-Freelancer-Thi",
+   "title": "Tuyển Freelancer Thiết Kế Số",
+   "text": "Chúng tôi đang tìm kiếm cá nhân hoặc đội nhóm Freelancer có năng lực để tham gia thực hiện các hạng mục thiết kế và phát triển sản phẩm số. Các hạng mục cần triển khai Website: Thiết kế giao diện, xây dựng website, Landing Page, tối ưu hiển thị trên điện thoại và máy tính. Graphic Design: Thiết kế banner, poster, logo, bộ nhận diện thương hiệu, hình ảnh truyền thông. PowerPoint (PPT): Thiết kế slide thuyết trình chuyên nghiệp, báo cáo, hồ sơ dự án. UI Design: Thiết kế giao diện người dùng cho website và ứng dụng. UX Design: Nghiên cứu trải nghiệm người dùng, xây dựng luồng thao tác và tối ưu trải nghiệm. Đối tượng tham gia Freelancer cá nhân. Nhóm thiết kế và phát triển website. Đơn vị thiết kế đồ họa chuyên nghiệp. Sinh viên có kỹ năng và sản phẩm thực tế phù hợp. Yêu cầu Có portfolio hoặc sản phẩm đã thực hiện. Có khả năng đảm bảo tiến độ. Làm việc nghiêm túc, trao đổi rõ ràng. Có khả năng tiếp nhận và chỉnh sửa theo yêu cầu. Thông tin báo giá Các đơn vị tham gia vui lòng gửi: Hồ sơ năng lực / Portfolio. Báo giá chi tiết từng hạng mục. Thời gian dự kiến hoàn thành. Phương án triển khai dự án. Hình thức đăng ký Ứng viên gửi thông tin qua tin nhắn hoặc email. Tiêu đề đăng ký: THAM GIA ĐẤU THẦU – [TÊN HẠNG MỤC] Chúng tôi mong muốn hợp tác với những cá nhân và đội nhóm có năng lực, sáng tạo và trách nhiệm. Soạn Viết cho Tuann Anh",
+   "author": "",
+   "created": 1797601262.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "77a368b7d73fda02",
+   "score": 5,
+   "matched": [
+    "website",
+    "landing page"
+   ],
+   "categories": [
+    "דף נחיתה",
+    "תיק עבודות"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Web-Developer-for-Website-Design",
+   "title": "Web Developer for Website Design and Development",
+   "text": "I am looking for an experienced web developer to design and develop a modern, professional, responsive website. The developer should have strong technical knowledge, creative design skills, and the ability to build high-quality websites with excellent performance and user experience.",
+   "author": "",
+   "created": 1797600933.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "6c76c70e31c6bc70",
+   "score": 5,
+   "matched": [
+    "website",
+    "web developer"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-website-optimizer/SEO-Health-Check-for-Locksmith",
+   "title": "SEO Health Check for Locksmith Site",
+   "text": "I need a one-off SEO health check for a locksmith website that has recently experienced a significant ranking decline. The site currently has around 300 geo-targeted location pages, and I plan to reduce this to approximately 80 because of duplicated content. Please focus first on technical website and indexing issues, using Google Search Console access that I can provide. I need an evidence-based review of what is genuinely affecting visibility and rankings, not generic SEO recommendations with little practical impact. The review should assess the likely causes of the ranking drop, identify essential work that has not already been completed, and provide clear, prioritised recommendations. As location pages are removed or consolidated, they should be redirected to the closest remaining location page. I have over 10 years of SEO experience, so the findings need to be specific, technically sound, and actionable. A full brief will be provided. Please communicate with me only. Do not contact, call, or speak to my client under any circumstances.",
+   "author": "",
+   "created": 1797600363.0,
+   "extra": "תקציב: 20.0-250.0 GBP",
+   "kind": "post",
+   "id": "212d755f03a00454",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/lead-generation/Commission-Based-Sales-Representative-40873609",
+   "title": "Commission-Based Sales Representative – 20% Commission Per Closed Deal",
+   "text": "Company: SoftNexus Technologies Payment Model: Commission-Based (20%) Project Description SoftNexus Technologies is looking for experienced Sales Representatives, Business Development Managers, and Lead Generation Specialists who can help us acquire new clients and close business deals. Our company provides professional software and IT solutions, including: - Website & Web Application Development - Mobile App Development - AI Automation & AI Voice Agents - Custom Software Development - CRM & Business Automation - Twilio, VoIP & Call Center Solutions - Chatbots and API Integrations Responsibilities - Find potential clients and businesses interested in our services. - Contact business owners, CEOs, and decision-makers. - Generate qualified leads and book appointments with our company. - Present our services professionally. - Follow up with prospects and help close deals. - Bring new paying clients to SoftNexus Technologies. Commission & Payment Earn 20% commission on every successfully closed deal. - No fixed salary. - No upfront payment. - Commission is paid only when a client successfully signs and pays for a project. - You will receive 20% of the successfully closed project's value. - More closed deals mean more earnings. Ideal Candidate - Experience in B2B sales and business development. - Excellent communication and negotiation skills. - Ability to find and contact potential clients. - Experience selling software development or IT services is a plus. - Self-motivated and t",
+   "author": "",
+   "created": 1797599892.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "192297d1969f4143",
+   "score": 5,
+   "matched": [
+    "website",
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-developmet/Build-Physical-Products-Commerce-Store",
+   "title": "Build Physical Products E-Commerce Store",
+   "text": "I need an e-commerce website for selling physical products that require shipping. The store should provide a smooth shopping experience, including product search and filtering, customer accounts with order tracking, and product reviews and ratings. Shipping costs must be calculated at checkout based on the customer’s location. The completed site should be responsive, easy to manage, and ready for customers to browse products, place orders, and track deliveries.",
+   "author": "",
+   "created": 1797599055.0,
+   "extra": "תקציב: 100.0-12000.0 INR",
+   "kind": "post",
+   "id": "df7695d56c401c97",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Posters-Reels",
+   "title": "Design Posters and Reels",
+   "text": "I need 10 promotional posters and 5 engaging reels to promote my company’s professional services. The content will be used across Instagram and Facebook, as well as WhatsApp and my website. I want visuals that are polished, brand-appropriate, and designed to attract attention while clearly communicating the services being promoted. Please provide final, ready-to-publish designs in suitable formats for each platform, along with editable source files.",
+   "author": "",
+   "created": 1797598788.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "3f0394fb559d048d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/email-marketing/Shopify-Conversion-Growth-Expert-Needed",
+   "title": "Shopify Conversion Growth Expert Needed",
+   "text": "Shopify growth expert to test messaging angles, customer personas, and landing pages to identify what drives conversions. Experience with Meta Ads and Klaviyo email automation is essential. Meta and Klaviyo certifications preferred. Do not apply if you don't have testing experience",
+   "author": "",
+   "created": 1797622771.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "d26122f08c06e0fd",
+   "score": 5,
+   "matched": [
+    "landing page",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "דף נחיתה"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-development/Build-Playful-Children-Shopify-Store",
+   "title": "Build a Playful Children’s Shopify Store including adding products to page.",
+   "text": "I need a functional Shopify store for a children’s brand, designed with a bright, playful, and colorful style and ready for customers to browse and purchase. I have a page created with a theme as well as a store name selected. I use D’sers dropshipping & I also have about 8 or more products on the page. The main focus is building and designing the store pages, including: - Home page - Product collection pages - Products are ready for customer purchase. The final store should be visually engaging, easy to navigate, mobile-friendly, and structured to support a dropshipping business. Please ensure the pages are polished, customer-ready, and aligned with a fun children’s shopping experience.",
+   "author": "",
+   "created": 1797618402.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "90eb5b4e93acc80e",
+   "score": 4,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Anaerobic-Digester-Efficiency-Web",
+   "title": "Anaerobic Digester Efficiency Web Predictor",
+   "text": "I need a browser-based tool that takes an organic biomass-fed anaerobic digester’s historical records (minimum 1 month record) and turns them into forward-looking insights. I have daily operating logs (feed amount, temperature, pH, retention time), full laboratory analyses (TS, VS, Organic content, C/N ratio, COD, VFAs, pH, ORP, alkalinity, temperature, bacteria counts etc), continuous biogas measurements (flow and methane %), plus inhibitor profiles such as ammonia, hydrogen sulphide, and detailed feedstock characteristics (cellulose, hemicellulose, lignin, protein, fats, sugars, COD, particle size etc) The application should accept these datasets, learn from them, and return two things: 1. A real-time prediction of overall digester efficiency and expected specific methane yield over the next few days or weeks based on the feeding and operational conditions. 2. Automatic warnings when the model detects conditions that typically precede foaming, acidification, or other process upsets. I would like this delivered as a lightweight web page that can run locally on a standard browser—no heavy server infrastructure required. A small backend (Python + Flask, Node, or similar) that handles data upload, pre-processing, and model inference is fine as long as installation remains simple for a non-IT user. Core deliverables: • Clean, intuitive web interface for CSV/Excel import and on-screen results • Data processing pipeline (outlier removal, gap handling, scaling) • Predictive model t",
+   "author": "",
+   "created": 1797618172.0,
+   "extra": "תקציב: 10000.0-20000.0 INR",
+   "kind": "post",
+   "id": "6ad931cc42b11c32",
+   "score": 4,
+   "matched": [
+    "web page"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/copywriting/Three-SEO-Safe-Landing-Pages",
+   "title": "Three SEO-Safe Landing Pages (AI Design Expert)",
+   "text": "I need three high-converting commercial landing pages designed, developed, and strategically copywritten for the same product. Each page will target a different main search phrase, while remaining clearly differentiated enough to avoid SEO keyword cannibalization. I want polished, original work with strong design taste and no generic AI-style copy or templated layouts. Use Claude or other AI models thoughtfully as part of your workflow if useful, but the final pages must feel human, commercially focused, and aligned with a premium site experience. Each landing page should include distinct keyword positioning, page structure, messaging, and on-page SEO intent so the pages do not compete against one another in search results. The deliverable is three fully designed and developed, responsive landing pages with strategic conversion copy and clear differentiation across the target keywords.",
+   "author": "",
+   "created": 1797604223.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "c6cad58e42c7f9d3",
+   "score": 4,
+   "matched": [
+    "landing page"
+   ],
+   "categories": [
+    "דף נחיתה"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-development/Redevelop-Existing-Shopify-Store",
+   "title": "Redevelop Existing Shopify Store",
+   "text": "I need my existing Shopify store redeveloped into a polished, reliable, and easy-to-manage storefront. The work should improve the overall site experience while preserving the essential functionality of an established Shopify store. Please review the current setup, rebuild or refine the theme and store structure as needed, and ensure the finished store works smoothly across desktop and mobile devices. The final delivery should be a fully functional Shopify store with clean design, responsive layouts, and properly tested core shopping functionality.",
+   "author": "",
+   "created": 1797619107.0,
+   "extra": "תקציב: 30.0-250.0 AUD",
+   "kind": "post",
+   "id": "4e31294e7e1c4475",
+   "score": 4,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/saas-development/Custom-SaaS-Web-Application-Partner-40873856",
+   "title": "Custom SaaS Web Application – Partner Management, Student Enrollment & Payments -- 2",
+   "text": "Custom SaaS Web Application – Partner Management, Student Enrollment & Payments We are looking for an experienced Full-Stack Developer to build a custom SaaS web application for Metaverse Learn, an EdTech organization operating through a B2B partner network. The application will manage partner registrations, student enrollments, payments and business operations through dedicated dashboards. Key Features: Partner Registration Online registration and document submission. Admin approval and partner login. Unique Partner ID and profile management. Student Enrollment Student registration by business partners. Course selection and enrollment tracking. Unique Student ID and student records. Payment Integration Razorpay payment gateway integration. Online fee collection and transaction tracking. Payment confirmation and automated receipts. Partner Dashboard Manage student registrations and enrollments. View payment history and reports. Track course-wise admissions. Admin Dashboard Manage partners, students and courses. Configure course fees. Monitor payments and enrollments. Generate partner-wise reports. Technical Requirements: Responsive web application. Secure login and role-based access. Scalable SaaS architecture. Modern UI/UX and secure database. Complete source code and deployment. Please include the following in your proposal: Relevant projects developed. Recommended technology stack. Estimated development timeline. Fixed-price quotation with milestones. Post-development supp",
+   "author": "",
+   "created": 1797611855.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "79e9b59ecf356e4b",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/full-stack-development/PWA-Food-Ordering-Platform-Development",
+   "title": "PWA Food Ordering Platform Development",
+   "text": "I am looking for an experienced full-stack developer to develop and deploy a complete, responsive, production-ready web application for a ready-to-cook marinated food brand based in Bengaluru, India. Our business operates exclusively on a pre-booking model, delivering orders to gated residential communities within scheduled delivery slots. An existing Next.js and TypeScript source code is available, including several core modules. The developer should review the existing code and recommend whether to improve it or rebuild any necessary components. ### Required Application Modules **1. Customer PWA** - Modern, premium, minimal and mobile-first design. - Installable Progressive Web App. - Customer authentication using WhatsApp OTP only, without SMS. - Product browsing, categories, search and product image galleries. - Multiple weight variants with individual pricing. - Shopping cart and coupon application. - Community-based delivery address selection, including tower, floor and flat number. - Delivery date and slot selection. - Configurable order booking cut-off times. - Cashfree payment gateway integration and cash on delivery. - Order history, order status tracking and reorder functionality. - Automated WhatsApp order notifications. **2. Admin Panel** - Business dashboard and analytics. - Complete product and category management. - Product image uploads, variants, SKUs, prices and inventory. - Community, tower, floor and flat management. - Community-specific delivery charges ",
+   "author": "",
+   "created": 1797607942.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "133abb5c67c13b26",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "מסעדה/אוכל",
+    "אפליקציית ווב"
+   ],
+   "found": 1797623270.616554
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/digital-marketing/Meta-Ads-for-Sales-Growth",
@@ -28898,750 +29675,6 @@
     "חנות אונליין"
    ],
    "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%93.+%D7%A1%D7%94%D7%A8+%D7%9E%D7%A9%D7%A7%D7%90%D7%95%D7%AA+%D7%95%D7%99%D7%99%D7%A0%D7%95%D7%AA+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "ד. סהר משקאות ויינות",
-   "text": "alcohol · ראשון לציון · 📞 ⁦+97239504599⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239504599",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "alcohol"
-   ],
-   "matched": [],
-   "id": "9e54996815714ec3",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%98%D7%A8%D7%91%D7%99%D7%9F+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "טרבין ראשון",
-   "text": "בר · בנימין שמוטקין 11 ראשון לציון · 📞 ⁦+97239500503⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239500503",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "6cddac1177079fee",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%98%D7%90%D7%91%D7%95%D7%9F+%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "הטאבון הראשוני",
-   "text": "מאפייה · בנימין שמוטקין 1 ראשון לציון · 📞 ⁦+97239641461⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239641461",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מאפייה"
-   ],
-   "matched": [],
-   "id": "f415da3406fbf0e2",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9C%D7%99%D7%A0%D7%A7%D7%95%D7%9C%D7%9F+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "לינקולן",
-   "text": "פאב · זאב ז'בוטינסקי 65 ראשון לציון · 📞 ⁦+97239502210⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239502210",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "פאב"
-   ],
-   "matched": [],
-   "id": "4aaf3e1c2084b5f4",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%A8%D7%99%D7%A0%D7%A7%D7%90%D7%A8+%D7%A1%D7%95%D7%9B%D7%A0%D7%95%D7%AA+%D7%A8%D7%9B%D7%91%D7%99%D7%9D+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "גרינקאר סוכנות רכבים",
-   "text": "car · ראשון לציון · 📞 ⁦077-40-80-551⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "077-40-80-551",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "car"
-   ],
-   "matched": [],
-   "id": "dca3c989216f0fe6",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%97%D7%9E%D7%99%D7%9D+%26+%D7%9E%D7%A9%D7%94+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "רחמים & משה",
-   "text": "מוסך · משה שרת 17 ראשון לציון · 📞 ⁦+972528358881⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972528358881",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "248d53dd78f405b6",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%A0%D7%A6%D7%A8%D7%99%D7%99%D7%AA+%D7%93%D7%A8%D7%95%D7%9D+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "פנצריית דרום ראשון",
-   "text": "מוסך · משה שרת 24 ראשון לציון · 📞 ⁦+972 3-966-7558⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 3-966-7558",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "7fba66aeec95b6ad",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A6%D7%9E%D7%99%D7%92%D7%99+%D7%A9%D7%95%D7%A0%D7%A9%D7%95+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "צמיגי שונשו",
-   "text": "מוסך · משה שרת 14 ראשון לציון · 📞 ⁦+972523216669⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972523216669",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "0b480c77f69b710b",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%A4%D7%99%D7%94+%D7%9E%D7%96%D7%A8%D7%97%D7%99%D7%AA+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מאפיה מזרחית",
-   "text": "מאפייה · מורדי הגטאות 59 ראשון לציון · 📞 ⁦03-9460658⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "03-9460658",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מאפייה"
-   ],
-   "matched": [],
-   "id": "00b3f3e89944bef7",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A6%D7%9E%D7%99%D7%92%D7%99+%D7%94%D7%A2%D7%99%D7%A8+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "צמיגי העיר ראשון",
-   "text": "tyres · אצ\"ל 29 ראשון לציון · 📞 ⁦+972503344747⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972503344747",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "tyres"
-   ],
-   "matched": [],
-   "id": "01b3603319042466",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%99.%D7%93.+%D7%A6%D7%9E%D7%99%D7%92%D7%99+%D7%98%D7%95%D7%A4+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "י.ד. צמיגי טופ",
-   "text": "tyres · יוסף ספיר 2 ראשון לציון · 📞 ⁦+97239611890⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239611890",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "tyres"
-   ],
-   "matched": [],
-   "id": "69c4625b5a897ab5",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%95%D7%A4%D7%A8+%D7%90%D7%A9%D7%9C%D7%99%D7%9D+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "סופר אשלים",
-   "text": "סופרמרקט · ראשון לציון · 📞 ⁦039414922⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "039414922",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "סופרמרקט"
-   ],
-   "matched": [],
-   "id": "5439aa86127d3cff",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A7%D7%9C%D7%A8+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "אקלר",
-   "text": "confectionery · יוסף לישנסקי 9 ראשון לציון · 📞 ⁦+97239618364⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239618364",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "confectionery"
-   ],
-   "matched": [],
-   "id": "5ba07001aefb2629",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%A8%D7%A1+%D7%A0%D7%95%D7%91%D7%9C+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "פרס נובל",
-   "text": "בית מרקחת · ראשון לציון · 📞 ⁦+972394144451⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972394144451",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית מרקחת"
-   ],
-   "matched": [],
-   "id": "723e7d53106027b4",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Micnic+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "Micnic",
-   "text": "מסעדה · ראשון לציון · 📞 ⁦+972 3-683-1955⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 3-683-1955",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "0afd37480c246042",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%93%22%D7%A8+%D7%90%D7%9C%D7%A0%D7%94+%D7%A9%D7%A0%D7%A7%D7%9E%D7%9F+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "ד\"ר אלנה שנקמן",
-   "text": "רופא שיניים · ראשון לציון · 📞 ⁦039504617⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "039504617",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "רופא שיניים"
-   ],
-   "matched": [],
-   "id": "6ef8c9fe4d088353",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%A0%D7%93%D7%91%D7%95+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "רנדבו",
-   "text": "מסעדה · ראשון לציון · 📞 ⁦0537392945⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0537392945",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "9fb428c2f34ecd56",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%99%D7%9E%D7%A4%D7%A8%D7%99%D7%94+%D7%A9%D7%9C+%D7%A6%D7%A2%D7%A6%D7%95%D7%A2%D7%99%D7%9D+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "אימפריה של צעצועים",
-   "text": "toys · ראשון לציון · 📞 ⁦+972 39440505⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39440505",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "toys"
-   ],
-   "matched": [],
-   "id": "0da76d282f500171",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A4%D7%92%D7%A9+%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%9D+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מפגש הראשונים",
-   "text": "סופרמרקט · ראשון לציון · 📞 ⁦+972 51-202-0201⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 51-202-0201",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "סופרמרקט"
-   ],
-   "matched": [],
-   "id": "76bf4f1f385cd4f9",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Z+Burger+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "Z Burger",
-   "text": "מזון מהיר · ראשון לציון · 📞 ⁦+972 35743333⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "יש רק: www.facebook.com",
-   "kind": "business",
-   "phone": "+972 35743333",
-   "score": 8,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "b94f39f7ab49f202",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%94+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "משה",
-   "text": "מספרה · ראשון לציון · 📞 ⁦+972 39584580⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39584580",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מספרה"
-   ],
-   "matched": [],
-   "id": "b114b647544501d3",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A1%D7%9A+%D7%93%D7%A0%D7%99%D7%90%D7%9C+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מוסך דניאל",
-   "text": "מוסך · ראשון לציון · 📞 ⁦+972 39564235⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39564235",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "33dd5dc5d8b9b46b",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%A0%D7%A7%D7%A0%D7%99%D7%A7%D7%99%D7%99%D7%94+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "הנקניקייה",
-   "text": "מזון מהיר · ראשון לציון · 📞 ⁦+972 35492525⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 35492525",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "c44bec17c6f09646",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A1%D7%9A+%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99%D7%9D+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מוסך ראשונים",
-   "text": "מוסך · ראשון לציון · 📞 ⁦059699944⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "059699944",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "668da4ea2154d907",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9C%D7%92%D7%9C%D7%99+%D7%94%D7%A2%D7%99%D7%A8+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "גלגלי העיר",
-   "text": "tyres · ראשון לציון · 📞 ⁦+972 39654610⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39654610",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "tyres"
-   ],
-   "matched": [],
-   "id": "23f15cb15c6b1a35",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A1%D7%9A+%D7%9B%D7%A4%D7%99%D7%A8+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מוסך כפיר",
-   "text": "מוסך · יעקב פריימן 12 ראשון לציון · 📞 ⁦+972 39640806⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39640806",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "2e84ffd6f0db19dc",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%94%D7%A9%D7%95%D7%95%D7%90%D7%A8%D7%9E%D7%94+%D7%95%D7%94%D7%A9%D7%A0%D7%99%D7%A6%D7%9C+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "בית השווארמה והשניצל",
-   "text": "מזון מהיר · בנימין שמוטקין 20 ראשון לציון · 📞 ⁦+972 39673183⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39673183",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "448a880a59831253",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E.%D7%A2+%D7%9E%D7%A8%D7%9B%D7%96+%D7%94%D7%A8%D7%9B%D7%91+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מ.ע מרכז הרכב",
-   "text": "מוסך · ראשון לציון · 📞 ⁦+972 36248906⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 36248906",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "26bcd29f30cd3dc8",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A1%D7%9A+%D7%90%D7%A8%D7%96%D7%99%D7%9D+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מוסך ארזים",
-   "text": "מוסך · ראשון לציון · 📞 ⁦+972 39697690⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39697690",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "d5db4d1614f38734",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A1%D7%9A+%D7%A9%D7%91%D7%99+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מוסך שבי",
-   "text": "מוסך · ראשון לציון · 📞 ⁦+972 39640622⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39640622",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "372541b2a8bb9697",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A1%D7%9A+%D7%A0%D7%AA%D7%A0%D7%90%D7%9C+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מוסך נתנאל",
-   "text": "מוסך · ראשון לציון · 📞 ⁦+972 39640559⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39640559",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "0557c380cab3a66c",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%9B%D7%95%D7%9F+%D7%91%D7%A0%D7%99+%D7%91%D7%94%D7%A0%D7%94%D7%9C%D7%AA+%D7%9E%D7%99%D7%9B%D7%90%D7%9C+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מכון בני בהנהלת מיכאל",
-   "text": "מוסך · יעקב פריימן 16 ראשון לציון · 📞 ⁦+972 39669655⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39669655",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "ab84ccb32bb7cb2c",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A6%D7%A8%D7%99+%D7%A9%D7%A0%D7%A4+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מוצרי שנפ",
-   "text": "car_parts · יעקב פריימן 20 ראשון לציון · 📞 ⁦+972 39567312⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 39567312",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "car_parts"
-   ],
-   "matched": [],
-   "id": "fd29d2879767fec4",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%9C%D7%90%D7%A4%D7%9C+%D7%A9%D7%95%D7%A9%D7%A0%D7%94+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "פלאפל שושנה",
-   "text": "מזון מהיר · רוטשילד 112 ראשון לציון · 📞 ⁦039516280⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "039516280",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "12f785bd1403a0b9",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A8%D7%9B%D7%96+%D7%92%D7%A8%D7%99%D7%90%D7%98%D7%A8%D7%99+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "מרכז גריאטרי",
-   "text": "hospital · דוד רמז 95 ראשון לציון · 📞 ⁦+972 03-9483444⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 03-9483444",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "hospital"
-   ],
-   "matched": [],
-   "id": "5fe99fbb4ce7812e",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%A8%D7%97%D7%99+%D7%9C%D7%99%D7%90%D7%AA+1800flowers+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "פרחי ליאת 1800flowers",
-   "text": "חנות פרחים · ירושלים 2 ראשון לציון · 📞 ⁦+97239655555⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239655555",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חנות פרחים"
-   ],
-   "matched": [],
-   "id": "4810ef06b105c169",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%95%D7%95%D7%A1%D7%98%D7%95%D7%A7+%D7%A8%D7%90%D7%A9%D7%95%D7%9F+%D7%9C%D7%A6%D7%99%D7%95%D7%9F",
-   "title": "ווסטוק",
-   "text": "מסעדה · ראשון לציון · 📞 ⁦+97239505416⁩",
-   "author": "",
-   "created": 1796631726.4562855,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97239505416",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "2b4ee65086426cb4",
-   "found": 1796631726.4562855
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/shopify-site/Google-Ready-Italian-Commerce-Store",
-   "title": "Google-Ready Italian E-Commerce Store -- 2",
-   "text": "Expert E-commerce Website Developer Needed – Italian Market I am looking for a highly skilled and experienced e-commerce website developer to build a professional online store targeting the Italian market. The platform can be Shopify, WooCommerce, or another suitable e-commerce solution. I am open to recommendations based on your expertise. Project Requirements * Build a modern, professional, responsive and conversion-focused e-commerce website. * Maximum catalogue of 60 products, with a single-product-focused store structure. * Fully localized Italian website, including product pages, categories, navigation and customer information. * Professional product pages with optimized titles, descriptions, images and relevant product attributes. * SEO-friendly website structure and technical SEO configuration. * Proper shipping, delivery, returns and refund policies. * Secure payment gateway integration. * Complete testing of the shopping cart, checkout and payment process. Google Merchant Center – Essential Requirement A major priority is ensuring that the website is properly developed and configured for Google Merchant Center. The developer must have proven experience with: * Google Merchant Center account setup and website verification. * Product feed creation, integration and optimization. * Correct product titles, descriptions, images, prices, availability and product attributes. * Shipping and return policy configuration. * Website compliance with Google’s shopping policies. * ",
-   "author": "",
-   "created": 1796548985.0,
-   "extra": "תקציב: 30.0-250.0 EUR",
-   "kind": "post",
-   "id": "fb0aa60aaeb690cd",
-   "score": 6,
-   "matched": [
-    "website",
-    "online store",
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/customer-service/Indonesian-Live-Chat-Support",
-   "title": "Indonesian Live Chat Support",
-   "text": "I need support handling live chat for app or website users in Indonesian. The work will involve communicating clearly with customers, answering their questions, and providing helpful, professional assistance. English translation skills are also required to accurately understand and translate customer messages into Indonesian when needed. Experience with customer service, live chat platforms, and Indonesian-English communication is preferred.",
-   "author": "",
-   "created": 1796592393.0,
-   "extra": "תקציב: 2.0-8.0 USD",
-   "kind": "post",
-   "id": "1d274f24e9deeaf9",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1796592615.5234156
   }
  ]
 }
