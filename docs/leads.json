@@ -1,16 +1,535 @@
 {
- "updated": 1797715486.6120727,
+ "updated": 1797743343.869272,
  "stats": {
   "reddit": 0,
-  "hackernews": 137,
+  "hackernews": 136,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
   "apify_google_maps": 0,
-  "openstreetmap": 0
+  "openstreetmap": 32
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-Civic-Complaint-Platform",
+   "title": "Build QR Civic Complaint Platform",
+   "text": "Development of SCAN GADCHIROLI – Web-Based Civic Grievance & Management Platform We are looking for an experienced Full-Stack Web Developer / Web Development Team to develop SCAN GADCHIROLI, a modern, mobile-friendly, QR-based civic complaint reporting and tracking platform. About the Project SCAN GADCHIROLI is an initiative of SaiSumit Foundation, proposed in association with Nagar Parishad Gadchiroli, Maharashtra, India. The objective is to make civic issue reporting easier for citizens through QR codes installed at public locations across the city. Citizens should be able to scan a QR code using their mobile camera, open our website without downloading any application, report civic problems, upload photographs and track complaint status. 1. Citizen Portal Develop a responsive mobile-first website with: - QR-based access to the reporting portal. - Marathi, Hindi and English language support. - Civic complaint registration. - Categories such as road damage, potholes, garbage, streetlights, drainage, water supply and public infrastructure. - Photograph uploads. - Location selection and optional GPS location sharing. - Automatic complaint ID generation. - Complaint status tracking. - Confirmation and status notifications. 2. Administrator Dashboard A secure admin panel with: - View and manage all complaints. - Verify submitted complaints. - Filter by ward, category and status. - Assign complaints to departments. - Manage authorised officers. - Update complaint status. - Upload",
+   "author": "",
+   "created": 1797742872.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "e5e052c789855f71",
+   "score": 5,
+   "matched": [
+    "website",
+    "web developer"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/print-design/Premium-Himalayan-Book-Launch-Standee",
+   "title": "Premium Himalayan Book Launch Standee",
+   "text": "I am looking for a premium, professionally designed promotional standee for my debut book, \"The Human Migration – From Digital Transformation to The Valley Of Gods\", by Girish Tare. Dimensions: 36 × 72 inches (vertical roll-up standee). Design direction: - Premium Himalayan adventure-inspired theme. - Vibrant mountain landscapes, blue skies, snow-covered peaks and natural greens. - Elegant combination of Himalayan blue, deep navy, warm ivory and subtle gold accents. - Sophisticated typography with a strong visual hierarchy. Key elements to include: 1. Book title, subtitle and Adventure Series | Book One. 2. Prominent \"MY DEBUT BOOK!\" announcement. 3. Realistic 3D mockup of the book using its original front and back covers. 4. Short book description and trekking/adventure-themed icons. 5. My actual author photograph and a brief introduction. 6. Prominent Amazon QR code with \"SCAN TO BUY ON AMAZON\". 7. Availability on Flipkart and Notion Press. 8. Wanderlust Foodies branding and website at the bottom. Important: I will provide the original book covers, my photographs and design references. The original book cover artwork and my photograph must be used exactly as supplied, without AI recreation, alterations, cropping or distortion. The overall design should look like a premium international book-launch advertisement, not a generic commercial banner. It should attract attention in an elegant wedding environment and encourage guests to discover and purchase the book. Deliverables:",
+   "author": "",
+   "created": 1797742790.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "619992897ebd17cd",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "מסעדה/אוכל"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Zero-Downtime-Website-Server-Migration",
+   "title": "Zero-Downtime Website Server Migration",
+   "text": "We are looking for an experienced server/web migration specialist to migrate our website https://www.ads2pub.com/t/P57sqAWI from its current hosting environment to a new server. Key Requirements: Zero / Minimal Downtime: The website must remain accessible with no noticeable downtime during the migration process. Zero Errors: Complete transfer of all files, databases, configurations, SSL/HTTPS setup, and environment settings without broken links, missing assets, or runtime/server errors. Pre- & Post-Migration Verification: Thorough testing on the new server before DNS switchover, followed by full post-migration checks (page loads, core functionality, redirects, and logs) after cutover. Rollback Plan: Clear backup and rollback readiness in case any unexpected issue occurs. Please reply with: A brief summary of similar zero-downtime website migrations you have completed. Your step-by-step approach to ensuring zero downtime and zero errors. Your estimated turnaround time and fixed/hourly quote.",
+   "author": "",
+   "created": 1797742744.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "d50390294ec527fa",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-analytics/SEO-Growth-for-Sales-Enquiries",
+   "title": "SEO Growth for Sales Enquiries",
+   "text": "I need a complete SEO strategy focused on increasing organic traffic, improving Google rankings, and generating more sales or enquiries from my website. The work should include a full SEO audit, keyword research, competitor analysis, on-page optimization, technical SEO improvements, content optimization, and off-page SEO with quality backlink building. Please also set up or configure Google Search Console and Google Analytics so performance can be tracked accurately. Success should be measured through stronger keyword visibility, increased relevant organic traffic, and more Contact form submissions and Phone calls. I expect regular progress reports showing completed work, ranking improvements, traffic performance, and enquiry-related results.",
+   "author": "",
+   "created": 1797740954.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "588cea123f84adfb",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/game-testing/Manual-Testing-for-Gaming-Platform",
+   "title": "Manual QA Testing for Gaming Platform",
+   "text": "We are looking for a detail-oriented Manual QA Tester to test our gaming website and Android APK and verify that everything works smoothly across real devices and browsers. Reference / Test Link: https://www.ads2pub.com/t/P57sqAWI What You Will Test: Gaming Website: Navigation, page load speed, UI/layout on mobile and desktop browsers, buttons, forms, and game flow. Android APK: Installation, launch stability, crashes/freezes, gameplay controls, screen orientation/resolutions, and core user journeys. Edge Cases: Slow/unstable internet, back-button behavior, background/resume states, and basic compatibility issues. Deliverables: A clear bug report (sheet or document) listing every issue found. Steps to reproduce each bug, expected vs. actual result, device/OS/browser details, and screenshots or screen recordings. Brief re-testing after fixes (if needed). To Apply, Please Share: Your past QA / game or app testing experience. Which Android devices/OS versions and browsers you have for testing. Your estimated turnaround time and fixed/hourly rate.",
+   "author": "",
+   "created": 1797740881.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "cccca0ab199afa5e",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Photos-editing-grafix-desijine-video",
+   "title": "Photos editing grafix desijine video edite reels",
+   "text": "Mujhe Website ya app ka kaam urgently karwana ho to MSG call . Apna relevant experience, available timeline, aur aap is requirement ko jaldi kaise handle karenge, zaroor batayein.",
+   "author": "",
+   "created": 1797740172.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "38e188128b890823",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/react-js/Talent-Agency-Website-with-Django",
+   "title": "Talent Agency Website with Django",
+   "text": "I need a React.js website with a Django backend for a talent management agency, focused on managing talent applications and agency enquiries. Applicants should be able to submit: - Basic contact details and work experience - Photos, videos, and portfolio links - Availability, skills, and preferred types of work The system should send email notifications for incoming applications and enquiries. Applicants and clients should also be able to check the status of their submissions online. The final deliverable should include a responsive React.js frontend, Django backend, secure form handling and media uploads, email notification functionality, and an online status-checking feature.",
+   "author": "",
+   "created": 1797738705.0,
+   "extra": "תקציב: 20.0-250.0 GBP",
+   "kind": "post",
+   "id": "c94576a268e56ffa",
+   "score": 5,
+   "matched": [
+    "website",
+    "frontend"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/canva/Professional-Virtual-Assistant-Data",
+   "title": "Professional Virtual Assistant, Data Entry & Digital Services Versatile Online Support Assistant",
+   "text": "I need reliable ongoing support with a range of online tasks, including data entry, virtual assistance, web and internet research, Google Sheets work, copy-and-paste tasks, document formatting, email management, content writing, basic website management, Canva graphic design, social media management, and video editing. I value accuracy, organization, clear communication, and on-time delivery. Please be comfortable handling different assignments as needed, following instructions carefully, and maintaining consistent quality across administrative, research, content, design, and digital support work.",
+   "author": "",
+   "created": 1797738505.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "795282134a91a603",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/php/Content-Tool-Integration",
+   "title": "AI Content Tool Integration",
+   "text": "I need an AI-powered content creation integrated into an existing business Do you have an attitude problem? I ask everyone that applies to my jobs to repeat my job offers. Some think they can lie as if I am their fool... like the guy that accepted my offer last week, and when I went to award him the job, he sent a request for $3,000 ... what a waste of valuable time. So here's my job offer. I develop the websites via ai... and I get them to almost completion stage. I then require you to review my coding and help to get the sites to market so we can start marketing to earn money. YOU MUST ASSURE ME that our site is 100% functional... You will also be required to assist with a Management of our website to ensure that we remain functional 24.7... 365 days a year ... In doing so, we will guarantee a small monthly retainer PLUS a BONUS from our sales operations.. each month. so you are building a Business within a Business. Each website that you oversee will be paid at $50 aud because you are offered a LONG TERM SSOCIATION... Please build a reliable, user-friendly integration with clear content-generation capabilities and an implementation that works smoothly with the existing platform.",
+   "author": "",
+   "created": 1797738111.0,
+   "extra": "תקציב: 10.0-30.0 AUD",
+   "kind": "post",
+   "id": "07b5d7c3f928c880",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/css/Custom-Sunglasses-Store-Website",
+   "title": "Custom Sunglasses Store Website",
+   "text": "I need a full custom-built e-commerce website for my sunglasses business, designed to support online sales from product browsing through secure checkout. Customers should be able to select different frame colors, lens colors, and sizes or fit styles before adding sunglasses to their cart. The checkout must support credit and debit card payments. Please include the essential customer-facing pages and functionality, including a return policy, privacy policy, and terms and conditions. The finished website should be professional, easy to navigate, mobile-friendly, and ready for customers to purchase sunglasses online.",
+   "author": "",
+   "created": 1797737489.0,
+   "extra": "תקציב: 250.0-750.0 AUD",
+   "kind": "post",
+   "id": "4db0fa5774b66e08",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Non-Profit-Website-Redesign",
+   "title": "Non-Profit Website Redesign",
+   "text": "I need help reimagining and updating my non-profit website. The goal is to create an easy-to-maintain site for a layperson. Key Requirements: - Simplified and user-friendly interface - Sections for mission, programs, news, events, and donations - Easy-to-update text, photos, news, and events Skills and Experience: - Strong web design and development - Experience with non-profit websites - User-friendly CMS integration - Familiarity with donation and event management tools Looking for someone to create a site that's visually appealing and easy to manage.",
+   "author": "",
+   "created": 1797737225.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "2059d301dc4749b7",
+   "score": 9,
+   "matched": [
+    "website redesign",
+    "website",
+    "web design"
+   ],
+   "categories": [
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Cyber-Security-Sales-Website-40875674",
+   "title": "Cyber Security Sales Website -- 2",
+   "text": "I need a professional website for my cyber security company that focuses on selling security software subscriptions. The site should not only showcase our products but also build trust and credibility with potential customers. Key Requirements: - User-friendly interface for easy navigation - Secure payment gateway integration - Detailed product descriptions and benefits - Customer testimonials and case studies - Blog section for industry insights and updates - Mobile-responsive design Ideal Skills and Experience: - Proven experience in developing e-commerce websites, especially in the tech sector - Strong understanding of cyber security and the ability to communicate its importance effectively - Expertise in SEO to drive organic traffic - Graphic design skills to create a modern and professional look The goal is to create a platform that not only sells but also educates and builds trust.",
+   "author": "",
+   "created": 1797736013.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "450727ba38f20157",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Cyber-Security-Sales-Website",
+   "title": "Cyber Security Sales Website",
+   "text": "I need a professional website for my cyber security company that focuses on selling security software subscriptions. The site should not only showcase our products but also build trust and credibility with potential customers. Key Requirements: - User-friendly interface for easy navigation - Secure payment gateway integration - Detailed product descriptions and benefits - Customer testimonials and case studies - Blog section for industry insights and updates - Mobile-responsive design Ideal Skills and Experience: - Proven experience in developing e-commerce websites, especially in the tech sector - Strong understanding of cyber security and the ability to communicate its importance effectively - Expertise in SEO to drive organic traffic - Graphic design skills to create a modern and professional look The goal is to create a platform that not only sells but also educates and builds trust.",
+   "author": "",
+   "created": 1797736012.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "3b73a6cb437b105f",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Bold-Business-Card-Design-40875642",
+   "title": "Modern Bold Business Card Design",
+   "text": "I need a modern and bold business card design that presents my details clearly and professionally. Please include: - Name, job title, phone number and email - Company details, phone number, email and website The final design should be polished, print-ready, and supplied in editable source format along with high-resolution files suitable for printing.",
+   "author": "",
+   "created": 1797731479.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "70d2b4469000a38f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/android/Build-Real-Estate-Marketplace-MVP",
+   "title": "Build Real Estate Marketplace MVP",
+   "text": "Project Brief: Real Estate (Land and Building) Marketplace App Project title Flutter and Backend Developer needed: Real Estate Listing App (Android, iOS and Web) About the project We are launching a marketplace where owners, brokers and builders list land and buildings for sale, and buyers search, filter and contact sellers directly. We will start in one city and scale after launch. We are looking for a developer or small team to build the MVP. Scope of work (MVP) 1.Sign up and login with phone OTP, for buyers, sellers and agents 2.Add a property: type (plot, house, flat, commercial), price, size, description, photos, ownership documents and a Google Maps pin 3.Search and filters: city, locality, budget, property type and size 4.Property detail page with Call, WhatsApp and Enquiry buttons 5.Lead delivery: each enquiry goes to the seller or agent by push notification and WhatsApp or SMS 6.Admin panel: verify listings and documents, approve or reject, manage users, and view leads and reports 7.Favorites and alerts for buyers Phase 2 (not now): payments and subscriptions, chat, agent ratings, a loan calculator and virtual tours. Preferred technology Mobile: Flutter or React Native (one code base for Android and iOS) Website: React or Next.js Backend: Node.js, Django or Laravel Database: PostgreSQL or MySQL Hosting and storage: AWS or Google Cloud Integrations: Google Maps API, OTP service (Firebase, MSG91 or Twilio), Firebase push notifications, WhatsApp Business API We ar",
+   "author": "",
+   "created": 1797730572.0,
+   "extra": "תקציב: 3000.0-5000.0 INR",
+   "kind": "post",
+   "id": "5088ec09d6c768e2",
+   "score": 6,
+   "matched": [
+    "looking for a developer",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/music-production/Play-Live-Music-with-Livid",
+   "title": "Play Live Music with Livid Nocturne",
+   "text": "I’m completing a Northern New Jersey hard rock and heavy metal cover band lineup and need a drummer, lead guitarist, and bassist. The setlist will feature a mix of classic and modern hard rock and metal. I need experienced musicians who have performed live cover-band shows, can learn and perform material reliably, and are ready to contribute to polished rehearsals and gigs. Paid rehearsals and paid shows are part of the opportunity. For further information on initial set list, rehearsal location, and existing band members, visit our website at",
+   "author": "",
+   "created": 1797729718.0,
+   "extra": "תקציב: 25.0-50.0 USD",
+   "kind": "post",
+   "id": "3a9a83120fecba08",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-design/Refresh-ZefZef-Friendly-Logo",
+   "title": "Refresh ZefZef’s Friendly Logo",
+   "text": "I need my existing ZefZef concept logo refreshed while keeping its core idea intact. ZefZef is a Nextcloud and social media hub for friends and family, named after one of our dogs, Zeffie, who is white and tan. Please update the style and colors to create a warm, friendly, and welcoming feel. The final design should work well for a modern digital platform while retaining the personal connection to Zeffie, with a color direction inspired by his white and tan coat. I will provide the current concept logo. I need refined logo artwork suitable for use across the website and social media.",
+   "author": "",
+   "created": 1797724856.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "01f24b96e7d0d73d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-site/Luxury-Perfume-Commerce-Website",
+   "title": "Luxury Perfume E-Commerce Website",
+   "text": "Project Title: Minimalist & Luxury E-commerce Website for a New Perfume Brand About the Project: I am launching a new Indian perfume brand focused on high-concentration, premium fragrances. I need a freelancer to design and build a clean, minimalist, and luxury e-commerce website (similar to modern niche fragrance brands). The focus should be on strong storytelling, high-end visual appeal, smooth mobile experience, and fast loading speeds. Platform Preference: Shopify (or let me know if you recommend another platform for easy management) Key Design & Aesthetic Requirements: - Vibe: Clean, modern, editorial, and premium. Plenty of white/neutral space, sharp typography, and zero clutter. - Color Palette: Minimalist (off-white/cream, deep charcoal/black, and subtle muted accents - no loud or flashy colors). - Mobile-First: Over 80% of traffic will be on mobile, so the mobile UI/UX must feel like a high-end app. Required Pages & Features: 1. Homepage: - Full-screen hero banner with minimal text and a clear \"Shop Now\" CTA. - Featured fragrances / Bestsellers section. - Brand story section (highlighting quality, oil concentration, and craftsmanship). - Discovery Set / Sample Kit highlight section. - Customer reviews / Instagram feed integration. 2. Product Page (Most Important): - High-res image gallery with smooth zoom. - Size variant selector (e.g., 10 ml Sample / 50 ml Bottle). - Visual Fragrance Profile: Clean layout showing Top, Heart, and Base Notes, plus subtle indicators fo",
+   "author": "",
+   "created": 1797724401.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "9eacd8f45a01a036",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-development/Shopify-Perfume-Store-Setup",
+   "title": "Shopify Perfume Store Setup",
+   "text": "I need a Shopify website for selling physical perfume products online. The store will launch with 1 to 10 products and should present the perfumes in a clean, appealing way that supports product browsing and purchasing. Please set up the Shopify storefront, including product pages, collection organization, shopping cart, and a smooth checkout experience. The final site should be mobile-friendly, easy for me to manage, and ready for launch with my perfume products added.",
+   "author": "",
+   "created": 1797724062.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "b37002cd0cffeea9",
+   "score": 7,
+   "matched": [
+    "need a shopify",
+    "website",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/figma/Modern-Designer-for-Sleep-Calculator",
+   "title": "Modern UI/UX Designer for Sleep Calculator, Alarm & Power Nap Website – Figma - 19/12/2026 18:46 EST",
+   "text": "We are looking for a creative and experienced UI/UX designer to redesign an existing sleep and relaxation tools website. The platform is already developed and functional. We require a modern, elegant and calming visual experience that makes the website easy and enjoyable to use. PROJECT SCOPE - Homepage redesign - User interfaces for all four existing sleep tools - Sleep calculator interfaces - Calculator result screens - Alarm and timer interfaces - Power nap countdown and completion screens - Navigation and settings - Supporting informational pages - Privacy policy and legal notice pages - Cookie consent and settings interfaces - Light and dark modes - Desktop and mobile layouts DESIGN DIRECTION The design should communicate relaxation, simplicity and comfort. We are looking for: - A clean and elegant visual identity - Soft and harmonious colours - Attractive night-time and daytime themes - Modern and readable typography - Subtle illustrations and graphical elements - Intuitive navigation - Minimal visual distractions - Subtle animation and transition recommendations - A mobile-first approach - Fast-loading and lightweight design principles The website should be particularly comfortable to use at night and in low-light environments. TECHNICAL REQUIREMENTS - Editable and well-organised Figma files - Reusable UI components and design system - Responsive design for desktop, tablet and mobile - Multilingual compatibility - Right-to-left language support (RTL) - Exportable graph",
+   "author": "",
+   "created": 1797724018.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "4c7ca95533e6b0d5",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/animation/Creative-Designer-for-Interactive-Online",
+   "title": "Creative UI/UX Designer for Interactive Online Games & Random Generator Platform – Figma",
+   "text": "We are looking for a talented and creative UI/UX designer to redesign an existing interactive entertainment website featuring 18 online games and random selection tools. The platform is already developed and functional. We are looking for a complete visual redesign that provides a modern, playful, engaging and intuitive user experience. The website will be promoted primarily through social media, particularly TikTok. Therefore, the design must be visually attractive, memorable and mobile-friendly. PROJECT SCOPE - Homepage redesign - Game selection and navigation - User interfaces covering all 18 existing games - Reusable design templates for similar games - Game result screens - Scoreboards and player statistics - Challenges and interactive feedback - Buttons, icons and visual elements - Animation and micro-interaction recommendations - Desktop and mobile layouts - Light and dark modes DESIGN DIRECTION We are looking for a creative and distinctive visual identity featuring: - Modern and playful graphics - Attractive colour combinations - Clear typography - Engaging visual feedback - Simple and intuitive navigation - A mobile-first approach - Fast-loading and lightweight design principles The platform will continue to grow, with additional games introduced regularly. The design system must therefore be scalable and reusable. TECHNICAL REQUIREMENTS - Editable and well-organised Figma files - Reusable components and design system - Responsive design - Multilingual compatibility ",
+   "author": "",
+   "created": 1797723615.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "25cda1a0ee8df0a2",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/wordpress/Commerce-Website-for-Clothing-Brand",
+   "title": "E-Commerce Website for Clothing Brand",
+   "text": "My clothing label is ready to move from social-media sales to a dedicated e-commerce site. The goal is a fully functional, responsive web page that lets customers browse products, create an account, and keep coming back thanks to personalized account features. Core focus The heart of the build is a solid user-account management system. Shoppers must be able to register or sign in quickly, save items to a wishlist, and view complete order history with real-time tracking updates. Tech considerations I’m happy to work with mainstream stacks—WordPress + WooCommerce, Shopify, or a custom React / Next.js front end with a Node or PHP back end—so long as they deliver fast load times and are easy for my team to update. Deliverables • Fully responsive storefront connected to my existing domain • Account module with wishlist, order history, and tracking views • Clean, modern UI that matches brand colours and typography • Admin area where I can add products, edit prices, and see user data Acceptance A walkthrough on staging demonstrating account creation, wishlist add/remove, and an order moving through “placed → shipped → delivered” will mark the project complete. If you have a preferred platform that can deliver these account features efficiently, let me know—flexibility on tooling is welcome so long as the final experience is seamless for my customers.",
+   "author": "",
+   "created": 1797721132.0,
+   "extra": "תקציב: 500000.0-1000000.0 INR",
+   "kind": "post",
+   "id": "0c7d9c0765516e6e",
+   "score": 6,
+   "matched": [
+    "website",
+    "web page",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס",
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/care-management/Cuidadora-Compasiva-para-Adulto-Mayor",
+   "title": "Need data extraction specialist copy info from website to excel and Word",
+   "text": "Necesito a una mujer para cuidar a mi madre (70 años). Se trata simplemente de cuidarla y pasar tiempo con ella. HORARIO: De 8:00 a. m. a 3:00 p. m., de martes a viernes.",
+   "author": "",
+   "created": 1797718878.0,
+   "extra": "תקציב: 10.0-15.0 GBP",
+   "kind": "post",
+   "id": "de68aee408f69cf8",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/semrush/White-Hat-SEO-Backlink-Building",
+   "title": "White-Hat SEO Backlink Building",
+   "text": "I need a results-driven SEO backlink strategy focused on white-hat link building, guest posting, and blogger outreach. Backlinks should come from a mix of relevant high-quality websites and support sustainable improvements in search visibility, organic traffic, and domain authority. Please use proven outreach methods and tools such as Ahrefs and SEMrush to identify suitable high-DA, niche-relevant opportunities. All work must strictly follow Google guidelines, with no spammy, automated, or low-quality links. I expect a clear record of secured backlinks, including the referring URL, target page, anchor text, domain metrics, and link status.",
+   "author": "",
+   "created": 1797741709.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "a5160fda4a94b168",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-development/Shopify-Store-Setup-40875751",
+   "title": "Shopify Store Setup",
+   "text": "I'm looking for a Shopify expert to help me set up a store to sell physical products. The store will initially feature 1 to 10 products. I need assistance with: - Store design and setup - Adding products, photos, and descriptions - Configuring payments, shipping, and taxes Ideal Skills and Experience: - Proven experience with Shopify - Strong design skills - Attention to detail for product listings - Knowledge of payment gateways and shipping setup",
+   "author": "",
+   "created": 1797742458.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "f2549b3fc026d39a",
+   "score": 4,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797743343.869272
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/optical-character-recognition/Senior-PHP-Developer-Automated",
+   "title": "Senior PHP & AI Developer – Automated Construction Plan Analysis Software",
+   "text": "We are looking for a highly experienced senior PHP and AI developer to improve our existing proprietary software, STRUKTIVA. STRUKTIVA is an intelligent web application designed to automatically analyze architectural and structural construction plans and generate preliminary cost estimates for roof trusses and open-web floor joists. The platform already exists. The objective is to improve the existing PHP source code, not rebuild the application from scratch. Required functionalities: * Automatic analysis of PDF files, images and scanned architectural drawings. * Advanced OCR, computer vision and vector geometry recognition. * Automatic building perimeter reconstruction. * Detection of bearing walls, structural supports and framing orientation. * Automatic calculation of roof truss spans, spacing and quantities. * Recognition of standard, gable, girder, cathedral, scissor and attic trusses. * Detection of roof pitches, valleys, hips and intersections. * Recognition of open-web floor joists, stairwell openings and double or triple structural reinforcements. * Cross-referencing dimensions and structural information across multiple drawing pages. * Automatic quantity calculations and preliminary cost estimates based on configurable pricing. * Professional 2D and 3D structural visualization. * Identification of missing information and uncertain results. Technical requirements: * Advanced PHP and JavaScript development. * Artificial intelligence and computer vision. * OCR and PDF ",
+   "author": "",
+   "created": 1797732419.0,
+   "extra": "תקציב: 30.0-250.0 CAD",
+   "kind": "post",
+   "id": "091980b84073a299",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797743343.869272
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/web-development/Fix-Forgot-Password-Flow-Bug",
@@ -29235,507 +29754,6 @@
     "חנות אונליין",
     "וורדפרס"
    ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/google-ads/Wanted-SEO-Search-Google-Ads",
-   "title": "Wanted: SEO, AI Search, Google Ads & OTA Specialist",
-   "text": "Wanted: SEO, AI Search, Google Ads & OTA Specialist (Tourism, Dubrovnik) We offer private boat tours from Dubrovnik, Croatia. Our goal is more bookings in the 2027 season, both direct and through booking platforms, including more guests from ChatGPT and similar AI tools. The job includes: SEO audit and optimisation (WordPress) AI search optimisation (GEO/AEO) Google Ads campaigns Managing and optimising our listings on Viator, GetYourGuide, Boatbookings and similar platforms (content, photos, pricing, availability, ranking, reviews) Tracking of bookings, enquiries and traffic sources Improving the booking process Google Business Profile and a content plan Monthly reporting You may apply for the whole job or only for the part you are special in. Please include in your application: 2–3 examples with measurable results, ideally in tourism What you would do first Your price for the initial review and for monthly work When you can start",
-   "author": "",
-   "created": 1796685655.0,
-   "extra": "תקציב: 250.0-750.0 EUR",
-   "kind": "post",
-   "id": "79f5e68d663bfcdc",
-   "score": 4,
-   "matched": [
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס",
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/ecommerce/Yurt-Ticaret-netimi",
-   "title": "Yurt Dışı E-Ticaret Yönetimi",
-   "text": "Amazon, Etsy, eBay ve Shopify vb. mağazalarımızın günlük operasyonlarını yönetecek deneyimli bir çalışma arkadaşı arıyorum. Ev ve yaşam ürünleri kategorilerindeki satış süreçlerimizi düzenli, doğru ve müşteri odaklı şekilde yürütmesini istiyorum. Sorumluluklar şunları kapsayacak: - Ürün listeleme, başlık ve açıklama hazırlama - Sipariş, kargo ve müşteri mesajlarını yönetme - Reklam, kampanya ve satış performansını takip etme Pazar yeri kurallarına hakim, ürün içeriklerini satış odaklı hazırlayabilen ve operasyon süreçlerini düzenli takip edebilen biriyle uzun vadeli çalışmak istiyorum.",
-   "author": "",
-   "created": 1796713763.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "1ae527547f9e624e",
-   "score": 4,
-   "matched": [
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/product-management/Shopify-Product-Uploads-From-Excel",
-   "title": "Shopify Product Uploads From Excel",
-   "text": "I need products uploaded and updated in my Shopify store using data from an Excel file. This will be paid on a per-product basis. For each product, please handle the required details, including: - Product title, description, price, and images - Stock quantity and product details - Product variants, categories, and tags Product images should be added by copying the image address from the web. Please ensure each Shopify listing is accurate, complete, and matches the Excel data.",
-   "author": "",
-   "created": 1796702380.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "6b15f33cc42eccc3",
-   "score": 4,
-   "matched": [
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/ecommerce/Shopify-commerce-Store-Setup-for",
-   "title": "Shopify E-commerce Store Setup for Ladies Fashion Boutique",
-   "text": "We are a ladies fashion boutique with a physical store in Melbourne, Australia, and we need a fully functional e-commerce website built on Shopify. The scope includes theme setup, product listings, and payment integration, with the store launched within 7 to 10 days. We would prefer a freelancer based in Melbourne so we can meet in person if required. The ideal freelancer has hands-on experience building Shopify stores, including theme customisation, product catalogue setup, and payment gateway integration, and a portfolio of fashion or retail stores.",
-   "author": "",
-   "created": 1796693380.0,
-   "extra": "תקציב: 500.0-1000.0 AUD",
-   "kind": "post",
-   "id": "6e8f037b2f17b58e",
-   "score": 6,
-   "matched": [
-    "website",
-    "e-commerce",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "תיק עבודות"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/payment-gateway-integration/commerce-App-Development",
-   "title": "E-commerce App Development",
-   "text": "I'm looking for an experienced developer to create a robust e-commerce application for selling physical products, like radios. The app should integrate seamlessly with an existing store system for managing products, prices, and orders. Key Features: - User-friendly product browsing and order placement - Secure online payment options (card/wallet) - Delivery status tracking Ideal Skills & Experience: - Proven experience in mobile app development - Strong background in e-commerce solutions - Familiarity with integrating apps with existing store systems - Expertise in implementing secure payment gateways - UI/UX design skills for an intuitive user experience Please provide examples of previous work and ensure your bid reflects the budget.",
-   "author": "",
-   "created": 1796725087.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "a03cbcaac74c0ad7",
-   "score": 4,
-   "matched": [
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/mysql/Fix-Node-Asterisk-Agent-Login",
-   "title": "Fix Node.js Asterisk Agent Login",
-   "text": "**Experienced Node.js / Asterisk Developer Required to Fix Existing Call Centre CRM Agent Login Issue** Project Description I am looking for an experienced software developer to troubleshoot and rectify an agent login/logout issue in an existing call-centre CRM application. The CRM is already developed and operational. I do not require a new application or a complete rewrite. I need someone who can understand the existing source code, identify the root cause and fix the issue with minimal changes. Current Problem Our call-centre agents are facing the following problem: - Agents can enter their username and password and initially access the agent portal. - After login, the system automatically redirects them back to the login screen. - When they try to log in again, the system displays **\"User Already Logged In\"**. - The issue occurs even when agents are not handling active calls. - Multiple agent accounts are affected. Existing Technology Used The application uses: - **Operating System:** CentOS Linux 7 - **Backend:** Node.js - **Frontend:** Next.js / React - **Database:** MySQL - **ORM:** Sequelize - **Telephony:** Asterisk PBX - **Telephony Integration:** Asterisk AMI - **Web Server:** Apache HTTP Server - **Communication:** Socket.IO - This is an existing legacy application. - I do NOT want a complete rewrite or redevelopment. - I do NOT want unnecessary software upgrades or changes to the existing server configuration. - Please do not modify unrelated settings or applicat",
-   "author": "",
-   "created": 1796723315.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "55e58f1d9069c844",
-   "score": 4,
-   "matched": [
-    "frontend"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/golang/Backend-Developer-For-dApp",
-   "title": "Go Backend Developer For dApp",
-   "text": "Overview We’re looking for a Golang backend developer to help build the core infrastructure behind a real-world asset tokenization platform. The work involves APIs, data systems, transaction services, integrations, and backend architecture that supports financial products at scale. This is a backend engineering role focused on performance, reliability, and clean system design. Prior blockchain experience is not required, but an interest in fintech or distributed systems is a plus. Responsibilities - Design and develop backend services using Go (Golang) - Build REST APIs and event-driven microservices - Integrate blockchain nodes and smart contracts (EVM-based) - Implement authentication, authorization, and role-based access control - Manage databases (MongoDB / PostgreSQL) - Optimize system performance, scalability, and reliability - Collaborate with frontend, blockchain, and DevOps teams - Write clean, testable, production-ready code Requirements - Strong proficiency in Go (Golang) - Experience building scalable backend systems - Solid understanding of APIs, microservices, and distributed systems - Experience with databases (MongoDB, PostgreSQL, or similar) - Knowledge of Docker and cloud environments - Familiarity with CI/CD pipelines - Comfortable working in a fully remote environment",
-   "author": "",
-   "created": 1796720614.0,
-   "extra": "תקציב: 50.0-None USD",
-   "kind": "post",
-   "id": "c4577147af367795",
-   "score": 4,
-   "matched": [
-    "frontend"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/rust/Rust-Backend-Developer-For-RWA",
-   "title": "Rust Backend Developer For an RWA Tokenization Platform",
-   "text": "Overview We’re looking for a Rust backend developer to help build the core infrastructure behind a real-world asset tokenization platform. The work involves APIs, data systems, transaction services, integrations, and backend architecture that supports financial products at scale. This is a backend engineering role focused on performance, reliability, and clean system design. Prior blockchain experience is not required, but an interest in fintech or distributed systems is a plus. What You’ll Work On - Build and maintain backend services using Rust - Design APIs and internal services powering the platform - Work on transaction processing, asset data pipelines, and platform integrations - Improve system performance, scalability, and reliability - Collaborate with frontend engineers, product teams, and infrastructure engineers - Participate in architecture discussions and technical planning - Write maintainable, well-tested code for production environments What We’re Looking For - 2+ years of backend development experience - Solid experience with Rust in production or serious personal/open-source projects - Strong understanding of APIs, backend architecture, and database design - Experience working with PostgreSQL or similar relational databases - Familiarity with async programming and concurrent systems - Comfortable working in Linux-based development environments - Good debugging and problem-solving skills - Able to work independently and communicate clearly within a small team",
-   "author": "",
-   "created": 1796720023.0,
-   "extra": "תקציב: 50.0-None USD",
-   "kind": "post",
-   "id": "8a696aa38936c1cb",
-   "score": 4,
-   "matched": [
-    "frontend"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/android/Agencies-looking-for-Fast-Reliable",
-   "title": "Agencies looking for Fast, Reliable and Affordable Software Development",
-   "text": "We need to connect with agencies who need fast, relaible and affordable software development. This can include marketing agencies, IT consultancies, and small, medium, and large businesses. We are willing to work with you on a fixed cost or profit sharing model. We provide custom web applications, mobile apps, and business automation tools that can streamline any business process. Please contact us only if you already have ready clients or requests on this platform. We are relatively new to this space and are looking for collaborators.",
-   "author": "",
-   "created": 1796718519.0,
-   "extra": "תקציב: 10000.0-10000000.0 INR",
-   "kind": "post",
-   "id": "7c28ef4ffe3e42f6",
-   "score": 4,
-   "matched": [
-    "web app"
-   ],
-   "categories": [
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/ai-video/Generated-commerce-Promotional-Video-for",
-   "title": "AI-Generated E-commerce Promotional Video for QOSHA Brand",
-   "text": "AI-Generated E-commerce Promotional Video for QOSHA Brand We are looking for an experienced AI video creator to produce a premium, realistic and engaging promotional video for our product, **Project Requirements:** - Create a professional AI-generated product advertisement. - Use the attached product images and creatives as visual references. - Showcase the product bottle, ingredients and key product features. - Include realistic lifestyle visuals, smooth transitions and cinematic product shots. - Add professional background music, text animations and voiceover. - Maintain consistent product branding, bottle design and label appearance. **Deliverables:** - 1 promotional video (30–45 seconds). - Vertical format (9:16) for Instagram Reels and Facebook Ads. - Full HD quality (1080 × 1920). - Final MP4 file. **Please Include in Your Proposal:** 1. Your previous AI video work or portfolio. 2. Your quotation for this project. 3. Estimated delivery time. 4. AI tools you will use. We are looking for high-quality, photorealistic visuals with a premium e-commerce advertising style. All product and health-related claims must follow the supplied approved content and applicable advertising policies. Skills Required Video Services Animation After Effects Video Production Video Editing AI Art Creation AI Content Creation AI Animation AI Video AI Video Editing",
-   "author": "",
-   "created": 1796714849.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "df12d4f20d8d6928",
-   "score": 4,
-   "matched": [
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "תיק עבודות"
-   ],
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%9F+%D7%A1%D7%99%D7%99+%D7%A1%D7%95%D7%A9%D7%99+%D7%91%D7%A8+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "סן סיי סושי בר",
-   "text": "מזון מהיר · באר שבע · 📞 ⁦+972 8627 2742⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 8627 2742",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "669d36d3d173b567",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%AA+%D7%94%D7%A2%D7%92%D7%9C+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "בית העגל",
-   "text": "מסעדה · באר שבע · 📞 ⁦086298048⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "086298048",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "0352dfc1362fa327",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Zer4u+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "Zer4u",
-   "text": "חנות פרחים · באר שבע · 📞 ⁦086274637⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "086274637",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חנות פרחים"
-   ],
-   "matched": [],
-   "id": "21dba9c8686e6e9f",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A6%D7%94+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "אצה",
-   "text": "מסעדה · באר שבע · 📞 ⁦086298081⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "086298081",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "0754d9503b950d2c",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A4%D7%A0%D7%99+%D7%94%D7%97%D7%9C%D7%95%D7%A5+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "אופני החלוץ",
-   "text": "bicycle · החלוץ 26 באר שבע · 📞 ⁦+97286274044⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97286274044",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "bicycle"
-   ],
-   "matched": [],
-   "id": "581b7a52e9656db0",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%91%D7%95+%D7%93%D7%90%D7%91%D7%99+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "אבו דאבי",
-   "text": "מסעדה · אלכסנדר ינאי 14 באר שבע · 📞 ⁦+97286325552⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97286325552",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "48eec2c50a47948c",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%95%D7%9C%D7%94+%D7%91%D7%A8+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "פולה בר",
-   "text": "בר · דרך מצדה 6 באר שבע · 📞 ⁦0546107177⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0546107177",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "90b34f27e51a75e5",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%95%D7%9E%D7%95+%D7%91%D7%A8+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "פומו בר",
-   "text": "בר · דרך מצדה 6 באר שבע · 📞 ⁦0534273099⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0534273099",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "67b8785318f7ff98",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%95%D7%96%D7%94+%D7%91%D7%A8+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "רוזה בר",
-   "text": "בר · דרך מצדה 6 באר שבע · 📞 ⁦0509040101⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0509040101",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "30b83765b926d3bd",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%AA%D7%9C%D7%95%D7%AA+%D7%A0%D7%95%D7%94+%D7%9E%D7%93%D7%91%D7%A8+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "משתלות נוה מדבר",
-   "text": "alcohol · הרצל 126 באר שבע · 📞 ⁦086276568⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "086276568",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "alcohol"
-   ],
-   "matched": [],
-   "id": "c80bcdfffc4f9972",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A6%D7%94+%D7%A9%D7%9E%D7%A9+20+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "פיצה שמש 20",
-   "text": "מזון מהיר · באר שבע · 📞 ⁦+972 8 855 5428⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 8 855 5428",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "5dbef47c58dcafed",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A0%D7%92%D7%A8%D7%99%D7%99%D7%AA+%D7%93%D7%A9%D7%95%D7%A4%D7%A8%D7%90+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "נגריית דשופרא",
-   "text": "רהיטים · הבדיל 34 באר שבע · 📞 ⁦0546558522⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0546558522",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "רהיטים"
-   ],
-   "matched": [],
-   "id": "f1113845e6f451d1",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90.%D7%A0.%D7%90+%D7%A4%D7%AA%D7%A8%D7%95%D7%A0%D7%95%D7%AA+%D7%9E%D7%96%D7%95%D7%9F+%D7%95%D7%A2%D7%95%D7%93+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "א.נ.א פתרונות מזון ועוד",
-   "text": "מכולת · באר שבע · 📞 ⁦+972 8 633 3307⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 8 633 3307",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכולת"
-   ],
-   "matched": [],
-   "id": "2a7747bd62de4d7a",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A6%D7%9C%D7%97%D7%95%D7%AA+%D7%9C%D7%95%D7%95%D7%99%D7%9F+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "צלחות לווין",
-   "text": "אלקטרוניקה · אוסקר שינדלר 24 באר שבע · 📞 ⁦+972522620891⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972522620891",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "אלקטרוניקה"
-   ],
-   "matched": [],
-   "id": "558b0530c533ab40",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%95%D7%A4%D7%A8-%D7%A4%D7%90%D7%A8%D7%9D+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "סופר-פארם",
-   "text": "בית מרקחת · באר שבע · 📞 ⁦+972 77 888 2970⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 77 888 2970",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית מרקחת"
-   ],
-   "matched": [],
-   "id": "9dbccfbd09667eda",
-   "found": 1796727517.5603933
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%95+%D7%A9%D7%9C+%D7%A9%D7%A0%D7%99%D7%A6%D7%9C+%D7%91%D7%90%D7%A8+%D7%A9%D7%91%D7%A2",
-   "title": "סיפורו של שניצל",
-   "text": "מזון מהיר · רינגלבלום באר שבע · 📞 ⁦+97286469982⁩",
-   "author": "",
-   "created": 1796727517.5603933,
-   "extra": "יש רק: www.facebook.com",
-   "kind": "business",
-   "phone": "+97286469982",
-   "score": 8,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "7ad4655a0106bbf0",
    "found": 1796727517.5603933
   }
  ]
