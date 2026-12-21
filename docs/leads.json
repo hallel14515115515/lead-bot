@@ -1,16 +1,991 @@
 {
- "updated": 1797812729.9190083,
+ "updated": 1797849774.6339948,
  "stats": {
   "reddit": 0,
-  "hackernews": 102,
+  "hackernews": 111,
   "freelancer": 250,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
   "apify_google_maps": 0,
-  "openstreetmap": 37
+  "openstreetmap": 0
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/content-strategy/Google-AdSense-Expert-Resolve-Low",
+   "title": "Google AdSense Expert – Resolve Low Value Content Rejection",
+   "text": "We are looking for a highly experienced Google AdSense specialist to help us obtain AdSense approval for our website. Our website offers a wide range of fully functional online conversion tools, including currencies, cryptocurrencies, precious metals and unit conversions. Despite continuous improvements and genuine user traffic, Google has rejected our website for \"Low Value Content\". We require: - A comprehensive manual audit of our live website. - Identification of the specific issues likely to be preventing AdSense approval. - Analysis of content quality, technical SEO, indexing and Google's ability to render our website. - Comparison with similar AdSense-approved conversion websites. - Detailed and actionable recommendations for our development team. - Assistance throughout the correction and resubmission process. - Communication with Google AdSense through official support channels, if available. We already have our own development team. We need an experienced consultant, not a developer or a generic content writer. Please specify: - Your experience resolving similar AdSense issues. - Examples of comparable websites you have successfully assisted. - Whether you have access to official Google support channels or work with a Google Certified Publishing Partner. - Your proposed budget and estimated timeline. For confidentiality reasons, the website URL will only be communicated to shortlisted candidates after we have reviewed their profiles, experience and references. We ar",
+   "author": "",
+   "created": 1797848980.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "1250bc69bfa68efe",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Personal-Portfolio-Website-for-Hiring",
+   "title": "Personal Portfolio Website for Hiring",
+   "text": "I need a personal website or portfolio that helps clients contact or hire me. The site should present my profile, work, and skills clearly in a professional, easy-to-navigate format. Please create a polished, responsive website with clear contact or hiring calls to action. The final deliverable should be ready to publish and work smoothly across desktop and mobile devices.",
+   "author": "",
+   "created": 1797848892.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "b208d40e06701928",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Customer-Booking-Order-Platform",
+   "title": "Customer Booking and Order Platform",
+   "text": "I need a responsive website and mobile app for my business where customers can manage their accounts, bookings, and orders in one place. Customers should be able to: - Book, change, or cancel appointments - View and track orders - Update their profile and account details - Pay online by card or digital wallet for bookings or orders The website and app should be easy to use, secure, and provide a smooth experience across mobile and desktop devices. Please include the necessary customer account features, booking and order management workflows, and online payment integration.",
+   "author": "",
+   "created": 1797848734.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "297996aca539cc42",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-site/SEO-Specialist-for-Shopify-Jewelry",
+   "title": "SEO Specialist for Shopify Jewelry Website – Long-Term Project",
+   "text": "We are Lustraa Luxe, an international fine jewelry brand specializing in lab-grown diamond and moissanite jewelry. We are looking for an experienced SEO specialist to manage our Shopify website's complete SEO and increase organic traffic, search rankings, and sales, primarily targeting the USA. Scope of Work: Complete website SEO audit On-page, off-page and technical SEO Keyword research and competitor analysis Product and collection page optimization SEO blog writing and publishing High-quality backlink building Google Search Console and GA4 management Google Merchant Center optimization Indexing and technical issue resolution International SEO AI Search Optimization (AEO & GEO) Weekly and monthly performance reporting Requirements: Proven Shopify and e-commerce SEO experience Experience targeting the US market Strong English content writing skills White-hat SEO practices only Ability to manage complete SEO independently We are looking for a reliable freelancer for long-term monthly collaboration. Please share your previous SEO projects, measurable results, proposed monthly strategy, deliverables, and monthly charges.",
+   "author": "",
+   "created": 1797848662.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "20d2fcf745df3f18",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Web-Developer-With-Strong-Network",
+   "title": "Web Developer With Strong Network",
+   "text": "I need a citizen of the US, UK, Canada, Australia, Ireland, or New Zealand who has 300+ LinkedIn connections and can collaborate with me on ongoing tech projects. The main work will involve website or web app development. You will also help provide project updates and collect client feedback during delivery. Please share your country of citizenship, LinkedIn connection count, relevant web development experience, and examples of websites or web apps you have worked on.",
+   "author": "",
+   "created": 1797848605.0,
+   "extra": "תקציב: 20000.0-50000.0 USD",
+   "kind": "post",
+   "id": "f4b4d173f7784ea5",
+   "score": 6,
+   "matched": [
+    "website",
+    "web app",
+    "web developer"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Photo-Editing-Website-Marketing",
+   "title": "Photo Editing Website and Marketing",
+   "text": "I need a complete website and social media marketing setup to sell my photo editing services online. The website should present my services clearly and allow customers to: - Upload photos for editing - Choose a package and pay online - Track their order and download finished photos I offer Portrait and beauty retouching, Product and online store photo editing, and Real estate and property photo editing. The site should make these services easy to understand, purchase, and manage from initial upload through final delivery. I also need social media marketing that promotes the services, builds visibility, and helps generate online orders. Please create a professional, user-friendly solution with a smooth customer journey and secure payment workflow.",
+   "author": "",
+   "created": 1797848363.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "217c4ea65819a6fc",
+   "score": 5,
+   "matched": [
+    "website",
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Professional-Business-Website-Design-40877550",
+   "title": "Professional Business Website Design",
+   "text": "I need a polished, user-friendly website for my professional or consulting service business. The website should clearly present information about my business and services, with a professional design that builds trust and makes it easy for visitors to understand what I offer. The site should include an About Us section, services pages or section, a photo gallery, and contact details. It should be responsive across desktop, tablet, and mobile devices, with clean navigation and a layout that is easy to update if needed. The final deliverable should be a complete, functional business website ready to publish.",
+   "author": "",
+   "created": 1797848045.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "5352afb1ed7b074c",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Healthcare-Appointment-Chat-Website",
+   "title": "Healthcare Appointment and Chat Website",
+   "text": "I need a healthcare assistant website that allows patients to book appointments and ask questions through Live chat with a healthcare assistant. The appointment booking flow should collect Symptoms and reason for the visit, helping us understand each patient’s needs before their appointment. The website should be clear, easy to use, and designed to make it simple for patients to access support and schedule care.",
+   "author": "",
+   "created": 1797847265.0,
+   "extra": "תקציב: 20000.0-50000.0 USD",
+   "kind": "post",
+   "id": "e2298bb022f3a2e5",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/blog-writing/Trust-Building-Website-Content",
+   "title": "Trust-Building Website Content",
+   "text": "I need original website pages or blog articles written from scratch to build trust with my audience by sharing useful, relevant information. The content should be clear, engaging, well-structured, and tailored to the intended readers. It should communicate ideas confidently while maintaining a natural, professional tone. Please deliver polished, ready-to-publish copy with accurate grammar and spelling.",
+   "author": "",
+   "created": 1797847202.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "eb9da2b03071716a",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/business-development/Global-Software-Project-Lead-Partners",
+   "title": "Global Software Project Lead Partners",
+   "text": "Business Development Partner – ERP & Software Development Projects We are Nexovara Technology, a Bangalore-based software development company looking to expand our client base globally. Our Services - ERP Development and Customization - .NET Core / ASP.NET Core Development - Angular and React Development - ERPNext / Frappe Customization - Website and Web Application Development - REST API Development and Integration - SQL Server Database Development - AI Integration and Business Automation - Mobile Application Development What We Are Looking For We are looking for Business Development Partners, Freelancers and Lead Generation Partners who can help us find genuine software development projects from clients worldwide. Your responsibilities will include: - Identifying potential clients and business opportunities. - Generating leads through LinkedIn, email, WhatsApp and other platforms. - Connecting with business owners and decision-makers. - Understanding basic client requirements. - Arranging client meetings and coordinating discussions with our technical team. - Helping convert potential opportunities into successful projects. Target Industries We are particularly interested in manufacturing companies, but we welcome projects from all industries, including startups, SMEs, traders, distributors and enterprises. We are open to working with clients globally, across all countries and regions.** Commission Structure - This is a purely commission-based partnership with no fixed mont",
+   "author": "",
+   "created": 1797847121.0,
+   "extra": "תקציב: 35000.0-50000.0 INR",
+   "kind": "post",
+   "id": "0f09c98eecf7a638",
+   "score": 5,
+   "matched": [
+    "website",
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Create-Five-WordPress-Location-Pages",
+   "title": "Create Five WordPress Location Pages",
+   "text": "I need five additional location pages added to my existing WordPress website. The pages should mostly follow the layout and content structure of the current location pages, with the relevant details updated for each new location. I will provide a separate written brief or document to use as the template and source for the required information. Each page should accurately include the city name, services offered, local customer reviews, photos, business hours, and contact details. Please build the pages cleanly in WordPress, keeping the styling and formatting consistent with the existing website.",
+   "author": "",
+   "created": 1797847116.0,
+   "extra": "תקציב: 20.0-250.0 GBP",
+   "kind": "post",
+   "id": "ee6207897aea1a4e",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/shopify-site/Austrian-Leather-Dropshipping-Store",
+   "title": "Austrian Leather Dropshipping Store",
+   "text": "I need a complete Shopify or online store website for a dropshipping business selling leather products in Austria, sourced from the 1688 website. The shop should be ready to launch as soon as possible. The brand should be designed primarily for men, with a polished and trustworthy look suitable for leather goods. Initial products will focus on: - Wallets and card holders - Bags and backpacks Please handle the full store setup, including branding, website design, product presentation, product texts, images, and essential shop content. The final result should be a professional, easy-to-navigate store with a consistent visual identity and product pages that are ready for customers in the Austrian market. No chines contect should be visbile in the pictures",
+   "author": "",
+   "created": 1797846961.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "3091f5062d2bb0f8",
+   "score": 6,
+   "matched": [
+    "website",
+    "online store",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-content-creation/Powered-Postcard-Catalog-Website",
+   "title": "AI-Powered Postcard Catalog Website",
+   "text": "I need a scalable website for cataloging and displaying at least 10,000 postcards. Each postcard must have its own public page, with advertising space prepared for Google ads or another suitable ad solution. Visitors should be able to browse through clickable menus and search or filter using all available postcard details, including place, country, state, year or period, publisher, card number, subject, motive, postcard type, condition, keywords, and the text written on the postcard. I need a private admin area that only I can access to upload, edit, and publish entries. Uploading should support drag-and-drop of both the front and back of each postcard. The system should use AI and OCR to analyze the images, read any legible handwritten or printed text, and generate suggested metadata and keywords. These AI-generated details must be saved for my review before anything is published, and I need to be able to edit or approve them. The upload workflow must also check for possible duplicates. If a matching postcard already exists, the system should notify me and ask whether I want to replace or discard the new entry. The final site should be easy to manage, fast to search, structured for SEO-friendly individual postcard pages, and designed to grow as the collection expands.",
+   "author": "",
+   "created": 1797845123.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "741d8d51ead0845d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Local-Service-Business-Website",
+   "title": "Local Service Business Website",
+   "text": "I need a website that presents my local service business clearly and professionally. The site should help visitors understand what I offer and make it easy for them to contact me. Please include clear contact details and the service area I cover. The finished website should be responsive, easy to navigate, and suitable for viewing on mobile, tablet, and desktop devices.",
+   "author": "",
+   "created": 1797844723.0,
+   "extra": "תקציב: 100.0-400.0 INR",
+   "kind": "post",
+   "id": "04f0395cb7d3252b",
+   "score": 6,
+   "matched": [
+    "need a website",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Modern-Dairy-Ecommerce-Website",
+   "title": "Modern Dairy Ecommerce Website",
+   "text": "I need a modern, user-friendly shopping website for selling physical dairy and sweet products online, including milk, ghee, milk powder, other dairy items, and sweets. Customers should be able to browse products, add items to their cart, securely complete purchases, and have orders shipped to locations across the country. The website should present products clearly, support an easy checkout flow, and work smoothly on mobile, tablet, and desktop devices. The completed website should include product categories, product pages, shopping cart functionality, checkout, order management, and nationwide shipping setup.",
+   "author": "",
+   "created": 1797844386.0,
+   "extra": "תקציב: 1500.0-3000.0 USD",
+   "kind": "post",
+   "id": "a35d9195a7e46ce3",
+   "score": 5,
+   "matched": [
+    "website",
+    "ecommerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/seo/Executive-Personal-Brand-Website",
+   "title": "Executive Personal Brand Website Copywriter",
+   "text": "I am looking for an experienced Website Copywriter / Personal Brand Content Strategist to develop complete, premium-quality website content for my executive portfolio. The objective is to establish a strong professional digital presence that positions me as a: Global Business & Transformation Leader | Talent & Workforce Strategy | AI & Digital Innovation | Technology & Product Advisory | Organizational Scaling | Executive Leadership | Training & Capability Development About My Professional Background I bring 16+ years of professional experience across: Global Talent Acquisition and Workforce Strategy. Executive Hiring and Leadership Recruitment. GCC/GDC Setup and Organizational Scaling. AI-Driven Talent Transformation. Technology and Product Advisory. Business Transformation and Organizational Development. Leadership Development, Coaching and Training. Scope of Work The selected freelancer will be responsible for developing complete website content, including: Homepage: Executive positioning, powerful headlines, introduction and value proposition. About Me: Premium executive biography, leadership journey and professional philosophy. Leadership Expertise: Core capabilities, professional strengths and leadership domains. Professional Experience: Career journey, achievements and business impact. AI & Digital Innovation: Technology, AI adoption and transformation perspectives. Leadership & Advisory: Executive leadership, strategic advisory and organizational transformation. Insig",
+   "author": "",
+   "created": 1797842468.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "abc7a9c47ca20205",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "תיק עבודות"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/wordpress-design/Long-Term-WordPress-Website-Expert",
+   "title": "Long-Term WordPress Website Expert",
+   "text": "I need ongoing WordPress support for building and redesigning websites. The work will include creating polished page designs and layouts, setting up forms, plugins, and required features, and ensuring each site is responsive, mobile-friendly, and optimized for fast loading. I need someone reliable who can handle WordPress projects efficiently and maintain consistent quality over the long term.",
+   "author": "",
+   "created": 1797841480.0,
+   "extra": "תקציב: 100.0-400.0 INR",
+   "kind": "post",
+   "id": "9f5147e12b1ec6c6",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-website-optimizer/Improve-Anchoram-Website-Speed",
+   "title": "Improve Anchoram Website Speed",
+   "text": "I need technical updates made to the Anchoram website, focused on improving its loading speed. Please review the current site, identify performance bottlenecks, and implement practical optimizations that improve page load times without affecting existing functionality or design. The work should include testing after the updates to confirm the website remains stable and loads noticeably faster.",
+   "author": "",
+   "created": 1797840564.0,
+   "extra": "תקציב: 1500.0-3000.0 AUD",
+   "kind": "post",
+   "id": "10d374e782cb772f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/php/Women-Empowerment-NGO-Website",
+   "title": "Women Empowerment NGO Website Development",
+   "text": "We are looking for an experienced, budget-friendly female WordPress developer to design and build the official website for Universal Art & Craft Research Institute (UACRI), a Kolkata-based NGO working in women empowerment, vocational skill training, art & craft heritage, and community welfare. ​In line with our mission of promoting women empowerment, we strongly encourage female freelancers (preferably from Kolkata / India) to apply. ​What is Already Ready: ​Domain and Hosting are already set up. ​Logo, brand colors, and basic content structure are ready.",
+   "author": "",
+   "created": 1797838529.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "28bb1594c6bc5a24",
+   "score": 5,
+   "matched": [
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/Local-Lead-Generation-for-Rescue",
+   "title": "Local Lead Generation for EV Rescue",
+   "text": "Apex EV Rescue provides mobile EV charging and roadside assistance in Murrieta, Temecula and Menifee. We’re hiring for an initial 30-day organic customer acquisition pilot, with a target of $100–$150 USD all-inclusive. The longer-term goal is 6–9 paying customers per week, not a guarantee. Show measurable progress in the first month. Own accountability across all 20 existing channels, but put daily execution where it can generate business. Prioritize Google Business Profile and Maps, local search, and approved hands-on referral outreach to dealerships, hotels, towing dispatch and other relevant partners. Create or publish content where it serves acquisition; no posting quota across all 20. Keep a daily log of completed work with links or other evidence, channel status and blockers. Resolve supported access or publishing issues, flag owner-only or ineligible channels, and use our existing website, scheduler and CRM without rebuilding them. Track source → qualified inquiry → booked/completed rescue → verified paid revenue, and report weekly. Independent specialists and agencies are welcome. You may use your team and tools with one named lead accountable for the work. No ad spend, paid add-ons, unapproved software charges or account/data access commitments. Reply with one dated comparable organic result and your role, what you would do in the first 48 hours and each week, realistic lead and booking milestones with assumptions, one additional acquisition idea, and your best fixed",
+   "author": "",
+   "created": 1797838450.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "b3652e215fc1b31a",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-analytics/SEO-SPECIALIST-40877341",
+   "title": "SEO SPECIALIST",
+   "text": "I need to improve my search rankings, increase organic traffic, generate more enquiries, and strengthen visibility in local Google Search and Google Maps across several nearby cities or towns. The work includes a full website audit and resolution of technical and on-page SEO issues, high-intent keyword research, competitor analysis, and optimisation of pages, meta tags, content, and internal linking across all main services or products. I also need a sustainable backlink strategy and local SEO improvements that support stronger local search performance. Please use Google Search Console, GA4, and tools such as Ahrefs or SEMrush to monitor results and provide clear monthly progress updates covering rankings, traffic, and lead-focused performance. Please share relevant examples, past ranking results, or case studies that demonstrate your SEO experience. Clear communication and reliable delivery are important.",
+   "author": "",
+   "created": 1797837217.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "0ee8ad3961e9f37b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/business-development/Software-Project-Client-Acquisition",
+   "title": "Software Project Client Acquisition Partners",
+   "text": "We are an emerging software development agency based in India, seeking motivated Business Development Partners, Sales Professionals and Client Acquisition Specialists to help us acquire domestic and international software development projects. **Our Services:** - Website design and development - Full-stack web application development - Mobile application development - Custom business management software - E-commerce and SaaS development - API development and integration - Website enhancements and SEO **Your Responsibilities:** - Identify and connect with potential business clients. - Generate qualified leads with genuine project requirements. - Facilitate client introductions and business negotiations. - Help convert potential leads into confirmed, paying clients. **What We Offer:** - Attractive commissions ranging from 15% to 30% per successfully acquired project, based on deal value, involvement and performance. - No maximum earning limit. - Flexible, fully remote collaboration. - Technical support, project demonstrations and portfolio assistance. - Long-term partnership opportunities for high-performing individuals. - Our technical team handles development, testing and project delivery. This is a performance-based partnership with no fixed salary. Commissions will be agreed before project execution and paid against successfully received client payments through Freelancer.com milestones. We welcome sales professionals, independent consultants, IT project brokers and individ",
+   "author": "",
+   "created": 1797837201.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "a3e020b9bd515ef9",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "web app"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "תיק עבודות",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/lead-generation/Freelance-Digital-Marketing-Sales",
+   "title": "Freelance Digital Marketing Sales Executive",
+   "text": "# Freelance Sales & Marketing Executive – Digital Marketing Agency **Company:** Digital Marketing Agency **Job Type:** Freelance / Remote **Experience:** 0–2 Years (Freshers can also apply) **Compensation:** Performance-Based / Commission-Based (Negotiable) ### About the Opportunity We are looking for an enthusiastic and result-oriented Freelance Sales & Marketing Executive to help our digital marketing agency expand its client base and generate new business opportunities. The ideal candidate should have good communication, negotiation and client-handling skills, along with an interest in sales and digital marketing. ### Key Responsibilities - Identify and approach potential clients who may require digital marketing services. - Generate leads through social media, LinkedIn, online platforms and other channels. - Connect with businesses, startups and entrepreneurs to introduce our services. - Promote services such as social media management, SEO, website development, paid advertising and branding. - Understand client requirements and communicate suitable service offerings. - Follow up with prospective clients and convert leads into paying customers. - Maintain records of leads, follow-ups and client interactions. ### Requirements - Good verbal and written communication skills. - Basic understanding of sales, marketing and digital marketing services. - Ability to generate leads and build client relationships. - Confidence in pitching services and negotiating with clients. - Sel",
+   "author": "",
+   "created": 1797836952.0,
+   "extra": "תקציב: 6000.0-10000.0 INR",
+   "kind": "post",
+   "id": "6d06d1fa107df2bd",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/full-stack-development/Nonprofit-Website-Mobile-App",
+   "title": "Nonprofit Website and Mobile App",
+   "text": "I need an end-to-end website and mobile app built for a nonprofit religious and spiritual initiative. The platform should provide a clear, welcoming experience across web and mobile, with user account creation and sign-in functionality. I need the full development process handled, from planning and design through development, testing, and deployment. The final deliverables should include a responsive website, a mobile app for the appropriate platforms, secure authentication, and source files/documentation needed to manage the platform after launch.",
+   "author": "",
+   "created": 1797836169.0,
+   "extra": "תקציב: 75000.0-150000.0 INR",
+   "kind": "post",
+   "id": "1994247538f17a19",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/php/Need-Fresh-Scraped-Data-Provider",
+   "title": "Need Fresh Scraped B2B Data Provider -- 2",
+   "text": "Here’s a clear Freelancer post focused on buying fresh scraped data, not hiring someone to build a scraper: Looking for B2B Data Provider — Payment Only for New Records I am looking for an experienced data provider / web scraping professional who can supply fresh, high-quality B2B business data. Important: I am NOT looking for someone to build a scraper or scraping software. I am looking to purchase the already scraped and cleaned data from you. Current Database I already have approximately 4.7 million records. Because of this, I will pay only for genuinely new records that are not already present in my database. Payment $1,000 per 1 million new records Payment is based on the number of unique, usable records delivered after deduplication against my existing 4.7M database. Requirements * B2B/company data * Fresh records only * Must come from legitimate/publicly available sources * Good data quality and accuracy * No excessive duplicates * Data should be properly structured * Source transparency is required * You should be able to consistently provide large volumes of data Data Fields Depending on the source/category, records may include: * Company name * Website * Business email * Phone number * Address * Postal code * City * Industry/category * Other available business information How It Works 1. You provide a sample of your data. 2. I compare it against my existing 4.7M records. 3. We determine the percentage/volume of genuinely new records. 4. Payment is made based on new ",
+   "author": "",
+   "created": 1797831658.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "553d15668e7b15f5",
+   "score": 8,
+   "matched": [
+    "looking for someone to build",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-entry/Modern-Responsive-Business-Website",
+   "title": "Modern Responsive Business Website Development",
+   "text": "I need a professional, modern, and responsive website for my client. The website should have an attractive design, easy navigation, and work smoothly on mobile, tablet, and desktop. I want to create a beautiful website with sections such as Home, About Us, Services, Achievements, Awards, Gallery, and Contact Us. The website should be user-friendly, visually appealing, fast-loading, and SEO-friendly. I also want the option to update content, images, and information whenever needed.",
+   "author": "",
+   "created": 1797831125.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "9b3d246b7a8a5dea",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/keyword-research/SEO-for-More-Qualified-Leads",
+   "title": "SEO for More Qualified Leads",
+   "text": "I need SEO for my professional or business service website, with the main goal of generating more enquiries or sales. The initial SEO work should focus on my main services or products, including keyword research, on-page optimisation, content recommendations, and technical improvements where needed. I want a clear strategy that targets relevant search terms and improves the visibility of the pages most likely to convert visitors into leads or customers. Please provide actionable recommendations and implement the agreed SEO improvements on the website.",
+   "author": "",
+   "created": 1797830981.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "8ef5071d9c0d57cd",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/nextjs/Update-Images-Website-Content",
+   "title": "Update Images and Website Content",
+   "text": "I need ongoing maintenance for my current website, with an immediate focus on adding additional images to existing pages such as the home or services page. The work will include updating text, images, and page content while keeping the site visually consistent, responsive, and working correctly across desktop and mobile devices. The website is built with Next.js, React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Git, and GitHub, so changes should follow the existing codebase and deployment workflow. Please ensure all new images are properly optimized for web performance and integrated cleanly without affecting page layout, routing, or static deployment.",
+   "author": "",
+   "created": 1797830181.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "4780c3322d90d05b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/security-auditing/Secure-Website-Online-Accounts",
+   "title": "Secure Website and Online Accounts",
+   "text": "I need an ethical cybersecurity specialist to assess and strengthen both my website or web application and online accounts. The work should focus on identifying vulnerabilities, applying practical security improvements, and helping prevent unauthorized access. The accounts in scope include: - Email accounts - Social media accounts - Business tools such as payment, hosting, or cloud accounts Please use authorized, ethical security-testing methods only. I expect clear findings, recommended fixes, and support implementing the necessary protections for the website and accounts.",
+   "author": "",
+   "created": 1797830081.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "b076062e59c91416",
+   "score": 5,
+   "matched": [
+    "website",
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-developmet/High-Volume-Authorized-Search-Scraper",
+   "title": "High-Volume Authorized Search Scraper",
+   "text": "I need a high-performance scraper tool that accepts a keyword input, submits searches on an authorized website, and captures all available result fields and downloadable files. The tool must support more than 5 lakh requests per day, use rotating IP addresses where appropriate, and return each search result in under 2 seconds. The solution to also bypass the text captcha",
+   "author": "",
+   "created": 1797829914.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "cecc8eded9f27d5b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Reinstate-Google-Ads-Account",
+   "title": "Reinstate Google Ads Account Legitimately",
+   "text": "I own a family-run restaurant chain in the UAE with several dine-in branches. Every branch is verified on Google Business Profile, and we have our own official website. Our Google Ads account has been suspended under the \"Unacceptable Business Practices\" policy. Google hasn't said what specifically triggered it. We're a real, licensed restaurant business and only advertise our own branches and menu. Account setup: The ads account is managed from my personal Gmail, not a business or Workspace email. The same Gmail also has two older Google Ads accounts, and both are now cancelled. What I've already tried: Appeal 1: explained the business and offered our trade licence and owner ID. Rejected. Appeal 2: fixed a failed payment caused by insufficient funds and changed the payment method, then appealed again. Rejected. Appeal 3: found that the payment method in Google Ads didn't match the one in our Google payments profile, fixed it so they match, and appealed again. Rejected within about an hour. Each rejection was the same generic message, \"still in violation,\" with no specific reason. I haven't opened any new accounts, and I won't. What I need: Someone with proven experience getting Google Ads suspensions lifted, especially \"Unacceptable Business Practices\" cases Audit the account, website, payment profile and business details to find the likely trigger Help me reach Google Ads support or a policy specialist and escalate for a manual review Guide me through advertiser verificatio",
+   "author": "",
+   "created": 1797827559.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "0c8d8928ee86bffe",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "מסעדה/אוכל"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-collection/Data-Scraping-Web-Excel",
+   "title": "Data Scraping: Web to Excel",
+   "text": "I need contact details scraped from one specific website and organized into an Excel file. The details should include names, email addresses, and phone numbers. Requirements: - Proficient in data scraping tools and techniques - Experience with Excel for data organization - Attention to detail to ensure accuracy Ideal Skills: - Web scraping expertise - Excel proficiency - Data accuracy and validation Please provide samples of similar work done.",
+   "author": "",
+   "created": 1797827523.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "d2a7fa97cd601060",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/internet-marketing/Off-Page-SEO-Link-Building-40877099",
+   "title": "Off-Page SEO & Link Building Specialist Required – USA (20 Keywords)",
+   "text": "1. On-Page SEO - Audit all 20 target landing pages. - Provide recommendations for meta tags, headings, content and internal linking. - Technical SEO audit and recommendations. - Competitor and keyword analysis. - No content writing or website modifications required. 2. Off-Page SEO - Minimum 2 backlinks per keyword per week. avoid social book marking completely - Minimum 40 backlinks weekly and 160 monthly. - Articles, keywords and target URLs will be provided by us. 3. Backlink Distribution - 50%: High DA websites (DA 50+) – 80 backlinks. - 30%: USA-based websites – 48 backlinks. - 20%: Industrial and engineering websites – 32 backlinks. 4. Backlink Guidelines - Genuine organic traffic and indexed websites. - Preference for contextual dofollow backlinks and unique referring domains. - No PBNs, spam, automated submissions or low-quality websites. - Paid placements require prior approval. - Only live and verifiable backlinks will be counted. 5. Reporting - Weekly backlink report with URL, DA/DR, traffic, country, anchor text and target keyword. - Weekly keyword rankings on Google US. - Monthly organic traffic and ranking performance report. - Monthly on-page and technical SEO recommendations.",
+   "author": "",
+   "created": 1797827490.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "bb23245af71c5d5c",
+   "score": 5,
+   "matched": [
+    "website",
+    "landing page"
+   ],
+   "categories": [
+    "דף נחיתה"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-extraction/Extract-Online-price-data",
+   "title": "Extract Online price data",
+   "text": "I need market data information extracted from NSE website and compiled into a clean, accurate data file. For Nifty options for strike prices from 22000 to 28000 for the last 2 months expiry, for both PE and CE. each stike price data should be exported individually and saved in a folder with the description of trhe export For each product, the final file must include: - Product name - Price - Stock level - Product code -etc.. Please ensure the extracted data matches the source website accurately and is organized in a format that is easy to review and use.",
+   "author": "",
+   "created": 1797825646.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "5b11b963d9585c94",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/graphic-design/Responsive-Website-Mobile-Friendly",
+   "title": "Responsive Website and Mobile-Friendly Application for Service Access and Task Automation",
+   "text": "We need a responsive website and a mobile-friendly application that make it easier for our users to access our services, find information, and complete tasks efficiently. Deliverables include a modern homepage, an about page, a services or product page, user registration and login, a dashboard, and a contact page. Key features include easy navigation, secure user accounts, real-time updates, automation tools, and an admin dashboard to manage the platform. The design should be simple, professional, and easy to use on desktop and mobile. We are looking for a freelancer with experience in responsive web design, mobile app development, secure authentication, and admin dashboard development. We would also like regular progress updates during development, with a target completion within one week.",
+   "author": "",
+   "created": 1797823502.0,
+   "extra": "תקציב: 375.0-750.0 USD",
+   "kind": "post",
+   "id": "5e0624062f74d8c9",
+   "score": 5,
+   "matched": [
+    "website",
+    "web design"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/squarespace/Luxury-Squarespace-Website-Refresh",
+   "title": "Luxury Squarespace Website Refresh",
+   "text": "I want to refresh my existing Squarespace website so it feels more professional, upscale, and visually polished. The main goal is to help visitors learn about my brand and view my work through a clear, engaging experience. The biggest improvements are needed in the overall look, including colors, fonts, layout, and visual consistency, as well as the brand story, wording, and page content. I want the refreshed site to have a Luxury and elegant style while still feeling easy to navigate and authentic to my brand. Please work within Squarespace and provide a cohesive redesign that elevates the presentation of my content and work.",
+   "author": "",
+   "created": 1797822004.0,
+   "extra": "תקציב: 750.0-1500.0 USD",
+   "kind": "post",
+   "id": "b918ee7bfd6bf701",
+   "score": 5,
+   "matched": [
+    "website",
+    "squarespace"
+   ],
+   "categories": [
+    "וויקס/סקוורספייס",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/Shopify-Website-Digital-Marketing",
+   "title": "Shopify Website & Digital Marketing – Australian Smart Toilet Brand",
+   "text": "I am launching a new smart toilet brand in Australia and need to build an e-commerce presence that can generate sales from day one. The work includes creating a polished, conversion-focused Shopify store and developing a practical launch marketing plan that introduces the product, builds desire, demonstrates value, and drives online orders. The store should present the brand as modern, premium and trustworthy while clearly communicating the product benefits, features and reasons to buy. I need support with Shopify design and development, e-commerce setup, conversion-focused product presentation, and the foundations needed for a smooth customer purchase journey. The launch campaign should prioritise Google Search and Shopping ads, along with Facebook and Instagram ads. I want an approach that balances immediate sales activity with brand awareness, using compelling creative, clear messaging and commercial thinking to help a new consumer brand compete in the Australian market. Please include relevant examples of Shopify websites you have developed and marketing campaigns you have managed, plus a brief, tailored outline of how you would approach the website build and launch campaign. Generic proposals will not be considered.",
+   "author": "",
+   "created": 1797820418.0,
+   "extra": "תקציב: 250.0-750.0 AUD",
+   "kind": "post",
+   "id": "220364bb58736758",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-integration/WhatsApp-Setup-WhatsApp-Integration-40876328",
+   "title": "WhatsApp Setup - WhatsApp Integration Expert Needed – Kommo CRM, Meta Business API, QR Code & Multi-Number Setup",
+   "text": "I need my WhatsApp account set up to receive and manage customer orders from our peptide business efficiently. We are looking for an experienced WhatsApp integration specialist to help us troubleshoot, configure and optimize our customer communication infrastructure using Kommo CRM. We currently have two or more WhatsApp numbers and need a reliable, secure and scalable solution for managing multiple numbers, customer conversations and future automations. Please connect WhatsApp to my promotion system through: - Website contact buttons and chat links. - A customer list for marketing messages - Diagnose and resolve the existing Meta Business account restriction through official procedures. - Assist with Meta Business verification. - Evaluate the compatibility of WhatsApp Business API and QR Code integrations. - Configure multiple WhatsApp numbers within Kommo CRM. - Preserve existing WhatsApp conversations and mobile functionality. - Configure lead distribution and customer service pipelines. - Evaluate AnyLinga and alternative WhatsApp integration providers. - Configure automated replies, chatbots and AI-assisted customer support. - Review account security, data privacy and platform compliance. - Recommend the most reliable and cost-effective long-term solution. The setup should be professional, easy for customers to use, and ready to support order.",
+   "author": "",
+   "created": 1797817744.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "9bbba090d3e4f6e0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/email-marketing/Complete-Investor-Portal-Automation",
+   "title": "Complete Investor Portal and AI Automation -- 2",
+   "text": "SENIOR FULL-STACK DEVELOPER / AI AUTOMATION & DIGITAL CAMPAIGN SPECIALIST Complete an existing adventure-hospitality website, investor portal and campaign platform PROJECT OVERVIEW We are seeking an experienced full-stack developer or small multidisciplinary team to complete an existing website and integrated marketing, CRM, investor-relations and AI automation platform for an adventure-driven hospitality and real estate development company focused on premier outdoor destinations. The public website, investor and owner/admin dashboards, and portions of the email and contractor systems are already developed. This is NOT a ground-up website build. The successful applicant must review the existing GitHub repository, preserve working functionality, identify unfinished features and complete, integrate, test and deploy the remaining work. SCOPE OF WORK 1. WEBSITE & INVESTOR EXPERIENCE • Complete outstanding public website corrections, branding, mobile responsiveness, loading speed, media optimization, metadata and calls to action. • Provide structured admin editing of titles, descriptions, financial figures, imagery and videos without disrupting the website layout. • Complete the two existing campaign pathways: Campaign 1 — Lending; Campaign 2 — Direct Property Acquisition (\"Buy Now\"). • Complete the five-stage investor experience: Investment Highlights, NDA, Maps, Financials and Due Diligence. Display progress with the existing one-to-five gold-coin markers. • Enable administrator",
+   "author": "",
+   "created": 1797815304.0,
+   "extra": "תקציב: 5000.0-10000.0 USD",
+   "kind": "post",
+   "id": "b6f541bc47855865",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/wordpress-design/WordPress-Theme-Setup-Launch",
+   "title": "WordPress Theme Setup and Launch",
+   "text": "I recently bought a WordPress theme and need a developer to install it on my hosting, customize it with my logo, colors, and content, and get it live on my main domain. Once you handle the DNS setup and check that everything works smoothly on mobile and desktop, just send over the updated logins so I can make simple edits later.",
+   "author": "",
+   "created": 1797831619.0,
+   "extra": "תקציב: 2.0-8.0 USD",
+   "kind": "post",
+   "id": "11b420a1be919ac4",
+   "score": 4,
+   "matched": [
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/seo/SEO-Deep-Dive-Growth-Package",
+   "title": "SEO Deep Dive & Growth Package — Proposal Wanted for Australian Vinyl Record Store",
+   "text": "We run Crimson Vinyl (crimsonvinyl.com), an Australian vinyl record store on WordPress/WooCommerce, specialising in rock and heavy metal. We're comparing SEO providers for an ongoing package, and we're choosing based on the quality of your analysis — so every proposal must include a full deep-dive audit report of our site. We are selecting a provider for ongoing work starting in January, and the winning provider will implement from their own audit. Your proposal report must include: 1. Our full backlink profile: referring domains, authority scores, anchor text, dofollow/nofollow breakdown 2. Backlink gap against our competitors: bondirecords.com, utopia.com.au, heathenrecords.com.au, funkyduckvinyl.com, discrepancy-records.com.au 3. Keyword gap (Australia): the keywords we're missing and weak on, with volumes and difficulty 4. Our current organic keyword rankings and our competitors' top pages 5. A full site audit: errors and warnings with the affected URLs 6. Broken backlinks pointing at our site 7. Your recommended package: what you'd fix first, in what order, and your price No site access is provided at proposal stage — external analysis only. Proposals with generic or template reports will be ignored; we can tell. The strongest report wins the conversation.",
+   "author": "",
+   "created": 1797814387.0,
+   "extra": "תקציב: 30.0-250.0 AUD",
+   "kind": "post",
+   "id": "6aa4f43ee379e0fb",
+   "score": 5,
+   "matched": [
+    "wordpress",
+    "woocommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-developmet/Marketplace-Zoho-Desk-Integration",
+   "title": "Marketplace-to-Zoho Desk Integration Specialist",
+   "text": "We are looking for an experienced developer or team to connect several marketplaces to Zoho Desk, so that our client's support team can handle all marketplace customer requests from one place. CONTEXT The client sells on multiple marketplaces, managed through ChannelEngine. Buyer messages are currently handled separately on each platform. We are setting up Zoho Desk as the central support tool. We need a specialist for the marketplace part only. MARKETPLACES IN SCOPE - Amazon - eBay - Mirakl-based marketplaces (Decathlon, Leroy Merlin, etc.) - Kaufland - Privalia - Temu (feasibility to be confirmed: we do not have the technical documentation yet) WHAT THE INTEGRATION MUST DO 1. Create a Zoho Desk ticket automatically for each new buyer message or support request. 2. Add follow-up messages to the existing ticket, without duplicates. 3. Send agents' replies from Zoho Desk back to the buyer on the original marketplace, where the platform allows it. 4. Include key data in each ticket: marketplace, order number, customer reference, message history and attachments, where available. 5. Make ticket content usable by Zoho Zia, which will automate first-level support. 6. Support SLA tracking by recording the original message time and any marketplace response deadline available. 7. Log errors, retry failed calls and send alerts when a sync fails. 8. Allow new marketplaces to be added later without rebuilding the solution. OUT OF SCOPE (handled by our team) - Shopify integration - Zoho D",
+   "author": "",
+   "created": 1797849171.0,
+   "extra": "תקציב: 3000.0-5000.0 EUR",
+   "kind": "post",
+   "id": "b89ce54d32dc3a5a",
+   "score": 4,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Custom-Surfboard-Laminate-Shopify-Store",
+   "title": "Custom Surfboard Laminate Shopify Store",
+   "text": "I need a Shopify e-commerce site focused on custom surfboard laminate designs. The site should showcase available designs and make it easy for customers to submit order inquiries for custom laminate work. The finished store should have a clean, visually engaging layout that suits the surfboard and surf culture market, with product or design pages that clearly present laminate options and an inquiry process for customers interested in placing a custom order.",
+   "author": "",
+   "created": 1797836858.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "0ed930e5b0bada50",
+   "score": 7,
+   "matched": [
+    "need a shopify",
+    "e-commerce",
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/google-ads/Brand-awareness-sales",
+   "title": "Brand awareness and sales",
+   "text": "I have a brand-new Shopify apparel store and need to bring in relevant customers through organic search and paid advertising. I want to focus on Google Search and Shopping Ads alongside Meta advertising. The main goals are to generate my first sales while also building brand awareness for the store. I need SEO support and managing campaigns, targeting the right audiences, creating effective ad messaging, and tracking performance so we can optimize toward sales and visibility.",
+   "author": "",
+   "created": 1797831071.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "e729d8f02007c27d",
+   "score": 4,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/penetration-testing/Report-for-IMDA-PSG-Vendor",
+   "title": "VA/PT Report for IMDA PSG Vendor Application",
+   "text": "Singapore Based. We need a vulnerability assessment and penetration test performed by an individual certified and licensed penetration tester to support our IMDA PSG vendor application. The scope includes our web application (36 pages, 4 user roles, multi-tenant architecture), our APIs, one Alibaba Cloud server, a review of our Alibaba Cloud configuration, and an optional assessment of our AI chatbot. We would like the work to start in early January 2027 and deliver a report suitable for the IMDA PSG submission.",
+   "author": "",
+   "created": 1797844858.0,
+   "extra": "תקציב: 3000.0-5000.0 SGD",
+   "kind": "post",
+   "id": "09583ac21b83c56d",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/java/MERN-Stack-Web-App-Development-40875248",
+   "title": "MERN Stack Web App Development - 19/12/2026 12:38 EST",
+   "text": "I’m building a production-ready web application and need a full-stack partner who is comfortable owning every layer of the MERN stack. The project already has a rough feature map and wireframes; what’s missing is the hands-on coding expertise to turn them into a secure, performant product. Here’s how we’ll work together: • Front end: Set up a modern React codebase (hooks, functional components, React Router) that cleanly consumes our APIs, handles state predictably, and renders a responsive UI. • Back end: Design and implement RESTful endpoints in Node.js with Express, structured for easy future expansion. • Database: Model and optimise data in MongoDB, including indexing strategies for speed and scalability. • Integration & quality: Connect the layers, write meaningful unit / integration tests, and automate builds through Git-based CI/CD so each push is instantly testable on a staging server. You’ll have direct access to Figma designs and a shared Trello board for task tracking. Clear, frequent commits are essential; I review code daily. When you submit your bid, focus on the experience that proves you’ve delivered similar MERN applications—from early architecture decisions through deployment. Links to live projects or GitHub repos speak louder than long proposals. I’m ready to start as soon as I find the right match, and I’m available for fast feedback throughout the sprint cycle.",
+   "author": "",
+   "created": 1797841640.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "cb736970fed2fd5c",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/docker/Document-Text-Editing-Web-App",
+   "title": "AI Document Text Editing Web App",
+   "text": "AI Vision Developer Needed to Build Custom Document & Image Text-Editing Web App Project Overview We are looking for an experienced Machine Learning to build a custom web-based tool that detects, erases, and replaces text inside scanned documents and complex card layouts while preserving the exact original font style, color, print grain, and background patterns. Core Requirements & Pipeline The application should take an uploaded image (JPG, PNG, or flattened PDF) and run an automated + interactive editing workflow: 1. Text Detection & Bounding Boxes: Implement high-accuracy OCR/text detection (e.g., PaddleOCR or docTR) to identify text regions—including small text and text over gradients or patterned backgrounds—plus allow manual bounding-box selection on a canvas. 2. Background Inpainting: Use an inpainting model (such as LaMa / IOPaint) to cleanly remove selected text while reconstructing underlying textures, gradients, and repeating patterns without smudging. 3. Style-Matched Text Rendering: Integrate a scene-text editing model (such as AnyText, TextCtrl, or a custom font-matching + noise-blending pipeline) so newly entered text seamlessly matches the original typeface, weight, perspective, and compression noise. 4. Interactive Web Interface: Build a clean, responsive frontend canvas (React/Next.js with Fabric.js or Konva.js) connected to a Python backend (FastAPI) where users can click any text line, type replacement text, fine-tune alignment/opacity, and export the fina",
+   "author": "",
+   "created": 1797837946.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "9ec89d69330fd87b",
+   "score": 5,
+   "matched": [
+    "web app",
+    "frontend"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-developmet/Responsive-CRM-Web-Application",
+   "title": "Responsive CRM Web Application Development",
+   "text": "I need a professional, responsive CRM web application to manage customers, leads, sales activities, follow-ups, and core business operations across desktop and mobile devices. The system must include secure login and role-based access for Admin, sales manager, and sales representative users. I need an admin dashboard with clear visibility into customer records, leads, tasks, activities, sales performance, reports, and analytics. Lead management should support status tracking through these pipeline stages: - New lead - Contacted - Qualified - Proposal sent - Won/lost Users should be able to create and manage follow-ups, tasks, and sales activities, with reminders delivered through mobile notifications, email, and inside the CRM dashboard. The application should use a secure database and API integration, with a clean, intuitive interface that works reliably on both mobile and desktop screens. Please outline your recommended development approach, expected timeline, technology stack, and total project cost.",
+   "author": "",
+   "created": 1797834524.0,
+   "extra": "תקציב: 400.0-750.0 INR",
+   "kind": "post",
+   "id": "fe9eb3d1a3d5c70b",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Full-Stack-Web-App-Review",
+   "title": "Full-Stack Web App Review",
+   "text": "I need a comprehensive technical review of my recently developed web application. Please evaluate its functionality, overall performance, UI/UX, responsiveness, cross-browser compatibility, and any potential bugs or technical issues. I also want constructive, actionable feedback on optimization opportunities and improvements that would help make the application more production-ready. Please clearly explain any findings and provide practical recommendations for resolving them.",
+   "author": "",
+   "created": 1797828176.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "e8a92a8b0ce28f3c",
+   "score": 4,
+   "matched": [
+    "web app"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1797849774.6339948
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/web-design/Local-Cleaning-Website-With-Quotes",
@@ -28797,981 +29772,6 @@
    "categories": [
     "אפליקציית ווב"
    ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/woocommerce/Premium-WooCommerce-Boutique-Shopping",
-   "title": "Premium WooCommerce Boutique Shopping Page",
-   "text": "Project: Create a Premium Shopping Page for NOW (No Ordinary Women) We are looking for an experienced WordPress / WooCommerce developer to create a dedicated, premium-looking shopping page for our brand, NOW (No Ordinary Women). Our existing website: nordinarywomen.com Our website is already built on WordPress and WooCommerce. We want to create a separate, curated shopping page featuring selected products that are currently not listed on our main website. Scope of Work: 1. Design a premium, visually appealing shopping page that matches our brand identity. 2. Showcase selected products with high-quality images, descriptions and pricing. 3. Include product variations such as sizes and colours, wherever applicable. 4. Enable customers to select products and add them to their shopping cart. 5. Integrate our existing payment gateway for seamless online payments. 6. Set up the complete checkout process, including customer details, shipping address and order confirmation. 7. Ensure the page is fully mobile-friendly and optimised for Instagram traffic. 8. Create a dedicated URL that we can link directly to our Instagram bio. 9. Ensure orders are captured and managed through our existing WooCommerce dashboard. Important: * This should be a dedicated shopping page, separate from our regular website catalogue. * We want a premium boutique-style shopping experience, not a basic product listing page. * We prefer to use our existing WordPress and WooCommerce infrastructure rather than buil",
-   "author": "",
-   "created": 1796749118.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "113c1292a820ce9d",
-   "score": 6,
-   "matched": [
-    "website",
-    "wordpress",
-    "woocommerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "וורדפרס",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Online-Store-Website-Development-40856770",
-   "title": "Online Store Website Development",
-   "text": "I need a new website built to sell products online. The site should be easy for customers to browse, search for products, add items to a cart, and complete purchases securely. Please create a professional, mobile-friendly ecommerce website with a clear layout and straightforward product management. I would also like guidance on the best platform and setup for ongoing updates.",
-   "author": "",
-   "created": 1796748873.0,
-   "extra": "תקציב: 12500.0-37500.0 INR",
-   "kind": "post",
-   "id": "89a79558d3a0ed59",
-   "score": 8,
-   "matched": [
-    "need a new website",
-    "website",
-    "online store",
-    "ecommerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/css/Finish-Partially-Built-Business-Website",
-   "title": "Finish Partially Built Business Website on Wix",
-   "text": "I have a website partially built on Wix and need an experienced freelancer to complete it. The work includes adding all of my services, a professional bio, a portfolio section, and a previous work section, along with making sure the site is accessible via a live link and presents my business well enough to support a funding application. The foundation is already in place, so the freelancer will need to build on the existing Wix site. I am looking for someone experienced with Wix who can finish the site by the end of the week.",
-   "author": "",
-   "created": 1796748714.0,
-   "extra": "תקציב: 125.0-250.0 USD",
-   "kind": "post",
-   "id": "d17b5884d508de9f",
-   "score": 5,
-   "matched": [
-    "website",
-    "wix"
-   ],
-   "categories": [
-    "וויקס/סקוורספייס",
-    "אתר תדמית לעסק",
-    "תיק עבודות"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads-40856735",
-   "title": "Scrape Healthcare Executive Leads -- 3",
-   "text": "I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-sized companies in the Healthcare and medical industry. Please provide clean, accurate, and well-organized lead data suitable for outreach. The final deliverable should include each contact’s full name, job title, company name, company website, LinkedIn profile where available, business email, phone number where available, and company location. Accuracy is important. Please verify that each lead is currently associated with the listed mid-sized Healthcare and medical company and holds a senior decision-making role.",
-   "author": "",
-   "created": 1796747214.0,
-   "extra": "תקציב: 8.0-15.0 USD",
-   "kind": "post",
-   "id": "9dbc1c037f8fa689",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/css/Drone-Services-Showcase-Website",
-   "title": "Drone Services Showcase Website",
-   "text": "I'm seeking a skilled web developer to create a website dedicated to showcasing our drone services. The primary goal of this site is to display our past drone projects and videos in a detailed and engaging manner. Key Requirements: - Separate project pages with details for each job - Services to include: - Real estate photos and videos solar inspection roof inspection water intrusion inspection insurance private investigator lost pets - Construction and property inspections - Events, marketing, and promotional videos Ideal Skills and Experience: - Proficiency in website development - Experience in creating visually appealing project showcase pages - Knowledge of SEO and digital marketing to attract potential clients - Strong portfolio in similar projects Please provide examples of previous work. Looking forward to your bids!",
-   "author": "",
-   "created": 1796746795.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "a7db68c4968d2596",
-   "score": 7,
-   "matched": [
-    "create a website",
-    "website",
-    "web developer"
-   ],
-   "categories": [
-    "תיק עבודות"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/content-writing/Blog-Commenting-for-Brand-Awareness",
-   "title": "Blog Commenting for Brand Awareness",
-   "text": "I need help with simple off-page SEO through genuine blog commenting to build awareness for my brand. You will find suitable popular general-interest blogs and websites, then copy and paste the provided comments, keywords, and links while following my instructions carefully. Comments must be helpful and informative, relevant to the discussion, and posted accurately without spammy or generic wording. Please maintain an Excel or Google Sheet report of all completed submissions, including the website or blog URL, comment status, and any relevant notes. The work must be completed on time and should only include genuine, relevant placements.",
-   "author": "",
-   "created": 1796746685.0,
-   "extra": "תקציב: 750.0-1250.0 INR",
-   "kind": "post",
-   "id": "7ad63cabd29c6d97",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/data-processing/Scrape-Healthcare-Executive-Leads",
-   "title": "Scrape Healthcare Executive Leads -- 2",
-   "text": "I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-sized companies in the Healthcare and medical industry. Please provide clean, accurate, and well-organized lead data suitable for outreach. The final deliverable should include each contact’s full name, job title, company name, company website, LinkedIn profile where available, business email, phone number where available, and company location. Accuracy is important. Please verify that each lead is currently associated with the listed mid-sized Healthcare and medical company and holds a senior decision-making role.",
-   "author": "",
-   "created": 1796746292.0,
-   "extra": "תקציב: 8.0-15.0 USD",
-   "kind": "post",
-   "id": "0125f9c1d67aff54",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Pest-Control-Website-Design",
-   "title": "Pest Control Website Design",
-   "text": "I'm looking for a skilled web developer to create a comprehensive pest control website. The site should facilitate visitors to request a free quote, book our pest control services, or directly call our business. Key Features: - Display our home pest control services - Allow customers to request custom quotes Ideal Skills and Experience: - Proficiency in web development and design - Experience in creating service-based websites - Knowledge of user experience (UX) principles to ensure easy navigation and accessibility Please include examples of your previous work in your bids.",
-   "author": "",
-   "created": 1796746194.0,
-   "extra": "תקציב: 30.0-250.0 AUD",
-   "kind": "post",
-   "id": "c36f5b2491c0318a",
-   "score": 5,
-   "matched": [
-    "website",
-    "web developer"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/graphic-design/Amazon-listing-images-with-real",
-   "title": "Amazon listing images with real model - neck pillow (EU studio)",
-   "text": "I'm launching an ergonomic neck pillow (butterfly shape) under my brand WachWunder on Amazon.de in January 2027. The pillow comes in a custom gift box with a laundry bag. Stock arrives mid-January; I will ship a sample to your studio (EU preferred). What I need, real photography with a real model, no AI or stock compositing: 1. Main image on white (Amazon compliant) 2. Lifestyle in bed with a model: side sleeping and back sleeping, showing the neck support 3. One image explaining the butterfly shape and its benefit at a glance 4. Unboxing: box, pillow and laundry bag 5. Infographics (material, size/height, care), German texts provided by me 6. Optional: A+ content, please quote separately Requirements: - Unlimited usage rights (Amazon, website, social media, ads) including a signed model release - I want to receive all photos taken during the shoot (all usable takes, edited or unedited), with the same rights. Please state if this costs extra. - Please include in your bid: total price split into shoot/model/design/A+, revisions, delivery time after product arrival, studio location, and 2-3 examples of real model lifestyle shoots you've done (ideally bedding/pillows). Bids without real examples of model shoots will not be considered.",
-   "author": "",
-   "created": 1796744645.0,
-   "extra": "תקציב: 500.0-1000.0 EUR",
-   "kind": "post",
-   "id": "79681fe2ce841a16",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/commerce-website-Dynamic-Spare-Parts",
-   "title": "E commerce website & Dynamic Spare-Parts Catalogue Website",
-   "text": "I’m building an E-commerce website and a web-based catalogue to showcase more than 2,000 machine parts spread across roughly 20 themed catalogues. It will have features of B2B and B2C website. B2B- Each product must display multiple images, a short description, and—most importantly—an “Add to Cart” button where customers can type the exact quantity they need. Searching must feel effortless, so I only want a single search bar that recognises either the product name or its part number. New arrivals will live in their own dedicated “New Arrivals” catalogue page so clients can spot and order them immediately. Once a buyer finishes adding items, they should see a concise cart-review page, confirm their choices, and submit. At checkout they will enter just three fields—name, phone number, and company name—nothing more. As soon as they confirm, the system should automatically generate a clean PDF summary of the order and push it to me by WhatsApp, email, and to an admin dashboard. Core deliverables • Responsive mobile-first catalogue able to handle 2,000+ items • Product pages with multi-image support and quantity-enabled Add to Cart • Full-text search by name or part number (typo-tolerant) • Separate “New Arrivals” page auto-connected to the cart • B2B checkout with only 3 fields: name, phone, company • B2B On confirmation, auto-generate a clean PDF order summary (logo, order number, date, itemised list) and send it to WhatsApp, email, and an admin dashboard, with retry logic and f",
-   "author": "",
-   "created": 1796744164.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "9eb3bed5c7de7ec8",
-   "score": 5,
-   "matched": [
-    "website",
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/advertising/Build-Planos-Advertising-Partnership",
-   "title": "Help build e-Planos.com Advertising/Partnership Program",
-   "text": "I'm looking for a Digital Advertising and Business Partnership Specialist who can help me develop and implement the commercial advertising program for e-Planos.com. List of what we need: 1. Advertising Strategy: Develop a business model for selling advertising space to companies in the United States and the Dominican Republic. 2. Advertising Packages: Establish pricing structures for banner ads, featured businesses, sponsored listings, promotional campaigns, and other advertising opportunities. 3. Partner Acquisition: Identify potential businesses and industries that would benefit from advertising on e-Planos.com. 4. Media Kit: Create a professional presentation showcasing the platform, its audience, monthly traffic, advertising opportunities, and partnership benefits. 5. Website Integration: Recommend how advertising spaces, partner profiles, banners, and sponsored content should be incorporated into the existing website. 6. Revenue Model: Develop a pricing and revenue strategy that allows e-Planos.com to generate recurring income from advertisers and commercial partners. 7. International Market Strategy: Develop an approach for attracting advertisers from both the U.S. and Dominican Republic, including appropriate pricing considerations for each market. The platform only has a little over 4 months public and it has a rate of over 500 views a month for 4 consecutive months. Let me know if you need any more information about statistics behind the scene to better pitch your po",
-   "author": "",
-   "created": 1796743783.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "3e75af151ac9eb33",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/graphic-design/Portfolio-WordPress-Site-for-Digital-40856640",
-   "title": "Portfolio WordPress Site for Digital Products - 08/12/2026 10:17 EST",
-   "text": "I'm seeking an experienced WordPress developer to create a portfolio site for selling digital products. Here's what I need: - A professional, visually appealing portfolio site tailored for showcasing and selling digital products - Integration of features enabling the sale of downloadable files - Strong emphasis on secure, high-performing, and user-friendly design Skills Needed: - WordPress Development - E-commerce Integration - Responsive Design - Plugin Integration - Performance Optimization Please share your relevant portfolio and experience in your proposal. Looking forward to creating an outstanding website together.",
-   "author": "",
-   "created": 1796743697.0,
-   "extra": "תקציב: 8.0-15.0 USD",
-   "kind": "post",
-   "id": "3d579dfa8a47d505",
-   "score": 6,
-   "matched": [
-    "website",
-    "e-commerce",
-    "wordpress"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "וורדפרס",
-    "תיק עבודות"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/consulting/Expert-Migration-Assistance-Needed",
-   "title": "Expert Migration Assistance Needed",
-   "text": "I currently host approximately 10 separate accounts on ScalaHosting using SPanel. I have purchased a Hostinger Unlimited Web Hosting plan with hPanel and need an experienced hosting administrator to migrate my websites safely. I do NOT want to perform the migration myself. Scope of work Audit all existing SPanel accounts and identify every website, domain and subdomain. Prepare complete backups before migration. Migrate all website files, folders and databases to Hostinger. Reconfigure PHP versions, database connections, permissions and application settings. Migrate email accounts and existing mailbox messages wherever technically possible. Recreate DNS records, cron jobs and other necessary configurations. Configure SSL certificates. Test every website on Hostinger before switching DNS. Coordinate DNS changes to minimise downtime. Verify all websites, forms, databases and email sending/receiving after migration. Provide a final inventory and handover report. Important requirements Source hosting: ScalaHosting SPanel. Destination hosting: Hostinger hPanel. Approximately 10 separate SPanel accounts. Some accounts contain multiple domains or subdomains. The destination hosting plan is already purchased. The existing hosting must remain active until migration and testing are complete. Freelancer qualifications You MUST have: Previous experience with ScalaHosting SPanel or equivalent non-cPanel hosting migrations. Strong Linux server administration skills. Experience with DirectA",
-   "author": "",
-   "created": 1796741775.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "4af2efa5180f0586",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/sales-management/Freelance-Website-Sales-Partner-Needed",
-   "title": "Freelance Website Sales Partner Needed",
-   "text": "HRZ NEXORA ( OPC ) PVT. LTD. Hiring: Freelance Sales & Business Development Partner Work Type: Remote / Freelance Compensation: 40% Commission Per Successful Project Location: Work From Anywhere Experience: Freshers with strong sales skills and experienced professionals can apply. About HRZ Nexora HRZ Nexora is a digital solutions company working in website development, SaaS products and digital solutions. We are looking for a motivated Freelance Sales & Business Development Partner who can independently find potential clients, communicate with business owners and close website development projects. Key Responsibilities - Find businesses and entrepreneurs who need professional websites. - Generate qualified leads through networking, social media and other channels. - Contact business owners and understand their requirements. - Present HRZ Nexora's services, portfolio and pricing. - Handle client communication, follow-ups and negotiations. - Convert interested prospects into confirmed paying clients. - Coordinate with the HRZ Nexora development team after closing a deal. Commission Structure Earn 40% commission on every successfully closed and paid website development project. Example: Project Value| Your Commission ₹2,999| ₹1,200 ₹4,999| ₹2,000 ₹7,999| ₹3,200 ₹10,000| ₹4,000 Commission is calculated on the development fee actually received by HRZ Nexora, excluding domain, hosting, taxes, refunds and other pass-through expenses. There is no fixed salary. Earnings depend on suc",
-   "author": "",
-   "created": 1796740590.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "a51c50fddb1753da",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק",
-    "תיק עבודות",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Squarespace-Redesign-for-More-Leads",
-   "title": "Squarespace Redesign for More Leads",
-   "text": "I need my Squarespace website redesigned to generate more customer enquiries or sales. The refreshed site should look professional, be easy to navigate, and guide visitors toward taking action. Please focus on the key conversion areas: - A clear contact or quote request form that sends each request to my email - Online booking or appointment scheduling - Product or service pages with strong call-to-action buttons The finished website should provide a smooth visitor journey and make it simple for potential customers to contact me, book, or enquire. The current website design is good but our propositions and services have become more structured since inception. We want to build on our work and abilities and create clear sections that connect with our clients thinking. We will be providing a full brief, access to brand elements, data and case studies to guide the build",
-   "author": "",
-   "created": 1796739266.0,
-   "extra": "תקציב: 250.0-750.0 GBP",
-   "kind": "post",
-   "id": "861f16d37c533216",
-   "score": 7,
-   "matched": [
-    "website redesign",
-    "website",
-    "squarespace"
-   ],
-   "categories": [
-    "וויקס/סקוורספייס",
-    "עיצוב מחדש / תיקון"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/content-marketing/Commerce-Website-Launch-SEO-expert-40856552",
-   "title": "E-Commerce Website Launch, SEO expert & Marketing Guru - 08/12/2026 09:12 EST",
-   "text": "We have created a Weight Loss, Wellness and Longevity E-Commerce Website FitByShot.com. We are now looking for a company or companies to run and assist with the successful launch and marketing to drive potential customers to our Website and across all areas of online visibility for customers to purchase our solutions. Our ideal candidate company should be willing and able to present their core strengths and experience in what has been done in the past and how you would be successful in taking on the online success of our online launch and achieving our unfair share of the business. We are interested in your detailed and specific strategy for the FitByShot website visibility with an initial launch campaign and getting as many candidates as possible to view our website, purchase and try our product. We have a unique product in that everything we deliver is available in convienant to use multi-use auto inject pens. To be considered please detail your plan to ensure our success and then once launched what your plan would be for ongoing success and continuing to be relevant online. The benefit to any candidate we engage with will be that we are starting from ground zero so how your complete program works will be very easy to measure because we are starting from zero. Success will be exciting to measure and we are very willing to share in the successful launch with a payment program which has revenue share. Please submit a detailed program from start to ongoing growth to be conside",
-   "author": "",
-   "created": 1796739130.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "9f4f0abd5460866e",
-   "score": 5,
-   "matched": [
-    "website",
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Real-Estate-Listings-Website-40856538",
-   "title": "Real Estate Listings Website",
-   "text": "I need a real estate website where visitors can browse property listings with photos and detailed information, book property viewings or appointments, and send enquiries about individual properties. The site should be easy to navigate, professional in appearance, and designed to support online property discovery and lead generation. Please ensure the listings, booking process, and enquiry functionality work smoothly across desktop and mobile devices.",
-   "author": "",
-   "created": 1796738571.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "df9e75c015ee8c85",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/data-collection/Scrape-Healthcare-Executive-Leads",
-   "title": "Scrape Healthcare Executive Leads",
-   "text": "I need a targeted lead list of senior decision-makers, such as CEO, Founder, or Owner, from mid-sized companies in the Healthcare and medical industry. Please provide clean, accurate, and well-organized lead data suitable for outreach. The final deliverable should include each contact’s full name, job title, company name, company website, LinkedIn profile where available, business email, phone number where available, and company location. Accuracy is important. Please verify that each lead is currently associated with the listed mid-sized Healthcare and medical company and holds a senior decision-making role.",
-   "author": "",
-   "created": 1796737874.0,
-   "extra": "תקציב: 8.0-15.0 USD",
-   "kind": "post",
-   "id": "d42927e819970453",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/data-scraping/Scrape-Targeted-Job-Title-Leads",
-   "title": "Scrape Targeted Job Title Leads",
-   "text": "Hi, I am looking for an experienced scraping & Excel specialist to build a clean, verified lead list of Belgian contractors and moving companies in Oost-Vlaanderen. Please read the full specification below carefully before replying. - Budget: €50 FIXED PRICE for the entire project (Step 1 sample + Step 2 final delivery). Do not apply if you cannot deliver 100% of the requirements at this fixed price. - Quality requirement: I will audit 20 random rows. At least 90% must be accurate, otherwise the list must be redone. - Before starting, reply ONLY with: 1. Your exact delivery deadline (for the 20-row sample and the full list). 2. Confirmation that you accept the €50 fixed price and all rules below. 3. Any questions if something is unclear. --- PROJECT: Master lead list of busy Belgian contractors & movers (Google Maps + website check) - VERSION 5 GOAL A clean list of busy small businesses in Oost-Vlaanderen who are good candidates for automation (fast replies to incoming requests) and/or a new website. Research only. Do NOT contact anyone. Apply every rule EXACTLY as written. If something is unclear, ask first. 1. NICHES (search in Dutch) - Interior painters: binnenschilder, schilder, schilderwerken (Do NOT include stukadoor, pleisterwerken, gyproc, plafonds or droogbouw) - Floors: vloerenlegger, parket leggen, vinyl vloer, laminaat plaatsen (Do NOT include tegelzetter or tegelwerken unless they primarily do parket/laminaat/vinyl) - Moving companies: verhuisbedrijf, verhuisfirm",
-   "author": "",
-   "created": 1796737380.0,
-   "extra": "תקציב: 30.0-250.0 EUR",
-   "kind": "post",
-   "id": "2379f67d532b17cc",
-   "score": 6,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/training/Canadian-SEO-Training-Growth-Expert",
-   "title": "Canadian SEO Training and Growth Expert",
-   "text": "SEO Expert Required – Google Business Profile, Website SEO & Team Training We are looking for an experienced SEO professional to improve our Google Business Profile rankings, website visibility, organic traffic and local lead generation. Our objective is to establish a sustainable, long-term SEO infrastructure rather than remain permanently dependent on external service providers. Scope of Work 1. Google Business Profile & Local SEO - Complete Google Business Profile audit and optimization. - Improve Google Maps rankings and local search visibility. - Local keyword research and competitor analysis. - Business citations and directory listings. - Google reviews, posts and service optimization. - Develop strategies to outperform local competitors. 2. Website SEO - Comprehensive website and technical SEO audit. - On-page and off-page SEO optimization. - Keyword research specific to Canadian immigration services. - Meta titles, descriptions and content optimization. - High-quality backlink building. - Website speed and mobile optimization. - Google Search Console and Google Analytics integration. 3. Mandatory Video Recordings & Knowledge Transfer - Provide detailed screen recordings with voice explanations of the various SEO activities being performed on our actual website and Google Business Profile. - Explain what is being done, why it is necessary and how our internal team can replicate the process. - Organize recordings in Google Drive according to categories. - Provide daily,",
-   "author": "",
-   "created": 1796736582.0,
-   "extra": "תקציב: 30.0-250.0 CAD",
-   "kind": "post",
-   "id": "cfc55755366e18ce",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/elementor/Ongoing-Elementor-developer-build-pages",
-   "title": "Ongoing Elementor developer: build 8 pages for a client site from supplied designs",
-   "text": "We're a small digital agency looking for a reliable WordPress/Elementor developer to work with on an ongoing basis. This first project is a site for one of our clients, a London man-and-van, removals and home services business. Every page's design, wording, prices, photos and logos are supplied: this is building to our design, not designing from scratch. Full brief attached. One job, paid in milestones: Milestone 1 (live within 48 hours of award): - Build the client's same-day landing page in Elementor to match our preview exactly - Terms and Privacy pages from supplied text - Google Analytics 4 with click events on WhatsApp and Call buttons - UK cookie consent banner with Google Consent Mode v2 (free plugin) - A few Rank Math settings Milestone 2: - Homepage (hero with owner photo and intro, service cards, reviews, Meet the owner section), Man and Van, Removals (5-field quote form), Home Services, Blocked Drains, About, Areas and Contact pages, built in Elementor to match our designs - FAQs and Google reviews on each service page - Site-wide header, menu, footer and mobile contact bar Rules: normal Elementor widgets (no pasted HTML), free plugins only, images in the media library, mobile-first, fast. Each milestone is paid when it's complete and checked. Future work: we have more coming, including a booking system with Stripe for this client, local area pages, and other client projects. The developer who delivers this one well, on time and to the design gets first refusal. I",
-   "author": "",
-   "created": 1796761514.0,
-   "extra": "תקציב: 20.0-250.0 GBP",
-   "kind": "post",
-   "id": "ac2676830a912446",
-   "score": 5,
-   "matched": [
-    "landing page",
-    "wordpress"
-   ],
-   "categories": [
-    "דף נחיתה",
-    "וורדפרס",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/api-integration/Build-Two-Websites-With-Zoho",
-   "title": "Build Two Websites With Zoho Integration - Freelance Developer – WordPress to Rust (or Equivalent) Migration and Webhook Integration",
-   "text": "UK-based organisation seeks a freelance developer to move two live WordPress websites to Rust or equivalent, self-hosted on infrastructure we control. The work • Build our two finished HTML designs on the new platform • Migrate all WordPress content, keeping URLs and SEO • Rebuild our webhook system so every integration works as it does today, including the Zoho integration that supplies page data, attachments and some forms • Set up self-hosting with backups and monitoring, plus a simple way for staff to edit content • Test on staging, launch with no downtime, and hand over documentation All code lives in our GitHub repository. You'll need • Production experience in Rust or equivalent • Webhook and API development • Experience migrating sites off WordPress • Linux, Docker and self-hosting • Git and GitHub Nice to have: Zoho, a self-hosted headless CMS, WCAG 2.2 AA, CI/CD. To apply Both websites must be live by 14 Dec 2026. Apply as soon as possible with examples of your work, your proposed stack, your day rate or fixed price, and confirmation that you can deliver by that date.",
-   "author": "",
-   "created": 1796740485.0,
-   "extra": "תקציב: 3000.0-5000.0 GBP",
-   "kind": "post",
-   "id": "0630da046019ba78",
-   "score": 5,
-   "matched": [
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/WordPress-Image-Link-Cleanup",
-   "title": "WordPress Image and Link Cleanup",
-   "text": "I need 130 images used across our WordPress blog posts resized to dimensions I will share with the selected freelancer. The images must remain sharp, visually clean, and optimized for fast web loading. I also need the links on banners, images, and one text link reviewed and corrected using a list or spreadsheet I will provide. Please ensure each link points to the correct destination and flag anything broken or unclear rather than making assumptions. Deliverables: - 130 resized, web-optimized images - Corrected banner, image, and text links in WordPress - A short report showing every link updated in a before → after format Please include your price, estimated delivery time, examples of similar image optimization or WordPress link cleanup work, and your WordPress experience. Generic proposals that do not address these tasks will not be considered.",
-   "author": "",
-   "created": 1796743437.0,
-   "extra": "תקציב: 15.0-25.0 USD",
-   "kind": "post",
-   "id": "bbc1695aaf2ce93f",
-   "score": 4,
-   "matched": [
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/affiliate-marketing/Referral-partner-wanted-Shopify",
-   "title": "Referral partner wanted: Shopify retention app, 25% for 6 months",
-   "text": "Referral partner wanted: Shopify retention app, 25% for 6 months Deepread (https://apps.shopify.com/deepread) is a Shopify retention and recommendation app. It costs $199/mo with a 30-day free trial. I'm bootstrapped, so I'm looking for referral partners (agencies, freelancers, consultants, creators) who work with Shopify stores and think Deepread fits some of them. The offer: - 25% of what each store you refer pays, about $50 of the $199 a month, for 6 months of paid billing while the app stays installed. - Nothing for installs or the free trial. Your first payout comes after the store's first paid month. - I pay through Freelancer.com milestones each month after that month's charge posts. How credit works: send me the store's myshopify.com domain, or have the store mention your name. I check the Shopify Partner Dashboard. The first partner I'm told about gets credit. Rules: real stores only (no test stores, self-referrals or fake installs). Nothing is offered to merchants for reviews. Be honest about the app. To apply, reply with a line about who you work with and how you'd introduce Deepread. Happy to answer questions or do a demo. Sarang Nanavati, Deepread",
-   "author": "",
-   "created": 1796758418.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "55b8cc0238489285",
-   "score": 6,
-   "matched": [
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/affiliate-marketing/TikTok-Shop-Organic-Growth-Manager",
-   "title": "TikTok Shop Organic Growth Manager",
-   "text": "We are an established U.S.-based e-commerce company seeking an experienced TikTok Shop manager to grow our consumer retail brand through organic content, affiliate marketing and creator partnerships. We already have products, inventory and fulfillment capabilities. We are not looking for product sourcing, paid advertising or dropshipping services. Our primary objective is to generate consistent organic sales through TikTok Shop by partnering with qualified content creators who receive complimentary product samples and earn commissions on sales. Responsibilities: * Fully manage and optimize our TikTok Shop account. * Identify five existing products each month with the strongest organic sales potential. * Optimize product listings, titles, descriptions, images and keywords. * Research and recruit qualified TikTok affiliate creators. * Send targeted collaboration invitations daily. * Evaluate creators based on historical sales, content quality and sample fulfillment rates. * Manage complimentary sample requests within an approved budget. * Communicate with creators and follow up to ensure content is published. * Establish long-term relationships with successful affiliates. * Obtain permission to repurpose creator-generated content. * Publish approved UGC videos on our branded TikTok account. * Maintain and improve our TikTok Shop reputation and account health. * Monitor competitors, organic trends and successful content strategies. * Optimize affiliate commissions based on produ",
-   "author": "",
-   "created": 1796756546.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "3e833d97a5841f02",
-   "score": 4,
-   "matched": [
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/ecommerce/Build-Profitable-Dropshipping-Business",
-   "title": "Build a Profitable Dropshipping Business",
-   "text": "I want to create and run a dropshipping business that can generate a minimum of $12k profit per month. I am open to Shopify or another suitable ecommerce approach, as long as it offers the strongest path to sustainable profitability. I am also flexible on product category, sales strategy, and my level of involvement. You can recommend the products, store model, marketing channels, automation, and operating process that you believe can realistically support this monthly profit target. The work should cover setting up the business model, sourcing viable products and suppliers, building the online store, configuring payments and fulfilment, and creating a practical customer acquisition strategy. Please focus on a scalable, data-driven approach rather than generic store setup.",
-   "author": "",
-   "created": 1796755411.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "6d971c53b8afd1c1",
-   "score": 8,
-   "matched": [
-    "online store",
-    "ecommerce",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/digital-marketing/UAE-Shopify-Sales-Growth-Partner",
-   "title": "UAE Shopify Sales Growth Partner",
-   "text": "Title: Shopify Sales Partner for UAE Fashion & Home Store (Pay Per Order, Long Term) Description: We are Manaal Traders (manaaltraders.com), a UAE Shopify store selling fashion, home décor, bakhoor burners and car/home gadgets, with free home delivery across the UAE. The store, products, payments and fulfilment are live. We need a partner who brings paid orders. Your role Bring orders through organic social, influencers, SEO, WhatsApp/email, or your own audience and channels Suggest improvements to product pages and offers Share a short weekly report How you earn (profit share) USD 2 for every paid, delivered order you generate (40% of our net profit) USD 2.50 per order on every order above 150 in a month First milestone: USD 30, released when you reach your first 15 delivered orders After that, one milestone every month = your orders × rate Refunded or cancelled orders are not counted No fixed fee, and we do not fund ad spend. Any ads you run are at your own cost Tracking You get a unique discount code and UTM links. We share the Shopify order report every month. Target: 5+ orders per day within 60 days. Long term for the right person, and USA launch is planned. To apply, tell us Stores you have grown, with numbers Your 30-day plan UAE/GCC experience, if any Prepaid orders only (no COD). Copy-paste bids will be ignored. Budget: Fixed price, USD 30. Skills: Shopify, Digital Marketing, Social Media Marketing, eCommerce, Sales",
-   "author": "",
-   "created": 1796198292.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "31abdb32bc91e658",
-   "score": 5,
-   "matched": [
-    "ecommerce",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/fashion-design/Fashion-commerce-Launch-Manager-Needed",
-   "title": "Fashion E-commerce Launch Manager Needed",
-   "text": "Looking for a Long-Term Fashion & E-commerce Business Manager — Starting From Zero I am preparing to start a new fashion business and have not launched it yet. I’m looking for a trustworthy, proactive manager to work closely with me from the beginning and help turn my vision into a real business. My plan is to start small with dropshipping and print-on-demand, test products and build a customer base, then gradually develop our own original clothing and footwear. My long-term ambition is to build a globally recognised brand that could one day compete with companies like Nike. I understand this will require years of work, strong products and careful decisions. Our first goal is to launch a focused business and prove that customers want what we offer. What I need your help with: * Create a realistic launch plan, budget and timeline. * Research customers, competitors, products and reliable suppliers. * Help develop the brand’s identity and direction. * Set up and coordinate the Shopify store and launch. * Bring creative ideas, identify opportunities and explain which are worth testing. * Find and manage designers, advertising specialists and other freelancers when needed, within a budget I approve. * Plan social media, content and advertising, including suitable AI tools. * Track sales, costs, profit and cash flow, and provide clear weekly updates. * Help coordinate with qualified accounting and tax professionals. * As the business develops, identify partnerships and help with ou",
-   "author": "",
-   "created": 1796733597.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "928629ef47d09288",
-   "score": 5,
-   "matched": [
-    "e-commerce",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/usability-testing/Ecommerce-Store-Improvement",
-   "title": "Ecommerce Store Improvement",
-   "text": "I need assistance in improving my existing online store. The main focus is on enhancing the store design and ease of use. Key Areas for Improvement: - Navigation, Menus, and Search: Streamlining these elements is crucial to create a more user-friendly experience. Ideal Skills and Experience: - Expertise in ecommerce platforms - Strong design skills for usability - Experience in optimizing site navigation and search functionalities Looking for a freelancer who can deliver a more intuitive and accessible online shopping experience.",
-   "author": "",
-   "created": 1796769738.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "6b7d61f7cbc8b647",
-   "score": 5,
-   "matched": [
-    "online store",
-    "ecommerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אפליקציית ווב"
-   ],
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Google Maps",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%94&query_place_id=ChIJg3FgVIJMHRUR8bDVQlQTowY",
-   "title": "המאפייה",
-   "text": "מאפייה · אלנבי 88, תל אביב-יפו, ישראל · ⭐ 4.3 (782 ביקורות) · 📞 ⁦+972 54-897-7775⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 54-897-7775",
-   "score": 12,
-   "categories": [
-    "עסק בלי אתר",
-    "מאפייה"
-   ],
-   "matched": [],
-   "id": "df02dce4b562bef9",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Google Maps",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%99%D7%9C%D7%A7%20%D7%91%D7%99%D7%99%D7%A7%D7%A8%D7%99&query_place_id=ChIJd5hQsr5MHRURYYsT_gW97Ew",
-   "title": "מילק בייקרי",
-   "text": "מאפייה · בית אשל 5, תל אביב-יפו, ישראל · ⭐ 4.6 (613 ביקורות) · 📞 ⁦+972 52-883-8666⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 52-883-8666",
-   "score": 13,
-   "categories": [
-    "עסק בלי אתר",
-    "מאפייה"
-   ],
-   "matched": [],
-   "id": "3202f0c40905b9dc",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Google Maps",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%94%D7%90%D7%95%D7%A4%D7%94%20%D7%9E%D7%91%D7%92%D7%93%D7%93&query_place_id=ChIJebKwlUFLHRUR9AiA9en38HA",
-   "title": "האופה מבגדד",
-   "text": "מאפייה · חירותנו 11, תל אביב-יפו, ישראל · ⭐ 4.3 (2908 ביקורות) · 📞 ⁦+972 3-537-6162⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 3-537-6162",
-   "score": 12,
-   "categories": [
-    "עסק בלי אתר",
-    "מאפייה"
-   ],
-   "matched": [],
-   "id": "a803e89453dde867",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Google Maps",
-   "url": "https://www.google.com/maps/search/?api=1&query=WayCup%20Coffee&query_place_id=ChIJf54Q1nxLHRURkUPjg2F4e78",
-   "title": "WayCup Coffee",
-   "text": "בית קפה · מקווה ישראל 17, תל אביב-יפו, ישראל · ⭐ 4.7 (826 ביקורות) · 📞 ⁦+972 3-924-3962⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 3-924-3962",
-   "score": 13,
-   "categories": [
-    "עסק בלי אתר",
-    "בית קפה"
-   ],
-   "matched": [],
-   "id": "5e926b80e2eecaa8",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "Google Maps",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%94%20%D7%90%D7%A0%D7%90%D7%91%D7%9C&query_place_id=ChIJPXrV3IFMHRURoDIJFC4FWeU",
-   "title": "קפה אנאבל",
-   "text": "בית קפה · המלך ג'ורג' 26, תל אביב-יפו, ישראל · ⭐ 4.8 (523 ביקורות) · 📞 ⁦+972 3-909-2559⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 3-909-2559",
-   "score": 13,
-   "categories": [
-    "עסק בלי אתר",
-    "בית קפה"
-   ],
-   "matched": [],
-   "id": "16bc45ded8163de7",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%9E%D7%A4%D7%A8%D7%90%D7%9C+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "אמפראל",
-   "text": "אלקטרוניקה · שדרות ירושלים 168 חולון · 📞 ⁦+97235594299⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97235594299",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "אלקטרוניקה"
-   ],
-   "matched": [],
-   "id": "4c09411009d34bb6",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%A4%D7%94+%D7%91%D7%A8%D7%9B%D7%94+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "מאפה ברכה",
-   "text": "מאפייה · שדרות דב הוז 1 חולון · 📞 ⁦+972-3-501-2387⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972-3-501-2387",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מאפייה"
-   ],
-   "matched": [],
-   "id": "a78c14208122bd16",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A9%D7%A7%D7%90%D7%95%D7%AA+%D7%92%27%D7%95%D7%A0%D7%99+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "משקאות ג'וני",
-   "text": "alcohol · שדרות דב הוז 15 חולון · 📞 ⁦+97235032439⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97235032439",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "alcohol"
-   ],
-   "matched": [],
-   "id": "5366dec42e184fea",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%AA+%D7%A9%D7%99%D7%91%D7%95%D7%9C%D7%AA+%D7%94%D7%A9%D7%A8%D7%95%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "מאפיית שיבולת השרון",
-   "text": "מאפייה · אילת 6 חולון · 📞 ⁦+97235058222⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97235058222",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מאפייה"
-   ],
-   "matched": [],
-   "id": "92f8171911581ecc",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%95%D7%9E%D7%A8%D7%99+%D7%91%D7%A0%D7%99%D7%9F+%D7%90%D7%91%D7%A8%D7%94%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "חומרי בנין אברהם",
-   "text": "building_materials · חולון · 📞 ⁦+97236521597⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97236521597",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "building_materials"
-   ],
-   "matched": [],
-   "id": "531568d2e7168214",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%A1%D7%A4%D7%94+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "אספה",
-   "text": "רופא שיניים · חיים לנדאו 16 חולון · 📞 ⁦+972-3-554-0024⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972-3-554-0024",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "רופא שיניים"
-   ],
-   "matched": [],
-   "id": "6c06044336ad73f5",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A8%D7%A4%D7%90%D7%AA+%D7%A8%D7%95%D7%A4%D7%90%D7%99%D7%9D+%D7%9E%D7%95%D7%9E%D7%97%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "מרפאת רופאים מומחים",
-   "text": "מרפאה · חיים לנדאו 16 חולון · 📞 ⁦+972 3 5540101⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 3 5540101",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מרפאה"
-   ],
-   "matched": [],
-   "id": "8cfb0337d38df109",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A0%D7%AA+%D7%94%D7%A7%D7%A1%D7%9E%D7%99%D7%9D+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "פינת הקסמים",
-   "text": "חייט · כיכר ויצמן 5 חולון · 📞 ⁦+97236514771⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97236514771",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חייט"
-   ],
-   "matched": [],
-   "id": "d02bedb96df42f68",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%99%D7%A6%D7%94+%D7%91%D7%9B%D7%99%D7%9B%D7%A8+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "פיצה בכיכר",
-   "text": "מזון מהיר · כיכר ויצמן 9 חולון · 📞 ⁦+97235011915⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97235011915",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "ebb9bf39a9e1fbbd",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%95%D7%99%D7%93%D7%90%D7%95+%D7%A4%D7%95%D7%98%D7%95+%D7%A4%D7%A8%D7%99+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "וידאו פוטו פרי",
-   "text": "photo · חולון · 📞 ⁦+97235052193⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97235052193",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "photo"
-   ],
-   "matched": [],
-   "id": "a2020f411dadd239",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%95%D7%A4%D7%A0%D7%99+%D7%9B%D7%9C+%D7%92%D7%99%D7%9C+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "אופני כל גיל",
-   "text": "bicycle · סוקולוב 41 חולון · 📞 ⁦+972-3-504-3050⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972-3-504-3050",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "bicycle"
-   ],
-   "matched": [],
-   "id": "0e7cb3e3414fb958",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%95%D7%9C%D7%93%D7%9E%D7%9F+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "ולדמן",
-   "text": "deli · הפלד 46 חולון · 📞 ⁦+97236508010⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97236508010",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "deli"
-   ],
-   "matched": [],
-   "id": "871e2b3b539f2525",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%96.+%D7%90%D7%AA+%D7%92.+%D7%94%D7%A1%D7%A4%D7%A7%D7%94+%D7%98%D7%9B%D7%A0%D7%99%D7%AA+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "ז. את ג. הספקה טכנית",
-   "text": "hardware · המלאכה 39 חולון · 📞 ⁦+97235598752⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97235598752",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "hardware"
-   ],
-   "matched": [],
-   "id": "3584a6bfe7820163",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%97%D7%A1%D7%A0%D7%99+%D7%9E%D7%96%D7%95%D7%9F+%D7%9C%D7%97%D7%99%D7%95%D7%AA+%D7%9E%D7%97%D7%9E%D7%93+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "מחסני מזון לחיות מחמד",
-   "text": "חנות חיות · המלאכה 39 חולון · 📞 ⁦+97235503440⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97235503440",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "חנות חיות"
-   ],
-   "matched": [],
-   "id": "4d1f87628331d23c",
-   "found": 1796772967.863051
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%A9%D7%AA+%D7%9E%D7%95%D7%A8+%D7%97%D7%95%D7%9C%D7%95%D7%9F",
-   "title": "רשת מור",
-   "text": "cleaning_supplies · שדרות דב הוז 53 חולון · 📞 ⁦+97236513404⁩",
-   "author": "",
-   "created": 1796772967.863051,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97236513404",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "cleaning_supplies"
-   ],
-   "matched": [],
-   "id": "664e5f02417fb620",
    "found": 1796772967.863051
   }
  ]
