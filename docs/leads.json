@@ -1,16 +1,525 @@
 {
- "updated": 1798138137.616856,
+ "updated": 1798161785.8453257,
  "stats": {
   "reddit": 0,
-  "hackernews": 93,
-  "freelancer": 246,
+  "hackernews": 101,
+  "freelancer": 247,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
-  "apify_google_maps": 0,
-  "openstreetmap": 43
+  "apify_google_maps": 9,
+  "openstreetmap": 0
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/article-rewriting/Write-Create-Wiki-Page-Media",
+   "title": "Write and Create Wiki Page and Media Articles",
+   "text": "We need a well-researched Wiki page created for a website platform, clearly explaining what the business does, the products or services offered, and who they help. You need to write the page content and create the page. The page should be written in a neutral, factual style and structured to meet relevant Wiki content and sourcing guidelines. We also need several news articles written about the platform and published across suitable public media outlets to support awareness and visibility. Additional budget can be provided if needed. Please ensure all content is accurate, professionally written, and suitable for public publication.",
+   "author": "",
+   "created": 1798160375.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "5bacfbe72ca9b0ba",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Complete-WordPress-Commerce-Website",
+   "title": "Complete WordPress E-Commerce Website Development for Gaya Tilkut – Premium Heritage Food Brand",
+   "text": "Project: Premium Gaya Tilkut E-Commerce Website Development We are looking for an experienced WordPress Developer or Agency to develop a complete, premium and professional E-Commerce website dedicated to Gaya's Famous Tilkut – Gaya, Bihar, India. 1. Project Vision We want to build a premium online brand representing Gaya's traditional Tilkut, culture, heritage and famous sweets. The website should attract customers across India and support future business expansion. 2. Preferred Platform - WordPress + WooCommerce. - Custom or professionally customized theme. - Easy-to-use Admin Dashboard. - Fully responsive (Mobile, Tablet and Desktop). - Fast loading and SEO-friendly structure. 3. Design & Branding - Complete Gaya and Magadh heritage-inspired design. - Premium, modern and attractive UI/UX. - Traditional Indian cultural elements. - High-quality product photography. - Premium banners, typography and product presentation. - Unique branding, not a generic template website. 4. Homepage Include: - Premium Hero Banner. - About Gaya Tilkut. - Bestselling Products. - Product Categories. - Special Tilkut Collection. - Gaya Heritage & History. - Traditional Making Process. - Customer Reviews. - Festival & Gift Collections. - Bulk Orders. - Latest Blogs. - FAQs. - Newsletter. - WhatsApp Integration. 5. Complete E-Commerce System - Product Categories and Listings. - Product Details and Multiple Images. - Weight Variations (250g, 500g, 1kg etc.). - Add to Cart and Buy Now. - Wishlist. - S",
+   "author": "",
+   "created": 1798160014.0,
+   "extra": "תקציב: 3000.0-5000.0 INR",
+   "kind": "post",
+   "id": "327e0d5b4e1e1d50",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "wordpress"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "וורדפרס",
+    "אתר תדמית לעסק",
+    "מסעדה/אוכל",
+    "אפליקציית ווב"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/video-production/Edit-Video-Promosi-Produk",
+   "title": "Edit Video Promosi Produk",
+   "text": "Saya membutuhkan jasa edit video promosi produk atau bisnis yang ditujukan untuk meningkatkan penjualan. Video final akan dipublikasikan di marketplace atau website bisnis. Saya ingin hasil edit yang menarik, profesional, dan mampu menonjolkan manfaat serta daya tarik produk agar mendorong calon pelanggan untuk membeli. Silakan buat alur video yang jelas, visual yang rapi, transisi yang sesuai, serta teks atau elemen pendukung yang relevan dengan materi yang saya berikan.",
+   "author": "",
+   "created": 1798157809.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "9abb12499973142f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Developer-Partner-Virtual-Assistant",
+   "title": "Developer Partner and Virtual Assistant",
+   "text": "I need an all-round partner who can support both the technical and day-to-day side of my project. This includes building and improving a website or app, managing messages, schedules, and administrative work, and helping with sales, marketing, and overall business growth. I want someone reliable, proactive, and comfortable taking responsibility across development, virtual assistance, and business support. Please share your relevant experience and how you can contribute as a long-term partner.",
+   "author": "",
+   "created": 1798155290.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "535676d45bd695b6",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Website-Error-Testing-Fixes",
+   "title": "Website Error Testing and Fixes",
+   "text": "I need an initial practical test focused on finding and fixing broken pages or errors on my website. Please begin by checking the main pages and navigation menus, then identify issues and implement the necessary corrections. During the test, please address: - Broken links and pages that do not open - Buttons, forms, or menus that do not work - Spelling, layout, or display errors I expect you to analyze the site carefully, explain the issues found, and apply the fixes independently. This test will help me evaluate your web editing, usability testing, and attention to detail before moving forward with the wider website improvement work.",
+   "author": "",
+   "created": 1798146123.0,
+   "extra": "תקציב: 250.0-750.0 EUR",
+   "kind": "post",
+   "id": "f954f924c28cc4fe",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-graphic-design/Refine-Logos-Into-Brand-Suite",
+   "title": "Refine AI Logos Into Brand Suite",
+   "text": "I have AI-generated logo images that need to be tweaked, cleaned up, and refined into a professional, consistent brand identity. I need matching logo versions suitable for my website, business cards, clothing labels, non-clothing goods labels, and merchandise. The final set should include: - A main full-colour logo - A simple one-colour logo for labels and printing - A small logo or icon for merchandise and social media - A logo for clothing tags Please provide polished, production-ready files that retain the intended look of my existing AI-generated concepts while making them clean, usable, and consistent across all formats.",
+   "author": "",
+   "created": 1798144473.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "8ba96708141c0fbd",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/automation/Lucky-Jet-Betting-Automation",
+   "title": "Lucky Jet Betting Automation",
+   "text": "I need a system that automatically places bets on 1Win’s Lucky Jet game by controlling the 1Win website through a web browser. The automation should use a fixed betting amount each time and reliably handle the required browser actions, including accessing the game and submitting bets. Please build it in a way that is stable and straightforward to configure for the fixed stake amount.",
+   "author": "",
+   "created": 1798144470.0,
+   "extra": "תקציב: 2.0-8.0 USD",
+   "kind": "post",
+   "id": "4435164c4de1416f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Oji-Luxe-Online-Shop-Website",
+   "title": "Oji Luxe Online Shop Website",
+   "text": "I need a polished website for Oji Luxe Designs to showcase home decor, furniture, or luxury items. Visitors should be able to browse the product range and contact me directly to place an order. The site should present the brand in a refined, luxury-focused style, with clear product displays, engaging imagery, and an easy-to-use contact or enquiry process.",
+   "author": "",
+   "created": 1798144438.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "6e838ec7dd99efa7",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Scalable-Homestay-Booking-Website",
+   "title": "Scalable Homestay Booking Website -- 2",
+   "text": "I need a fully editable, scalable website for my homestay business in Amritsar. I currently have three properties, with one operational, and the website should be structured so I can easily add more properties and franchise partners as the business expands. Visitors should be able to view each property and book it online. Every property page must clearly display photos, room types, prices and amenities. The booking flow should allow guests to choose dates, see availability and pay online. I need an easy-to-manage admin area where I can update content, property information, rooms, pricing and availability without relying on a developer. The final website should be professional, mobile-friendly, fast, and designed to support future franchise growth.",
+   "author": "",
+   "created": 1798144433.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "2ec342172e7fe38f",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/seo/Global-SEO-GEO-AEO-Growth",
+   "title": "Global SEO, GEO & AEO Growth",
+   "text": "Global SEO, GEO & AEO for Exhibition and Event Marketplaces 1. Project Overview We seek an experienced SEO, GEO (Generative Engine Optimisation) and AEO (Answer Engine Optimisation) specialist or agency to develop and implement a global organic growth strategy for two online marketplaces: - www.expobidding.com - Global marketplace for exhibition and trade show services. - www.eventsbidding.com - Global marketplace for event services and competitive project bidding. Our platforms connect exhibitors, event organisers, corporate clients and agencies with qualified, platform-verified contractors, suppliers and specialist service providers worldwide. Our goal is global organic visibility, qualified RFQs, supplier registrations and AI citations and recommendations. 2. Target Search and AI Platforms Google Search, Google AI Overviews, Google AI Mode, ChatGPT Search, Gemini, Microsoft Bing, Copilot, Perplexity, Claude, Grok and other emerging AI search platforms. 3. Scope of Work A. Website Audit Conduct comprehensive audits of both websites covering: - Technical, on-page and off-page SEO. - Website architecture, indexing and crawlability. - Mobile usability, loading speed and Core Web Vitals. - Keyword rankings, backlinks and competitor benchmarking. - AI crawler accessibility and AI search visibility. - Content quality, topical authority and duplication. - JavaScript rendering and keyword cannibalisation. Provide prioritised recommendations and an implementation roadmap. B. Technic",
+   "author": "",
+   "created": 1798142177.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "8ad11e35f6fbddd1",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/html/Fantasy-Game-Landing-Page-Development",
+   "title": "Fantasy Game Landing Page Development",
+   "text": "This is new project's propersal Title: Responsive Landing Page for Fantasy Mobile Game (Unity) I am developing a fantasy strategy mobile game in Unity and need a landing page to present it to players before and after release. Page sections: 1. Hero: game logo, short slogan, main image or trailer, store buttons 2. About the game: short text and 3-4 main features 3. Characters: 8 character cards with image, name and short description 4. Arenas: gallery for 4-5 arenas 5. Screenshots: swipeable gallery on mobile 6. Newsletter or pre-register form, saved to a database or email list 7. Footer: social links, contact, privacy policy page Technical requirements: - Responsive on phone, tablet and desktop - Fast loading, with compressed images and lazy loading - Basic SEO and a correct preview when the link is shared - Turkish and English versions - Texts and images easy to replace, because the game art is not finished yet - Placeholder images until I send the final art Not included: character art, animations, game coding, hosting and domain costs. Deliverables: full source code, setup on my hosting, short update guide. Milestone 1: design of the full page, desktop and mobile, for my approval Milestone 2: working page with all sections, form and both languages Milestone 3: testing, fixes, going live and source code handover Skills: HTML, CSS, JavaScript, Website Design, Responsive Web Design",
+   "author": "",
+   "created": 1798141634.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "2293530cd6aac8f5",
+   "score": 8,
+   "matched": [
+    "need a landing page",
+    "website",
+    "landing page",
+    "web design"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "דף נחיתה"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/angular-js/Fix-React-Node-Website-Bugs",
+   "title": "Fix React Node.js Website Bugs",
+   "text": "I need help identifying and fixing bugs in my React and Node.js website. Please review the existing codebase, diagnose the issues, implement the necessary fixes, and ensure the affected functionality works correctly again. The final delivery should include the updated code and a brief summary of the issues resolved.",
+   "author": "",
+   "created": 1798139767.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "df71368c44339f26",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/full-stack-development/Pengembangan-Aplikasi-Web-Rekrutmen",
+   "title": "Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API & Analytics",
+   "text": "Judul Proyek: Pengembangan Aplikasi Web Rekrutmen Custom (ATS) dengan AI CV Screening, WhatsApp API & Analytics Buat orang Indonesia, Khususnya Jakarta dan sekitarnya! Ringkasan Proyek: Kami mencari developer atau tim kecil berpengalaman untuk membangun aplikasi web rekrutmen internal (custom ATS) end-to-end berbasis otomasi dan AI. Aplikasi ini akan menggantikan pencatatan manual di Excel dan dipakai oleh beberapa level pengguna internal (tim rekrutmen/PIC, user interviewer, Manager Rekrutmen, hingga level pimpinan). Brief ini sengaja disusun secara garis besar terlebih dahulu untuk menyaring kandidat terbaik dan melihat pendekatan arsitektur yang ditawarkan. Dokumen detail per modul (field, alur approval, SLA pasti, dan mockup) akan dibahas bersama kandidat terpilih sebelum kontrak kerja final disepakati. Preferensi Lokasi Freelancer: 1. Prioritas utama: Jakarta dan sekitarnya (Jabodetabek). 2. Prioritas kedua: Jawa Barat. 3. Prioritas ketiga: Jawa Tengah/DIY, Jawa Timur, hingga Madura. (Terbuka untuk kerja remote selama komunikasi lancar dan selaras zona waktu WIB.) Profil Freelancer yang Dicari: 1. Full-stack web developer yang terbiasa membangun aplikasi bisnis multi-role dan dashboard operasional. 2. Berpengalaman di sistem HRIS, ATS, atau alur rekrutmen (screening CV hingga offering/join). 3. Berpengalaman mengintegrasikan AI/LLM untuk parsing dokumen & scoring terstruktur (dengan teknik validasi agar hasil tidak halusinasi). 4. Berpengalaman membangun workflow otomasi",
+   "author": "",
+   "created": 1798152826.0,
+   "extra": "תקציב: 750.0-1500.0 USD",
+   "kind": "post",
+   "id": "115477e239d3b91c",
+   "score": 4,
+   "matched": [
+    "web developer"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/android-app-development/Android-Commerce-App-Development-40882527",
+   "title": "Android E-Commerce App Development",
+   "text": "I need a full-featured e-commerce mobile application built specifically for Android. The goal is to give my customers a smooth shopping experience—from browsing products and adding items to their cart, through to a secure checkout with popular payment gateways. Key elements I’d like included: • A clean, searchable product catalog with category filters • Shopping cart, wish-list, and order history • Secure user registration via email, Google, or Facebook • Integration with at least one widely used payment gateway (Stripe, PayPal, or a solid local alternative) • Push notifications for promotions and order updates • Basic analytics so I can track sales, user retention, and most-viewed products • Admin panel (web-based is fine) to manage inventory, prices, and promotions Deliverables: • Production-ready APK + signed AAB for Play Store submission • All project source code (Android Studio / Kotlin or Java) • Brief setup documentation and a one-page user guide for the admin panel I’m happy to discuss UI inspiration, branding assets, and any existing REST or GraphQL back-end you prefer to connect to. If you have past e-commerce apps in your portfolio, share a link so I can see your styling and performance approach. Timeline and milestones are flexible, but I do want a functioning MVP first, followed by iterative improvements. Let’s talk through your recommended tech stack, estimated timeframe, and any questions you have before we get started.",
+   "author": "",
+   "created": 1798150721.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "0d4ccd6acbda5950",
+   "score": 4,
+   "matched": [
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "תיק עבודות"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/amazon-web-services/Update-Shopify-Amazon-Data",
+   "title": "Update Shopify and Amazon Data",
+   "text": "I need ongoing support updating sales and customer data from online sales platforms such as Shopify or Amazon. The work will involve keeping data accurate, organized, and current in reports and spreadsheets used for tracking sales and customer information. Please be comfortable working with Excel or Google Sheets and handling data carefully. Accuracy, consistency, and clear reporting are important for this role.",
+   "author": "",
+   "created": 1798143038.0,
+   "extra": "תקציב: 750.0-1250.0 INR",
+   "kind": "post",
+   "id": "7cc615e8acc177e1",
+   "score": 4,
+   "matched": [
+    "shopify"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/android-app-development/Android-Camera-Upload-Web-Gallery",
+   "title": "Android Camera Upload Web Gallery",
+   "text": "I need an Android solution that lets a phone live streaming and show it on a webpage of my laptop where phone is connected to laptop. The webpage must be accessible to anyone with the link, without requiring sign-in.",
+   "author": "",
+   "created": 1798159562.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "ac96cb4fd7b6579b",
+   "score": 4,
+   "matched": [
+    "webpage"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/software-development/Junior-Mid-Level-Software-Engineer",
+   "title": "Junior to Mid-Level Software Engineer (Remote)",
+   "text": "Hourly Rate: $20–$30 USD Job Type: Contract We are looking for a reliable and motivated junior to mid-level software engineer to help develop and maintain web applications. Responsibilities Develop and maintain software applications. Implement new features and fix bugs. Write clean, maintainable, and efficient code. Troubleshoot technical issues. Collaborate with team members and communicate progress regularly. Requirements 1–4 years of software development experience. Experience with modern frontend or backend technologies. Familiarity with REST APIs, databases, and Git. Strong problem-solving skills. Good English communication skills. Ability to work independently and learn quickly. How to Apply Please include: A brief introduction. Your technical skills and relevant experience. Your GitHub or portfolio, if available. Your expected hourly rate and availability. We value reliability, communication, and a willingness to learn more than expertise in every technology.",
+   "author": "",
+   "created": 1798153610.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "59840dbeca8bd605",
+   "score": 7,
+   "matched": [
+    "web app",
+    "frontend"
+   ],
+   "categories": [
+    "תיק עבודות",
+    "אפליקציית ווב"
+   ],
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A2%D7%9E%D7%A8%D7%99%20%D7%97%D7%A9%D7%9E%D7%9C%20-%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%9E%D7%95%D7%A1%D7%9E%D7%9A%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&query_place_id=ChIJuXctBq6LNIoRlutuFN3UTXw",
+   "title": "עמרי חשמל -חשמלאי מוסמך ירושלים",
+   "text": "חשמלאי · ירושלים · ⭐ 5 (15 ביקורות) · 📞 ⁦+972 50-570-1372⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 50-570-1372",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "b2cd8c268bd0a3cd",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%90%D7%95%D7%A8%20%D7%9E%D7%99%D7%9B%D7%90%D7%9C%D7%99%20-%20%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%9E%D7%95%D7%A1%D7%9E%D7%9A%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&query_place_id=ChIJa59I-G7xcI8RZ7Ck2vc7K0I",
+   "title": "מאור מיכאלי - חשמלאי מוסמך בירושלים",
+   "text": "חשמלאי · ירושלים · ⭐ 5 (63 ביקורות) · 📞 ⁦+972 54-733-2245⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-733-2245",
+   "score": 10,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "4903927409dd970f",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%92%D7%99%D7%91%20-%20%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%97%D7%A9%D7%9E%D7%9C%20%7C%20%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%9E%D7%95%D7%A1%D7%9E%D7%9A%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&query_place_id=ChIJ0ftLY_jGEoARRaACVNC4rXc",
+   "title": "שגיב - שירותי חשמל | חשמלאי מוסמך בירושלים",
+   "text": "חשמלאי · ירושלים · ⭐ 5 (17 ביקורות) · 📞 ⁦+972 52-477-7170⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 52-477-7170",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "8bc42de6d2607b03",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%9E%D7%95%D7%A1%D7%9E%D7%9A%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&query_place_id=ChIJ53KHiSTQuqERMDQbCXgV3zY",
+   "title": "חשמלאי מוסמך בירושלים",
+   "text": "חשמלאי · ירושלים · ⭐ 5 (6 ביקורות) · 📞 ⁦+972 58-427-0082⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 58-427-0082",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "54a4da030b4cfac0",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%97%D7%A9%D7%9E%D7%9C%D7%90%D7%99%20%D7%90%D7%A7%D7%A1%D7%A4%D7%A8%D7%A1%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&query_place_id=ChIJh0Tkf-TXAhURwtgSzFFGFco",
+   "title": "חשמלאי אקספרס ירושלים",
+   "text": "חשמלאי · הרב חיים אבולעפיה 29, ירושלים, 94307, ישראל · ⭐ 5 (10 ביקורות) · 📞 ⁦+972 2-376-0115⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 2-376-0115",
+   "score": 8,
+   "categories": [
+    "עסק בלי אתר",
+    "חשמלאי"
+   ],
+   "matched": [],
+   "id": "66dbea5049088df0",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%9C%D7%99%20%D7%A9%D7%A8%D7%95%D7%AA%D7%99%20%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%A6%D7%99%D7%94&query_place_id=ChIJ95Od1SYoAxURZMcYsSUhh44",
+   "title": "אלי שרותי אינסטלציה",
+   "text": "שרברב · נפתלי 8, ירושלים, ישראל · ⭐ 4.9 (39 ביקורות) · 📞 ⁦+972 54-454-5197⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-454-5197",
+   "score": 9,
+   "categories": [
+    "עסק בלי אתר",
+    "שרברב"
+   ],
+   "matched": [],
+   "id": "0df86dd6a8500c7b",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%9C%D7%99%D7%A9%D7%99%D7%91%20%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%A6%D7%99%D7%94%20%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%98%D7%95%D7%A8%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D%20%D7%95%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%94%20-%20elyashiv%20plumber%20Jerusalem&query_place_id=ChIJfzz_TLqlYGMRDlFnQQNCv8w",
+   "title": "אלישיב אינסטלציה אינסטלטור בירושלים והסביבה - elyashiv plumber Jerusalem",
+   "text": "שרברב · ירושלים · ⭐ 5 (33 ביקורות) · 📞 ⁦+972 58-423-2504⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 58-423-2504",
+   "score": 9,
+   "categories": [
+    "עסק בלי אתר",
+    "שרברב"
+   ],
+   "matched": [],
+   "id": "3879ea330e020c6c",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%98%D7%95%D7%A8%20%D7%A6%D7%90%D7%A8%D7%95%D7%9D%20-%20%D7%91%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D&query_place_id=ChIJ57qeCwsIiGsRTWboGsAlNlk",
+   "title": "אינסטלטור צארום - בירושלים",
+   "text": "שרברב · ירושלים · ⭐ 5 (51 ביקורות) · 📞 ⁦+972 52-260-4772⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 52-260-4772",
+   "score": 10,
+   "categories": [
+    "עסק בלי אתר",
+    "שרברב"
+   ],
+   "matched": [],
+   "id": "6f0ad953d14c9118",
+   "found": 1798161785.8453257
+  },
+  {
+   "source": "Google Maps",
+   "url": "https://www.google.com/maps/search/?api=1&query=Prupis%20Plumbing%20LTD%20%3A%20%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%20%D7%90%D7%99%D7%A0%D7%A1%D7%98%D7%9C%D7%A6%D7%99%D7%94%20%D7%91%D7%A2''%D7%9E&query_place_id=ChIJ5QUS0s8qAxUR1NggGs8gk8A",
+   "title": "Prupis Plumbing LTD : פרופס אינסטלציה בע''מ",
+   "text": "שרברב · ירושלים · ⭐ 5 (60 ביקורות) · 📞 ⁦+972 54-323-7877⁩",
+   "author": "",
+   "created": 1798161785.8453257,
+   "extra": "אין אתר",
+   "kind": "business",
+   "phone": "+972 54-323-7877",
+   "score": 10,
+   "categories": [
+    "עסק בלי אתר",
+    "שרברב"
+   ],
+   "matched": [],
+   "id": "e5e0ad689838f36c",
+   "found": 1798161785.8453257
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/ai-chatbot-development/Website-Customer-Support-Assistant",
@@ -29338,523 +29847,6 @@
     "אתר תדמית לעסק",
     "אפליקציית ווב"
    ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/laravel/Redesign-Rebuild-Laravel-Platform",
-   "title": "Redesign and Rebuild Laravel Platform",
-   "text": "# Complete Website Redesign & Rebuild – PHP Laravel Developer We are looking for an experienced PHP/Laravel developer or development team to analyse, redesign and rebuild an existing website into a modern, professional and fully responsive platform. ### 1. First, explore the existing website Before submitting your proposal, visit: https://botdigit.com Explore the website thoroughly, understand its functionality, navigation, user experience and existing features. Create an account and explore the available functionality after login wherever accessible. We want developers who understand the existing product before suggesting improvements. ### 2. Project requirements We are looking for improvements in: - Complete website UI/UX redesign. - Modern, clean and professional interface. - Responsive desktop, tablet and mobile experience. - Improved navigation and user journeys. - PHP and Laravel backend development. - Improved frontend architecture and performance. - User registration, authentication and account dashboards. - Existing functionality and business logic preservation. - Database structure and API improvements where necessary. - SEO-friendly architecture and page structure. - Security, scalability and maintainability. ### 3. What we expect from developers Please do not submit a generic proposal generated entirely by AI. We want developers to personally explore the website and provide their own technical assessment. Your proposal must include: 1. What you understood about th",
-   "author": "",
-   "created": 1796999432.0,
-   "extra": "תקציב: 12500.0-37500.0 INR",
-   "kind": "post",
-   "id": "d9edb72a62303cc0",
-   "score": 7,
-   "matched": [
-    "website redesign",
-    "website",
-    "frontend"
-   ],
-   "categories": [
-    "אתר תדמית לעסק",
-    "אפליקציית ווב",
-    "עיצוב מחדש / תיקון"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/content-writing/Improve-Website-Page-Content",
-   "title": "Improve Website Page Content",
-   "text": "I need existing website page content reviewed and improved for clarity, readability, grammar, and overall flow. The goal is to strengthen the current writing while preserving the intended message and making the pages more polished and effective.",
-   "author": "",
-   "created": 1796998689.0,
-   "extra": "תקציב: 750.0-1250.0 INR",
-   "kind": "post",
-   "id": "126918ed56cb8f06",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/business-development/Commission-Based-Sales-Lead-for",
-   "title": "Commission-Based Sales Lead for Digital Marketing & Web Development Agency",
-   "text": "About K.Mediahouse K.Mediahouse is a growing digital marketing, creative and technology agency helping businesses build their online presence and grow through digital solutions. We are looking for our first motivated Sales Lead / Business Development Executive to help us acquire new clients and generate revenue. Your Responsibilities: * Identify potential clients, businesses, startups and brands. * Generate qualified leads through LinkedIn, Instagram, email and other channels. * Reach out to business owners and decision-makers. * Pitch K.Mediahouse services professionally. * Book meetings and arrange client consultations. * Follow up with prospects and convert leads into paying customers. * Build long-term client relationships. * Maintain a record of leads, conversations and sales progress. Services You Will Be Selling: * Website Development * Landing Page Development * Social Media Management * Digital Marketing * Branding and Graphic Design * Video Editing and Content Creation * AI Automation and Business Solutions Compensation Structure: * Commission-based opportunity. * 8–12% commission on successfully collected client payments, depending on performance and deal contribution. * No fixed salary initially. * Opportunity to grow into a Sales Manager / Head of Sales role as the agency expands. Ideal Candidate: * Excellent communication and convincing skills. * Experience in sales, lead generation or business development is preferred. * Ability to independently find and approa",
-   "author": "",
-   "created": 1796997270.0,
-   "extra": "תקציב: 1250.0-2500.0 INR",
-   "kind": "post",
-   "id": "579f903391974d12",
-   "score": 5,
-   "matched": [
-    "website",
-    "landing page"
-   ],
-   "categories": [
-    "דף נחיתה",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/digital-marketing/Freelance-Digital-Marketing-Performance",
-   "title": "Freelance Digital Marketing & Performance Marketing Specialist",
-   "text": "Freelance Digital Marketing & Performance Marketing Specialist SEO | Lead Generation | Paid Search | Social Media | Branding & Content Creation Company: Endera Motors LLC Position Type: Freelance / Independent Contractor Location: Remote Engagement: Project-based with potential for ongoing work About the Opportunity Endera Motors LLC is seeking a creative, strategic, and results-driven Freelance Digital Marketing Specialist to help strengthen our brand presence, expand our digital reach, increase market awareness, and generate qualified sales leads. We are a U.S.-based specialty vehicle manufacturer serving the commercial transportation and school bus markets. As our company continues to grow, we are looking for an experienced marketing professional who understands how to connect marketing strategy, creative content, and performance-driven campaigns with measurable business results. The ideal candidate is both analytical and creative—someone who understands SEO, paid advertising, lead generation, and performance marketing, while also having a strong eye for branding, social media, messaging, and compelling content. We are looking for someone who can bring fresh ideas, take ownership of marketing initiatives, and develop strategies that help drive business growth. Key Responsibilities 1. Digital Marketing & SEO Develop and implement SEO strategies to improve website visibility and organic search rankings. Conduct keyword research and competitor analysis. Optimize website conte",
-   "author": "",
-   "created": 1796993166.0,
-   "extra": "תקציב: 1500.0-3000.0 USD",
-   "kind": "post",
-   "id": "f9e88316f461c8ba",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/internet-marketing/SEO-Strategy-for-Lead-Generation",
-   "title": "SEO Strategy for Lead Generation -- 3",
-   "text": "My website needs strategic SEO work aimed at turning organic traffic into qualified phone calls and contact-form enquiries. The audience I care about most is businesses actively looking for professional services, so every optimisation step should speak to B2B intent rather than general consumer searches. The core of the project is our main service pages: they must rank, load fast, and immediately signal trust. I want you to start with solid keyword and competitor research, map those terms to each service page, and refine on-page elements—titles, meta descriptions, headers, copy, internal links, schema—so Google and decision-makers understand our value instantly. A technical audit comes next: page-speed tuning, mobile friendliness, structured data, crawl-error fixes, and any indexation hurdles. Once foundations are in place, bring authoritative backlinks and industry citations that reinforce our expertise. Content ideas are welcome too, but only if they funnel visitors toward calling or filling out a form. Please include conversion tracking in Google Analytics and Search Console setup so we can measure rankings, organic traffic to service pages, and, most critically, the volume of calls and form submissions. I’m open to your suggestions on additional tools or tactics that will reliably raise enquiry numbers. Deliverables • Keyword & competitor research report • On-page optimisation for all main service pages • Technical audit with implemented fixes • Link-building plan & first",
-   "author": "",
-   "created": 1796990545.0,
-   "extra": "תקציב: 30.0-250.0 SGD",
-   "kind": "post",
-   "id": "2c3774d07123b553",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Oryvia-clothing-store",
-   "title": "Oryvia clothing store",
-   "text": "I need a new website for my clothing brand, Oryvia. The site should have a bold, streetwear-inspired look and feel, taking general inspiration from the shopping experience on \"outlawstudio.shop\" without copying its design or style. The website needs to make it easy for customers to browse clothing, select their size, add items to a cart, and pay online through a secure checkout. Please include these core pages: - Shop page - About the brand page - Contact page The finished website should feel original, visually strong, mobile-friendly, and easy for me to manage as the brand grows.",
-   "author": "",
-   "created": 1796988437.0,
-   "extra": "תקציב: 10.0-30.0 AUD",
-   "kind": "post",
-   "id": "446aac6cb6d26c51",
-   "score": 6,
-   "matched": [
-    "need a new website",
-    "website"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/lead-generation/Generate-Web-Development-Client-Leads",
-   "title": "Generate Web Development Client Leads",
-   "text": "I need ongoing lead generation for web development and WooCommerce projects, targeting prospects in any country worldwide. *Commission of 25%* via milestones only Please focus on: - Small local businesses needing a new website - Online stores needing WooCommerce help - Established companies needing website upgrades Initial outreach should be handled through Email messages and LinkedIn messages. I need qualified, relevant prospects who are likely to need website design, development, redesign, maintenance, or WooCommerce support. What I Build: High-converting landing pages and business websites (WordPress, React, HTML/CSS/JS) E-commerce stores using WordPress and WooCommerce Custom web applications backed by Node.js, Express, and SQL Ideal Candidate: Proven experience sourcing small business or e-commerce leads Clear communication and accurate client requirements gathering Comfortable working transparently through milestones The deliverable should include organized lead details, including business name, contact person where available, website, email address and/or LinkedIn profile, location, and a brief note on why the prospect is a suitable fit.",
-   "author": "",
-   "created": 1796988145.0,
-   "extra": "תקציב: 750.0-1250.0 INR",
-   "kind": "post",
-   "id": "bbcfb9a8bd55614f",
-   "score": 6,
-   "matched": [
-    "website",
-    "landing page",
-    "online store"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "דף נחיתה",
-    "וורדפרס",
-    "אתר תדמית לעסק",
-    "אפליקציית ווב",
-    "עיצוב מחדש / תיקון"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/branding/Update-presentation-branding-for",
-   "title": "Update presentation and branding for 4 products so it can be used in Flyers, web and packaging",
-   "text": "Paid sample ($100): range flyer for 4 products. The best one gets the full job. About us We are a small European company selling a few simple physical products for professional work vehicles: about ten products under four product names. Each product has its own logo and they share one typeface. That part works. What does not work is how we present them. Our product sheets, brochure and web pages were made at different times and do not look like they come from the same company. We want one clear, consistent way of presenting our products, one by one and together. This is a layout job, not a rebrand. Logos and typeface stay. Small logo adjustments are welcome if a layout needs them, but they are not the point. Names are confidential at this stage. The four product names (placeholders) - Product A: our main product, the premium choice. - Product B: a simpler, cheaper product of the same kind. Its material should look related to A, but plainer. - Range C: three small accessories for A and B. - Product D: a different type of product for the same customers. The full job (fixed scope) 1. One A4 product sheet template that works for all four product names: where the logo sits, headline, photo, key benefits, technical facts, contact. 2. Two finished product sheets with our text and photos: Product A and Product B. 3. A short style sheet, 2 to 4 pages: colours, type sizes, photo treatment, logo placement, so that everything made later follows the same rules. 4. One finished A4 range fl",
-   "author": "",
-   "created": 1796987310.0,
-   "extra": "תקציב: 99.0-101.0 USD",
-   "kind": "post",
-   "id": "df5ae5da1d6e313b",
-   "score": 6,
-   "matched": [
-    "web page"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/ethereum/WordPress-Ethereum-NFT-Marketplace",
-   "title": "WordPress Ethereum NFT Marketplace",
-   "text": "I need a WordPress-based NFT marketplace where artists can create, mint, and sell their NFTs using the Ethereum blockchain. The site should provide a clear artist workflow for uploading NFT assets, creating listings, and managing their items, along with a buyer-friendly marketplace for browsing and purchasing available NFTs. Please build a polished, functional solution with the necessary WordPress integration, Ethereum wallet connectivity, and NFT marketplace features.",
-   "author": "",
-   "created": 1797050712.0,
-   "extra": "תקציב: 1500.0-3000.0 USD",
-   "kind": "post",
-   "id": "7a3b4c3c8f955831",
-   "score": 6,
-   "matched": [
-    "need a wordpress",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/website-development/Fix-WordPress-Site-Functionality-Issues",
-   "title": "Fix WordPress Site Functionality Issues",
-   "text": "I have lots of issues on my Wordpress site that I need help fixing.",
-   "author": "",
-   "created": 1796995451.0,
-   "extra": "תקציב: 25.0-50.0 USD",
-   "kind": "post",
-   "id": "089ed4050c560063",
-   "score": 4,
-   "matched": [
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/digital-marketing/Shopify-Digital-Download-Store-Setup",
-   "title": "Shopify Digital Download Store Setup",
-   "text": "I need a Shopify store built to sell downloadable digital products such as ebooks, templates, and printables. The store should provide a smooth shopping experience and automatically deliver a download link immediately after payment. Please set up the required Shopify configuration, product structure, and digital delivery workflow so customers can purchase and access their files reliably.",
-   "author": "",
-   "created": 1797022283.0,
-   "extra": "תקציב: 150000.0-250000.0 INR",
-   "kind": "post",
-   "id": "7bd650d61dd20766",
-   "score": 6,
-   "matched": [
-    "need a shopify",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/shopify-site/Shopify-Store-Setup-for-Export",
-   "title": "Shopify Store Setup for Export-Quality Powdered Foods",
-   "text": "I want to launch a Shopify store selling high-quality dried vegetable and fruit powders to both Indian and international markets. I need support with: • Finding reliable suppliers or manufacturers (domestic and international) offering the best quality and pricing, willing to work with advance payment. • Creating compelling, trust-building product listings that highlight health benefits and convenience. • Branding, including logo and attractive, export-ready packaging design. • Developing a marketing strategy to target both Indian and overseas customers from day one. Ideal freelancers will have experience in Shopify, food product sourcing, e-commerce marketing, and branding. Experience with export markets and building trust for advance payments is highly valued.",
-   "author": "",
-   "created": 1796992823.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "84315966dd5268e0",
-   "score": 5,
-   "matched": [
-    "e-commerce",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "מסעדה/אוכל"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/project-management/Test-Project-Management-Web-App",
-   "title": "Test Project Management Web App",
-   "text": "I need my project management web app tested within a maximum of 1.5 hours, any time between Wednesday 16 and Friday 18 December. Please start your bid with the word \"KANBAN\". You will create an account and test both Agile and Waterfall project setups. Set up projects, add at least 10 cards, and explore the planning tools, including the Gantt view, RAID log, sprints or phases, and status reporting. Please test the web app on more than one device, using any suitable Windows or Mac computer, phone, tablet, or computer setup. The mobile version should be accessed through a web shortcut, not an app. By Friday 18 December, send me a short written feedback report covering: - Where you got stuck - Features you never used - Anything broken, with screenshots - Your experience setting up projects and adding cards - How the Gantt, RAID log, sprints, phases, and other planning tools worked across devices I will send the link and invite code once hired. Please do not use real client data. Many thanks.",
-   "author": "",
-   "created": 1797043172.0,
-   "extra": "תקציב: 10.0-20.0 GBP",
-   "kind": "post",
-   "id": "bff2893b8bfafee1",
-   "score": 4,
-   "matched": [
-    "web app"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/full-stack-development/Laravel-Pizza-Ordering-Web-App-40862366",
-   "title": "Laravel Pizza Ordering Web App - 11/12/2026 20:50 EST",
-   "text": "Yeyo's Pizza: Online Ordering Web App (Laravel) A full-stack web application for a pizzeria that lets customers browse the menu, build a cart and place delivery orders online, while the owner manages everything from an admin panel. Customer features Product menu with categories and images Search powered by Laravel Scout (Algolia-ready) Shopping cart and checkout Pay by cash or by card through Stripe Checkout Delivery fee and WhatsApp contact configured per shop Admin features Secure login and admin dashboard Create, edit and delete products, including image uploads Order management Export reports to PDF and Excel Technical details Backend: PHP 8.3, Laravel 13 Frontend: Blade templates, Vite, Sass Database: PostgreSQL (SQLite for local development) Payments: Stripe Search: Laravel Scout Deployment: Docker, hosted on Railway Live demo: [pon aquí tu URL de Railway] Source code: [pon aquí tu enlace de GitHub, si es público] Versión en español Yeyo's Pizza: aplicación web de pedidos en línea (Laravel) Aplicación web completa para una pizzería: los clientes consultan el menú, arman su carrito y hacen pedidos a domicilio, y el dueño administra todo desde un panel. Para el cliente: menú con categorías e imágenes, búsqueda con Laravel Scout (compatible con Algolia), carrito y checkout, pago en efectivo o con tarjeta mediante Stripe, costo de envío y contacto por WhatsApp configurables. Para el administrador: inicio de sesión seguro, panel de administración, alta, edición y baja de pro",
-   "author": "",
-   "created": 1797040210.0,
-   "extra": "תקציב: 10.0-30.0 USD",
-   "kind": "post",
-   "id": "8809072779415252",
-   "score": 5,
-   "matched": [
-    "web app",
-    "frontend"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/full-stack-development/Laravel-Pizza-Ordering-Web-App",
-   "title": "Laravel Pizza Ordering Web App - 10/12/2026 20:19 EST",
-   "text": "Yeyo's Pizza: Online Ordering Web App (Laravel) A full-stack web application for a pizzeria that lets customers browse the menu, build a cart and place delivery orders online, while the owner manages everything from an admin panel. Customer features Product menu with categories and images Search powered by Laravel Scout (Algolia-ready) Shopping cart and checkout Pay by cash or by card through Stripe Checkout Delivery fee and WhatsApp contact configured per shop Admin features Secure login and admin dashboard Create, edit and delete products, including image uploads Order management Export reports to PDF and Excel Technical details Backend: PHP 8.3, Laravel 13 Frontend: Blade templates, Vite, Sass Database: PostgreSQL (SQLite for local development) Payments: Stripe Search: Laravel Scout Deployment: Docker, hosted on Railway Live demo: [pon aquí tu URL de Railway] Source code: [pon aquí tu enlace de GitHub, si es público] Versión en español Yeyo's Pizza: aplicación web de pedidos en línea (Laravel) Aplicación web completa para una pizzería: los clientes consultan el menú, arman su carrito y hacen pedidos a domicilio, y el dueño administra todo desde un panel. Para el cliente: menú con categorías e imágenes, búsqueda con Laravel Scout (compatible con Algolia), carrito y checkout, pago en efectivo o con tarjeta mediante Stripe, costo de envío y contacto por WhatsApp configurables. Para el administrador: inicio de sesión seguro, panel de administración, alta, edición y baja de pro",
-   "author": "",
-   "created": 1797040152.0,
-   "extra": "תקציב: 10.0-30.0 USD",
-   "kind": "post",
-   "id": "ccfb16c759e0c693",
-   "score": 5,
-   "matched": [
-    "web app",
-    "frontend"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/full-stack-development/Full-Stack-Web-App-Development-40862360",
-   "title": "Full-Stack Web App Development",
-   "text": "I need a full-time remote software development engineer to build a web application from an idea or plan. The work will cover both user-facing screens and design as well as server-side features and databases. I want someone who can take ownership of the full development process, helping turn the initial concept into a functional, scalable web application. Please share relevant full-stack web development experience, including examples of applications you have built from the ground up.",
-   "author": "",
-   "created": 1797039500.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "a392ecd26a9e282b",
-   "score": 4,
-   "matched": [
-    "web app"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/database-development/Update-PHP-App-for-MySQL",
-   "title": "Update PHP App for MySQL 8",
-   "text": "My hosting provider is upgrading MySQL from 5.7 to 8.0, and I need my existing PHP web application updated so it remains compatible after the upgrade. The application currently uses older mysql_* functions for database connections. Please replace or update the database-related PHP code so it works correctly with MySQL 8.0. The database functionality includes forms that add or update information, along with reports, searches, and admin pages. This work is limited to MySQL 8.0 compatibility. I do not need additional security improvements or broader code changes at this stage. The completed code should allow all affected database features to function correctly on the upgraded hosting environment.",
-   "author": "",
-   "created": 1797032272.0,
-   "extra": "תקציב: 750.0-1500.0 USD",
-   "kind": "post",
-   "id": "8fd7b3a4b420a18a",
-   "score": 4,
-   "matched": [
-    "web app"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/app-development/Refine-Finalize-Guestbook-Web-iPad",
-   "title": "Refine/Finalize Guestbook Web & iPad App",
-   "text": "Developer Needed – Refine Existing Web App & Create iPad App I'm looking for a developer to help finalize an existing digital guestbook application built using Manus and prepare it for commercial launch. The application is already largely functional, with the core features, interface and workflows in place. I am not looking to rebuild it from scratch. Scope of work: Minor UI/UX refinements and finalizing the digital guestbook designs based on provided references. Fix any existing bugs and test functionality. Integrate Stripe for one-time payments and recurring monthly subscriptions. Ensure subscription plans, event allowances and account access function correctly. Migrate the existing application to independent hosting outside of Manus. Convert the existing PWA into a standalone iPad app, reusing as much of the existing code as possible. Assist with Apple App Store submission. I'm open to AI-assisted development to keep costs and development time reasonable. I'm looking for someone who can work efficiently with the existing codebase and help get the product ready to sell. Please provide your estimated cost, timeline and relevant experience. There is also potential for ongoing work as the platform grows.",
-   "author": "",
-   "created": 1797028040.0,
-   "extra": "תקציב: 750.0-1500.0 CAD",
-   "kind": "post",
-   "id": "37688e3c7f28d0f7",
-   "score": 6,
-   "matched": [
-    "looking for a developer",
-    "web app"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/android/Android-VPN-App-Development-40862233",
-   "title": "Android VPN App Development",
-   "text": "I'm looking to develop an Android VPN app primarily for accessing websites and apps blocked in certain locations. The app should allow users to sign in with Google and automatically select the fastest VPN location. Key requirements: - VPN functionality to bypass geo-restrictions - Google sign-in integration - Automatic, fastest location selection Ideal skills and experience: - Experience in Android app development - Proficiency in VPN technology - Strong background in secure authentication methods - UI/UX design for a user-friendly experience Please provide examples of similar work done.",
-   "author": "",
-   "created": 1797027133.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "802aa0c4d0964936",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/php/Small-custom-web-app-MVP",
-   "title": "Small custom web app (MVP): user login, one core feature + admin dashboard",
-   "text": "I'm looking for a developer to build a small, focused first version (MVP) of a custom web app. The scope is deliberately kept tight to fit the budget; more features will follow later as separate paid milestones for the right person. SCOPE (version 1) 1. User accounts: sign up, log in, log out, and password reset by email. 2. One core feature: logged-in users can create, view, edit and delete their own records through a simple form (e.g. requests/bookings/entries; I will confirm the exact fields with the hired developer, roughly 5 to 10 fields). 3. Admin dashboard: an admin login that lists all users and all records, with search/filter and the ability to edit or delete them. 4. Clean, simple, mobile-responsive design (a light template or framework is fine). 5. Deployment to my hosting/domain (or a recommended low-cost host), with setup notes. Any stack is fine (e.g. Laravel/PHP, Node, or a well-justified low-code option) as long as I own the code and can host it myself. DONE MEANS (acceptance criteria) - The app is live on my domain over HTTPS. - A new user can sign up, log in, reset their password via email and log out. - A user can create, edit and delete their own records and cannot see other users' records. - The admin can see, search, edit and delete all users and records. - All pages work on current Chrome, Safari and Firefox, and on a phone screen. - Full source code is delivered (Git repository or zip), plus a short README covering setup, deployment and how to create a",
-   "author": "",
-   "created": 1797024367.0,
-   "extra": "תקציב: 250.0-750.0 CAD",
-   "kind": "post",
-   "id": "fa3c7e6cdb62d506",
-   "score": 6,
-   "matched": [
-    "looking for a developer",
-    "web app"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/penetration-testing/Cyber-Essentials-Plus-CREST-Pen",
-   "title": "Cyber Essentials Plus and CREST Pen Test for SaaS",
-   "text": "I need a comprehensive security review of my SaaS platform to prepare for Cyber Essentials Plus certification and complete a CREST-approved penetration test. The review should cover: - Customer-facing web application - Cloud servers and hosting setup (Netlify) - Employee devices, accounts, and internal systems Ideal skills and experience: - Expertise in Cyber Essentials Plus and CREST standards - Experience with Netlify security - Strong background in securing SaaS platforms - Proven track record in penetration testing and vulnerability assessments - Familiarity with securing employee devices and internal systems",
-   "author": "",
-   "created": 1797018635.0,
-   "extra": "תקציב: 250.0-750.0 GBP",
-   "kind": "post",
-   "id": "9ba52b67b91d6792",
-   "score": 4,
-   "matched": [
-    "web app"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Kermeet+%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F",
-   "title": "Kermeet",
-   "text": "בר · שדרות הילד 18 רמת גן · 📞 ⁦+972-3-622-2088⁩",
-   "author": "",
-   "created": 1797054891.8295925,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972-3-622-2088",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בר"
-   ],
-   "matched": [],
-   "id": "c9e1bf63f945c63d",
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%99%D7%90%D7%9C%D7%99+%D7%91%D7%A9%D7%9B%D7%95%D7%A0%D7%94+%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F",
-   "title": "יאלי בשכונה",
-   "text": "grocery · שפירא 3 רמת גן · 📞 ⁦+972 3 673 1983⁩",
-   "author": "",
-   "created": 1797054891.8295925,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 3 673 1983",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "grocery"
-   ],
-   "matched": [],
-   "id": "889914a69fe93b5f",
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A0%D7%98%D7%94+%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F",
-   "title": "מנטה",
-   "text": "מכולת · זאב ז'בוטינסקי 4 רמת גן · 📞 ⁦+97236135468⁩",
-   "author": "",
-   "created": 1797054891.8295925,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97236135468",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכולת"
-   ],
-   "matched": [],
-   "id": "5fa16d18ef61074a",
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A4%D7%94+-+%D7%A7%D7%95%D7%A0%D7%93%D7%99%D7%98%D7%95%D7%A8%D7%99%D7%94+%D7%94%D7%A8%D7%95%D7%90%22%D7%94+%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F",
-   "title": "קפה - קונדיטוריה הרוא\"ה",
-   "text": "בית קפה · הרא\"ה 29 רמת גן · 📞 ⁦+972542547232⁩",
-   "author": "",
-   "created": 1797054891.8295925,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972542547232",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית קפה"
-   ],
-   "matched": [],
-   "id": "bba5fbb305ac087b",
-   "found": 1797054891.8295925
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%AA%D7%9B%D7%A9%D7%99%D7%98%D7%99+%D7%A7%D7%9C%D7%90%D7%A1%D7%99%D7%A7+%D7%A8%D7%9E%D7%AA+%D7%92%D7%9F",
-   "title": "תכשיטי קלאסיק",
-   "text": "תכשיטים · רמת גן · 📞 ⁦+972 37517082⁩",
-   "author": "",
-   "created": 1797054891.8295925,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 37517082",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "תכשיטים"
-   ],
-   "matched": [],
-   "id": "62ac9d2f88836469",
    "found": 1797054891.8295925
   }
  ]
