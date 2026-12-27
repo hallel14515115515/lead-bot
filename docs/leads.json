@@ -1,16 +1,491 @@
 {
- "updated": 1798377965.8801224,
+ "updated": 1798401014.403286,
  "stats": {
   "reddit": 0,
-  "hackernews": 110,
-  "freelancer": 240,
+  "hackernews": 118,
+  "freelancer": 238,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
   "apify_google_maps": 0,
-  "openstreetmap": 84
+  "openstreetmap": 43
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/api-integration/Build-Multi-Portal-Travel-Booking",
+   "title": "Build Multi-Portal Travel Booking Platform",
+   "text": "I need a real-time travel website for B2B, B2C, and corporate travel, with functionality comparable to leading OTA platforms. The platform must support connections to multiple travel service APIs so inventory, pricing, availability, booking, payments, and booking updates can work in real time. Customers should be able to book flights, hotels, holiday packages, transfers, activities, car rentals, and travel insurance. Separate login and booking areas are required for travel agents and their staff, corporate companies and their employees, and direct customers booking for themselves. Each division should have the relevant features and controls used by leading companies for their respective customer types. After logging in, users should be able to search, book, pay, and manage bookings. The platform must also support special prices, credit limits, and invoices, along with corporate features for managing employees, travel rules, and approval requests. The final deliverable should be a responsive, secure, real-time travel booking platform with multi-API integration and dedicated portals for B2B agents, corporate travel clients, and B2C customers. Will also require app for all divisions",
+   "author": "",
+   "created": 1798400799.0,
+   "extra": "תקציב: 250000.0-500000.0 INR",
+   "kind": "post",
+   "id": "84de75469e5f2cf2",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-automation/Automation-for-Finance-Marketing-Data",
+   "title": "AI Automation for Finance Marketing Data",
+   "text": "AI Automation Developer – BB Cakes Vending Machine Business ABOUT US BB Cakes is a Birmingham-based business planning to operate 50–100 refrigerated vending machines selling cakes, desserts, snacks and drinks across the UK. We need one connected AI automation system for products, marketing, customer service, location outreach, machine operations and finance. IMPORTANT WORKING RULES Build ONE task at a time. For each task: explain the plan in simple English; list free/paid software and ongoing costs; build it; demonstrate it; test it; fix errors; provide source code, access and instructions; then wait for our written approval before starting the next task. Quote for Task 1 ONLY. We own all accounts, data, media, source code and workflows. Prefer free/open-source software hosted on our VPS. No paid subscriptions without approval. TASK 1 – PROJECT SETUP AND STRUCTURE Create BB_CAKES_AI_AUTOMATION with separate folders for: Project Management; Product Database; Photos; Videos; Advertising; Brochures; FAQ; Business Knowledge; CRM; Sales Channels; WhatsApp; Email; Customer Service; Leads; Appointments; Proposals; Contracts; Website; Machine Locations; Social Media (individual folders for Facebook, Instagram, TikTok, YouTube/Shorts, LinkedIn, X, Pinterest, Google Business Profile); Social Replies; AI Images; AI Videos; Campaigns; Location Outreach (petrol stations, hotels, shopping centres, offices, hospitals, universities, gyms and other businesses); Competitor Research; Machine Ma",
+   "author": "",
+   "created": 1798399961.0,
+   "extra": "תקציב: 20.0-250.0 GBP",
+   "kind": "post",
+   "id": "c24ec7ac4add02f9",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/digital-marketing/High-Authority-EdTech-Backlinks",
+   "title": "500 High-Authority EdTech Backlinks DA 50+",
+   "text": "I need 500 do-follow backlinks for an edtech website, each from domains with a DA of 50 or higher. The backlinks should come primarily from Education and e-learning websites and be relevant, natural, and suitable for improving search visibility and authority. Please build links to the following pages: - Homepage and main product pages - Course or learning-resource pages - Blog articles targeting specific search terms I expect a clear final report showing the live backlink URLs, target pages, anchor text used, and referring domain metrics. All links must be do-follow, indexable, and placed on genuine websites without spam, PBNs, or low-quality link farms.",
+   "author": "",
+   "created": 1798397582.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "24f80c02175edb24",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ui-design/commerce-Website-Development-40885869",
+   "title": "E-commerce Website Development",
+   "text": "I need a website to sell physical products. The website should allow customers to choose product options like size and color, and pay online with a card or digital wallet. Key Requirements: - User-friendly interface - Secure payment integration - Product option selection Ideal Skills and Experience: - Experience in building e-commerce websites - Proficiency in payment gateway integration - Strong UI/UX design skills Please provide a portfolio of similar work. Looking forward to your bids!",
+   "author": "",
+   "created": 1798394985.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "0f34c2d322ac56f1",
+   "score": 7,
+   "matched": [
+    "need a website",
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "תיק עבודות"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Pretty-Smiles-Dental-Clinic",
+   "title": "Pretty Smiles Dental Clinic",
+   "text": "# Pretty Smiles Dental Clinic – Responsive Website Design & Development Designed and developed a modern, professional and fully responsive landing page for Pretty Smiles Dental Clinic. **Project Overview:** The objective was to create a clean, welcoming and user-friendly website that helps patients explore dental services, learn about the dentist and easily contact the clinic. **Key Features & Functionality:** - Modern UI/UX with a professional purple-and-white brand theme. - Fully responsive design for desktops, tablets and mobile devices. - Interactive navigation with smooth scrolling. - Attractive hero section and clinic introduction. - Interactive dental service cards with popup information. - Dentist profile and professional details. - Animated patient testimonial slider. - Interactive FAQ accordion. - Appointment enquiry form integrated with WhatsApp Click-to-Chat. - Contact section featuring clinic details and opening hours. - Embedded Google Maps location. - Floating WhatsApp contact button. - Back-to-top floating navigation button. - Smooth animations, hover effects and responsive layouts. - Basic SEO optimization and favicon integration. **Technology Stack:** - HTML5 - CSS3 - Vanilla JavaScript - WhatsApp Click-to-Chat - Google Maps Embed - Vercel Hosting **Deployment:** Hosted on Vercel using its free hosting plan. **Project Goal:** To provide a professional digital presence for a dental clinic while making it easier for prospective patients to explore services and",
+   "author": "",
+   "created": 1798394511.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "32af4799fac0a016",
+   "score": 5,
+   "matched": [
+    "website",
+    "landing page"
+   ],
+   "categories": [
+    "דף נחיתה"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/adobe-illustrator/Commerce-Digital-Marketer-Social-Media",
+   "title": "E-Commerce Digital Marketer & Social Media Growth Specialist (Drive Website Sales & Orders)",
+   "text": "About the Role We have an active e-commerce website and are looking for an experienced, results-driven Digital Marketing Freelancer to take ownership of growing our online sales. Your primary goal is simple: drive consistent, qualified traffic to our website and convert that traffic into paying orders through social media, paid advertising, and smart marketing strategies. We are not looking for someone who only posts graphics—we want a marketer who understands e-commerce funnels, customer acquisition, and return on ad spend (ROAS). What You Will Do (Responsibilities): Drive Website Orders: Plan and execute digital marketing campaigns focused on generating direct sales on our website. Paid Social Media Ads: Set up, manage, and optimize paid ad campaigns (Meta Ads: Instagram & Facebook, and Google Ads if applicable) to target buyers and maximize conversions. Social Media Growth & Management: Build and manage our social media presence (content calendar, engaging posts/reels concepts, captions, hashtags, and story strategies) to turn followers into customers. Retargeting & Funnel Optimization: Set up retargeting ads for website visitors and abandoned carts, and suggest improvements to our product pages or checkout flow to boost conversion rates. Tracking & Reporting: Track key metrics weekly—specifically website traffic, Cost Per Purchase (CPA), Return on Ad Spend (ROAS), and total orders generated. What We Are Looking For (Requirements): Proven track record of generating actual ",
+   "author": "",
+   "created": 1798394289.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "fe314e68b29698fd",
+   "score": 5,
+   "matched": [
+    "website",
+    "e-commerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Expert-Online-Trainers-Across-Multiple",
+   "title": "Expert Online Trainers Across Multiple Domains",
+   "text": "1. Web Development Trainer We are looking for an experienced Web Development professional to conduct 30 hours of live online training for undergraduate students. The trainer should teach HTML, CSS, JavaScript, responsive website development, practical assignments and a real-world website project. 2. Cyber Security Trainer We are seeking an experienced Cyber Security professional to deliver 30 hours of beginner-friendly online training. The course should cover cyber safety, network security fundamentals, ethical hacking concepts, security awareness and practical defensive exercises. 3. Soft Skills & Personality Development Trainer We need an experienced trainer to conduct 30 hours of live online classes covering communication skills, confidence building, interview preparation, professional behaviour, teamwork and personality development. 4. Graphic Design Trainer We are hiring a professional Graphic Designer to teach 30 hours of practical online training. Topics include Canva, Adobe Photoshop, design principles, social media creatives, branding and portfolio development. 5. Content Creation & Writing Trainer We are looking for an experienced Content Creator or Content Writer to conduct 30 hours of training covering content writing, copywriting, blog writing, social media content, storytelling and practical content creation projects. 6. Teacher Training We are seeking an experienced educator or teacher trainer to deliver 30 hours of online training. Topics include lesson planni",
+   "author": "",
+   "created": 1798393360.0,
+   "extra": "תקציב: 400.0-750.0 INR",
+   "kind": "post",
+   "id": "e5f3ee69eca0fcd0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/advertisement-design/Professional-Product-Promotion-Banner",
+   "title": "Professional Product Promotion Banner",
+   "text": "I need a creative graphic designer to create a professional, high-quality poster or banner that promotes a product or service. The design will be posted on social media or a website, so it should be visually engaging, clear, and optimized for digital viewing. I expect an attractive final design delivered on time, with editable source files and web-ready export files included.",
+   "author": "",
+   "created": 1798392702.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "9a39d3c24c0136a7",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/field-research/Local-Business-Research-Agent",
+   "title": "Local Business Research Agent",
+   "text": "PUPAC is an international technology startup in its pre-launch phase, developing a platform that connects individuals and businesses with local service providers worldwide. We are currently building a global network of independent freelancers interested in carrying out occasional paid assignments in their own cities. Potential assignments include: Administrative assistance and inquiries. Document collection and submission. Local verification and on-site visits. Local research and information gathering. Translation and interpretation. Other practical local services. Who can apply? Students, graduates, and independent professionals. Individuals from any country. Reliable and motivated people with good communication skills. No previous professional experience required. How it works: Complete flexibility and no fixed working hours. Freedom to accept or decline each assignment. Compensation agreed upon individually before each task. No registration or membership fees. No relocation required. This is an invitation to join our upcoming global freelancer network. Registration does not constitute an employment contract, a commitment to provide work, or a guarantee of income. Paid assignments may become available following the platform's launch. PUPAC — Two wings, everywhere. Website: https://pupac.app",
+   "author": "",
+   "created": 1798392139.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "8e7d1296539bf250",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/social-media-marketing/Add-Social-Login-Accounts",
+   "title": "Add Social Login and Accounts",
+   "text": "I need social login added to my service or booking website, allowing customers to sign in with Google or Facebook. Please also create an account page that fits the existing website and provides a smooth, secure sign-in experience. The completed implementation should be fully functional across the site, including account creation, login, logout, and session handling.",
+   "author": "",
+   "created": 1798392137.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "75bb457f3dbca3e0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/video-editing/Social-Media-Growth-Specialist-40885781",
+   "title": "Social Media Growth Specialist",
+   "text": "I need ongoing social media content and marketing support focused on generating leads and encouraging prospects to book a call or meeting. You will create engaging short-form videos for TikTok, Instagram, Facebook and YouTube, research viral trends, and develop creative content strategies that support organic growth, website traffic, and customer acquisition. You will also manage social media accounts, posting schedules, and audience engagement. The work includes identifying and reaching out to relevant influencers for potential collaborations, tracking content performance, and optimizing future posts using analytics. Strong English communication and video editing skills are essential. Experience with AI tools and paid advertising is a plus. This is a long-term collaboration, so I need someone proactive, independent, and comfortable taking ownership of content ideas and execution. Please include your portfolio, examples of previous results, and your expected monthly rate.",
+   "author": "",
+   "created": 1798390464.0,
+   "extra": "תקציב: 8.0-15.0 USD",
+   "kind": "post",
+   "id": "640cf1f575bdaed4",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "תיק עבודות"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Code-Website-Update-Specialist",
+   "title": "No-Code Website Update Specialist",
+   "text": "I have a kajabi website that I need pages build for.",
+   "author": "",
+   "created": 1798389935.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "5a63ce6db2cd1e5d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/cpanel/Zero-Downtime-HostGator-Migration",
+   "title": "Zero-Downtime HostGator Migration",
+   "text": "I need to migrate approximately 140GB of website files, databases, email accounts, and related data from my current Shared hosting with cPanel account at HostGator to a new hosting server with no downtime. Before the migration, I need a recommendation for a secure hosting provider within USD 30/month that includes easy management with automatic backups, 24/7 support, free virus scanning and protection, and reliable email hosting. Please explain which server or hosting plan you recommend and why it is suitable for this migration. I also need a clear migration plan covering how you will transfer the websites and emails, test everything before switching DNS, synchronize any final changes, and complete the cutover without data loss or service interruption. The final result should be a fully working new hosting environment with all website and email services operating correctly.",
+   "author": "",
+   "created": 1798389422.0,
+   "extra": "תקציב: 30.0-250.0 SGD",
+   "kind": "post",
+   "id": "678f384ef228c15d",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Professional-Services-Business-Website",
+   "title": "Professional Services Business Website",
+   "text": "I need a professional website that presents my consulting, legal, finance, or coaching services clearly and builds trust with potential clients. The site should make it easy for visitors to understand my services and prices, find my contact details and location, and review examples of my work and customer reviews. I want a clean, polished, user-friendly design that works well on desktop and mobile devices. Please create a website structure and design that is easy for me to update as my business grows.",
+   "author": "",
+   "created": 1798389202.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "e1ebe2134769fbbc",
+   "score": 6,
+   "matched": [
+    "create a website",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/seo-writing/Website-Copy-for-Online-Sales",
+   "title": "Website Copy for Online Sales",
+   "text": "I need clear, professional website content written in simple, engaging language for my Home, About, and Contact pages. The copy should use correct grammar, reflect my business professionally, and help encourage visitors to buy products or services online. Please follow my instructions carefully and provide polished, original content that is ready to publish.",
+   "author": "",
+   "created": 1798388560.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "8b41cd8eb26c0db0",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/automation/Automate-EMI-Payment-Monitoring",
+   "title": "Automate EMI Payment Monitoring",
+   "text": "I need an automated process that reads customer loan IDs from an Excel sheet, logs into an official website using my credentials, and repeatedly checks each loan’s EMI status. The website shows an overdue amount of 0 when the EMI has been paid, along with the payment time. The process should identify payments made within the last 15 minutes based on the payment date and time shown on the website, while avoiding duplicate alerts for loans already processed. When a newly paid loan is found, the system should add the loan ID to a second Excel sheet. A second process should then automatically send a WhatsApp notification containing: - Loan ID - Payment time - Paid amount The final solution should reliably run at regular intervals, maintain a record of checked and notified loan IDs, and handle website login and Excel updates accurately.",
+   "author": "",
+   "created": 1798385381.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "f3e25dbe5401d6f3",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/android-app-development/code-website-ecommerce-for-sell",
+   "title": "(code) website ecommerce for sell",
+   "text": "Using my skills in HTML5, CSS, and JS, I’ve created one of my first e-commerce websites, which is now for sale. If you know anyone who might be interested, please let me know; you will receive 10% of the sale price. link https://sitedecommerce.netlify.app/",
+   "author": "",
+   "created": 1798385371.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "0b9949f5436656b7",
+   "score": 6,
+   "matched": [
+    "website",
+    "e-commerce",
+    "ecommerce"
+   ],
+   "categories": [
+    "חנות אונליין"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Basic-Business-Info-Website-Development",
+   "title": "Basic Business Info Website Development",
+   "text": "I'm looking for a website developer to create a simple, professional site that showcases my business. The site will have four main pages: Home, About Us, Services, and Contact. Requirements: - Home Page: Introduction to our business. - About Us: Our story and mission. - Services: Detailed list of our services. - Contact: Our contact details for calls or emails. Ideal Skills: - Experience in developing simple, informative websites. - Proficient in creating user-friendly layouts. - Knowledge of responsive design for mobile compatibility. - Strong communication skills for understanding project needs. Looking forward to your proposals!",
+   "author": "",
+   "created": 1798383916.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "b1dbc9cdb66314b2",
+   "score": 6,
+   "matched": [
+    "looking for a website",
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Fast-Service-Booking-Website",
+   "title": "Fast Service Booking Website",
+   "text": "I need a business website completed quickly where customers can book and pay for my services online. The website should include a clear service offering, a simple booking flow, and an online store feature that lets customers add services to a cart and pay securely online. It should be easy to use on both desktop and mobile devices. The finished website must allow customers to select services, add them to their cart, and complete payment successfully.",
+   "author": "",
+   "created": 1798382136.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "9c7d39a5daba3c58",
+   "score": 5,
+   "matched": [
+    "website",
+    "online store"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/cold-calling/Cold-Callers-for-Real-Estate",
+   "title": "Cold Callers for Real Estate Leads",
+   "text": "Freelance Cold Calling Executive – US and Indian Real Estate Markets Company: Nova Gen AI Location: Remote / Work from Home Website: https://novagenai.in Commission: $100–$200 per successful deal Nova Gen AI is looking for confident English-speaking cold callers to connect with real estate developers in the USA and India and introduce our interactive 3D real estate visualization solutions. Responsibilities - Call real estate developers in the USA and India. Use the provided US leads for US outreach. - Introduce our interactive 3D property models and virtual walkthroughs. - Connect with marketing managers and decision-makers. - Share product demonstrations with interested clients. - Schedule meetings with our team and follow up with potential clients. What we provide - 100 US real estate developer leads. - A professional cold calling script. - A product demonstration and company profile. - Sales and technical support. Commission structure - Standard project: $100 per closed deal. - Premium project: $200 per closed deal. - Unlimited earning potential; commission is paid after full client payment. - This is a commission-based role with no fixed salary. Product demo: Explore Interactive 3D Real Estate Model Requirements: Fluent English, strong communication skills, confidence in international calling, and availability during US business hours. Interested candidates can share their experience and availability.",
+   "author": "",
+   "created": 1798378238.0,
+   "extra": "תקציב: 10000.0-20000.0 INR",
+   "kind": "post",
+   "id": "011c00c800688a9a",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Add-Service-Information-Page",
+   "title": "Add Service Information Page",
+   "text": "I need a new page added to my existing website to present information about a service or product. The page should clearly explain the offering and make it easy for visitors to read the details and contact us. I have some initial details, but I need help shaping them into clear, engaging page content. Please handle the page layout, content presentation, and integration with the existing website so the final result matches the current design and works smoothly across devices.",
+   "author": "",
+   "created": 1798378009.0,
+   "extra": "תקציב: 600.0-1500.0 INR",
+   "kind": "post",
+   "id": "9b1d851a8b683b23",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Sales-Reps-for-YouTube",
+   "title": "Affiliate Sales Reps for YouTube Video Ads",
+   "text": "For Freelancer 00 $625 USD paid on delivery URGENT — NEEDED NOW. I am hiring sales representatives to start immediately. Pay is $625.00 and up based on 25% commissions The World of Code is a Video production house for creating both human and AI video Ads. We need Affiliate Video production Marketing reps for creating video ads for YouTube Ads, Social Media platforms and company Web sites and Shopping carts and landing page offers. PAY (commission only — please read carefully): • $625 paid for every full video production ad sold • Commission is paid ONLY after the client has paid in full. No upfront pay, no pay for leads, no salary. • Target: 5 clients minimum. No maximum — sell as many as you want. • Commission is paid ONLY after the client has paid in full. No upfront pay, no pay for leads, no salary. • Target: UNLIMITED clients. No maximum — sell as many as you want. We work with brands that sell nationally and need stronger video ads for YouTube TV and social media. The main angle is speed, broadcast-ready creative in about a week, without the usual agency drag. Industries with products that could use a boost with our video campaigns generating 100k to 150k viewers every 2 weeks via YouTube Ads can be for Law firms, Boutique Vacation destinations services, fashion and accessories, beauty and skincare, Travel Tours, health and wellness products and services, home and lifestyle products, Insurance plans, Healthcare plans, and technology products. See our video pitch here: ht",
+   "author": "",
+   "created": 1798390177.0,
+   "extra": "תקציב: 624.0-625.0 USD",
+   "kind": "post",
+   "id": "de10600c7b1aa975",
+   "score": 7,
+   "matched": [
+    "web site",
+    "landing page"
+   ],
+   "categories": [
+    "דף נחיתה",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Quick-Commerce-Web-App-Development-40885848",
+   "title": "Quick Commerce Web App Development -- 2",
+   "text": "I'm looking for an experienced developer to create a quick commerce web app. The app will facilitate the delivery of products from multiple local stores, primarily focusing on pharmacies and health stores. Key Requirements: - Users should be able to browse and order products from various local pharmacies and health stores. - The app must support home delivery by drivers. - An intuitive, user-friendly interface is essential for a seamless shopping experience. Ideal Skills and Experience: - Proficiency in web app development. - Experience with e-commerce platforms. - Strong UI/UX design skills. - Knowledge of backend systems to manage orders and deliveries. - Familiarity with integrating payment gateways. Please provide examples of similar work. Looking forward to your bids!",
+   "author": "",
+   "created": 1798394000.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "5c7fd62689e815dc",
+   "score": 5,
+   "matched": [
+    "e-commerce",
+    "web app"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1798401014.403286
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Quick-Commerce-Web-App-Development",
+   "title": "Quick Commerce Web App Development",
+   "text": "I'm looking for an experienced developer to create a quick commerce web app. The app will facilitate the delivery of products from multiple local stores, primarily focusing on pharmacies and health stores. Key Requirements: - Users should be able to browse and order products from various local pharmacies and health stores. - The app must support home delivery by drivers. - An intuitive, user-friendly interface is essential for a seamless shopping experience. Ideal Skills and Experience: - Proficiency in web app development. - Experience with e-commerce platforms. - Strong UI/UX design skills. - Knowledge of backend systems to manage orders and deliveries. - Familiarity with integrating payment gateways. Please provide examples of similar work. Looking forward to your bids!",
+   "author": "",
+   "created": 1798394000.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "906b97e4366d1ad1",
+   "score": 5,
+   "matched": [
+    "e-commerce",
+    "web app"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1798401014.403286
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/seo/Professional-Content-Writer-Needed-for",
@@ -29402,468 +29877,6 @@
     "חנות אונליין"
    ],
    "found": 1797299757.0755146
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/email-marketing/Set-Email-WhatsApp-Automation-for",
-   "title": "Set Up Email & WhatsApp Automation for a D2C Pet Food Brand (Shopify + Bitespeed)",
-   "text": "We're The Zoomies Store, a D2C pet food and treats brand on Shopify. We're looking for a hands-on retention marketing freelancer to set up and manage our post-purchase communication on Email and WhatsApp. What we need: Set up automated email flows on Shopify Email: order confirmation, shipping update, out for delivery, delivered, review request and reorder reminder Set up WhatsApp flows on Bitespeed for the same order journey Build lifecycle flows: welcome series, abandoned cart, cross-sell, replenishment and win-back Plan message timing and decide which channel (Email or WhatsApp) to use when Write the copy for all messages in a fun, pet-friendly brand voice Plan the layout of email templates and WhatsApp templates (buttons, carousels) Test every flow before it goes live Share performance reports and improve flows over time Good to have: experience with Zoho CRM, since we'll integrate it later. To apply, please share: Examples of email/WhatsApp flows you've built for D2C brands Your experience with Shopify and Bitespeed (or Interakt/Wati) Your pricing for the initial setup, plus a monthly retainer for ongoing management How soon you can start We're looking to start immediately.",
-   "author": "",
-   "created": 1797246958.0,
-   "extra": "תקציב: 37500.0-75000.0 INR",
-   "kind": "post",
-   "id": "21a3b41344bd8779",
-   "score": 4,
-   "matched": [
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "מסעדה/אוכל"
-   ],
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Build-Shopify-Store-for-Physical",
-   "title": "Build Shopify Store for Physical Products",
-   "text": "I need a new Shopify ecommerce website for physical products that require shipping. All product photos, descriptions, prices, and shipping details are ready to upload. Please create a clean, professional, easy-to-navigate store and set up the products so customers can browse, add items to their cart, and complete purchases smoothly. The finished site should be mobile-friendly, include the required shipping setup, and be ready for launch.",
-   "author": "",
-   "created": 1797243929.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "384a779012f569f7",
-   "score": 6,
-   "matched": [
-    "website",
-    "ecommerce",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/telemarketing/Sales-Partners-Wanted-Recurring",
-   "title": "Sales Partners Wanted – 20% Recurring Commission",
-   "text": "We are looking to partner with established US-focused marketing agencies, web design agencies, and freelancers who already serve businesses in industries such as HVAC, Plumbing, Roofing, Electrical, Dental and other services. What We Offer AI Receptionist for US Businesses Our AI-powered receptionist helps businesses: - Answer incoming customer calls 24/7. - Handle customer inquiries. - Follow up with missed calls. - Schedule appointments automatically. - Handle multiple calls simultaneously. Partnership Opportunity - Introduce businesses from your existing client network. - We handle everything: sales coordination, onboarding, setup, implementation, and ongoing client support. - You earn 20% recurring commission on every active client you refer. - Get paid monthly for as long as the client continues using our service. No technical work, delivery responsibilities, or ongoing client management required from your side. Already have US business clients? Turn your existing network into recurring monthly revenue. Let's build a long-term partnership.",
-   "author": "",
-   "created": 1797285796.0,
-   "extra": "תקציב: 75000.0-150000.0 INR",
-   "kind": "post",
-   "id": "25114b3a212d7d9c",
-   "score": 4,
-   "matched": [
-    "web design"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/customer-service/Close-Sales-for-DeployCart",
-   "title": "Close Sales for DeployCart",
-   "text": "We are looking for motivated Sales Partners, Freelancers, and Web Consultants to introduce DeployCart to e-commerce store owners, agencies, and entrepreneurs. What is DeployCart? DeployCart is a self-hosted Laravel e-commerce platform that lets merchants own their store with $0 monthly SaaS rent and 0% platform transaction fees (plans range from $199 to $1,399/year): 34+ Niche Storefront Themes & 131+ Visual Store Builder Sections 86+ Built-in Add-ons (Stripe, PayPal, Mada/Tap, Tabby, Tamara, Aramex, DHL, FedEx, UPS, AI Search, Multi-Vendor, Loyalty, etc.) 8 Languages + Automatic Arabic RTL & Multi-Currency (USD, EUR, SAR, AED, etc.) What You Earn * 20% Commission on the net total of every sale from customers you refer. * First-Year Commission on Purchases: Once a client signs up through your link, you earn 20% on their first purchase plus any upgrades, additional licenses, or renewals within their first 12 months (365 days). * Exclusive Client Promo Codes: Access referral-only discount codes in your dashboard to help close deals faster. * Real-Time Tracking & Sales Kit: Track referred sign-ups, pending commissions (15-day refund hold), and confirmed payable profit in your dashboard — plus download our Product & Pitch Guide (PDF) anytime. How to Apply Send a short proposal here on Freelancer telling us how you plan to reach store owners or agencies. Create an account on our site and apply in Account → Referral Program (you will receive a verification email, and once approved,",
-   "author": "",
-   "created": 1797283830.0,
-   "extra": "תקציב: 10.0-30.0 USD",
-   "kind": "post",
-   "id": "4832876461d95532",
-   "score": 6,
-   "matched": [
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אפליקציית ווב"
-   ],
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/penetration-testing/Web-Application-Penetration-Testing-40866646",
-   "title": "Web Application Penetration Testing",
-   "text": "Freelance Penetration Tester – Web App, API, AWS & AI Agent (Prompt Injection) Testing We're an Australian insurtech building an AI-agent workflow platform for commercial insurance brokerages. The platform reads inbound emails and documents, connects to broker management systems and insurer and funder portals, and drafts or sends client communications, with broker approval for anything sensitive. Before we roll it out to brokerages, we need an independent security assessment. Scope Testing of the web application and API, covering OWASP Top 10 and OWASP API Top 10, login and session handling, role-based access, and separation between brokerages (making sure one brokerage can't see another's data). A review of how our AWS account is set up, covering IAM, storage, network, secrets and logging. Testing of the AI agents for prompt injection and misuse, based on the OWASP Top 10 for LLM Applications. This includes indirect injection through emails, PDFs and attachments, attempts to get the data out of the platform, attempts to make an agent do something it shouldn't, and attempts to skip broker approval. One retest once we've fixed what you find. Deliverables A written report with an executive summary, findings rated by severity, steps to reproduce each one, and how to fix it. A short call to walk us through the findings. A retest letter confirming which findings are fixed. Requirements At least 3 years of hands-on penetration testing on web apps and APIs. OSCP, OSWE, CREST or equi",
-   "author": "",
-   "created": 1797280444.0,
-   "extra": "תקציב: 30.0-250.0 AUD",
-   "kind": "post",
-   "id": "03d49df0464674e3",
-   "score": 4,
-   "matched": [
-    "web app"
-   ],
-   "categories": [
-    "אפליקציית ווב"
-   ],
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A7%D7%A8%D7%99%D7%99%D7%AA+%D7%94%D7%A9%D7%A8%D7%95%D7%9F+%D7%A4%D7%90%D7%A8%D7%9D+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "קריית השרון פארם",
-   "text": "בית מרקחת · דגניה 47 נתניה · 📞 ⁦+97298843663⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97298843663",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית מרקחת"
-   ],
-   "matched": [],
-   "id": "a6fb4808c5e0d891",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%91%D7%99%D7%9E%D7%A8%22%D7%A7+%D7%94%D7%A0%D7%A9%D7%99%D7%90+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "בימר\"ק הנשיא",
-   "text": "בית מרקחת · שדרות ויצמן 36 נתניה · 📞 ⁦+972(0)98823639⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972(0)98823639",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית מרקחת"
-   ],
-   "matched": [],
-   "id": "314b1ce1a6c7e8fb",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%92%27%D7%A7%D7%95+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "ג'קו",
-   "text": "מסעדה · שדרות גיבורי ישראל 7 נתניה · 📞 ⁦+97298652878⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97298652878",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "794c758111568305",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Beerloga+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "Beerloga",
-   "text": "מסעדה · שדרות גיבורי ישראל נתניה · 📞 ⁦09-743-1411⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "09-743-1411",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "122ad13dab390165",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%9C%D7%95%D7%A8%D7%A0%D7%98%D7%99%D7%9F+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "פלורנטין",
-   "text": "פאב · נתניה · 📞 ⁦054-310-6007⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "054-310-6007",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "פאב"
-   ],
-   "matched": [],
-   "id": "e7055966d413957d",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=The+Scotsman+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "The Scotsman",
-   "text": "מסעדה · נתניה · 📞 ⁦+972 09 8624546⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 09 8624546",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "78fea0728b9124e2",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%A4%D7%95%D7%A0%D7%93%D7%A7+%D7%94%D7%99%D7%9D+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "פונדק הים",
-   "text": "מסעדה · פנחס לבון 30 נתניה · 📞 ⁦09-885-3535⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "09-885-3535",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מסעדה"
-   ],
-   "matched": [],
-   "id": "a533e2623557c5d1",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%95%D7%A1%D7%9A+%D7%90%D7%9E%D7%A4%D7%90%D7%A8+%D7%A4%D7%99%D7%92%27%D7%95+%D7%A1%D7%99%D7%98%D7%A8%D7%95%D7%90%D7%9F+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "מוסך אמפאר פיג'ו סיטרואן",
-   "text": "מוסך · פינקס 7 נתניה · 📞 ⁦098873225⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "098873225",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מוסך"
-   ],
-   "matched": [],
-   "id": "e0bf0a9c7bf2edbf",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%93%D7%95%D7%93%27%D7%A1+%D7%91%D7%95%D7%A8%D7%92%D7%A8+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "דוד'ס בורגר",
-   "text": "מזון מהיר · קרמניאן 1 נתניה · 📞 ⁦+972 9 765 3110⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "יש רק: dudesburgersnetanya",
-   "kind": "business",
-   "phone": "+972 9 765 3110",
-   "score": 8,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "cdd2e6f160dbe476",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9E%D7%A2%D7%99%D7%99%D7%9F+%D7%94%D7%92%D7%91%D7%A1+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "מעיין הגבס",
-   "text": "doityourself · נתניה · 📞 ⁦+97298611011⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+97298611011",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "doityourself"
-   ],
-   "matched": [],
-   "id": "ff7bf7d6bd4e81a7",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Clean+Cal+Poleg+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "Clean Cal Poleg",
-   "text": "מכבסה · נתניה · 📞 ⁦+972 54-204-4100⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 54-204-4100",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מכבסה"
-   ],
-   "matched": [],
-   "id": "d51ca94682e6deda",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%9C%D7%A0%D7%93%D7%95%D7%95%D7%A8+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "לנדוור",
-   "text": "בית קפה · מפי 9 נתניה · 📞 ⁦+972 9 878 6556⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+972 9 878 6556",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "בית קפה"
-   ],
-   "matched": [],
-   "id": "0fdbb99029151d44",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=Pizza+Perla+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "Pizza Perla",
-   "text": "מזון מהיר · קלאוזנר 9 נתניה · 📞 ⁦+9721700708508⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "+9721700708508",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "מזון מהיר"
-   ],
-   "matched": [],
-   "id": "456dc23c7cb59718",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9F+%D7%92%27%D7%A0%D7%99+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "גן ג'ני",
-   "text": "גן ילדים · אדם הכהן 16 נתניה · 📞 ⁦0509523051⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "0509523051",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "גן ילדים"
-   ],
-   "matched": [],
-   "id": "c7a988cfa422abda",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "OpenStreetMap",
-   "url": "https://www.google.com/maps/search/?api=1&query=%D7%92%D7%9F+%D7%93%D7%A7%D7%9C%D7%99%D7%9D+%D7%A0%D7%AA%D7%A0%D7%99%D7%94",
-   "title": "גן דקלים",
-   "text": "גן ילדים · שמורת נחל שורק 5 נתניה · 📞 ⁦09-8352087⁩",
-   "author": "",
-   "created": 1797299757.0755146,
-   "extra": "אין אתר",
-   "kind": "business",
-   "phone": "09-8352087",
-   "score": 7,
-   "categories": [
-    "עסק בלי אתר",
-    "גן ילדים"
-   ],
-   "matched": [],
-   "id": "4ffbe167930f7702",
-   "found": 1797299757.0755146
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/accounting/Generate-Commerce-Accounting-Leads",
-   "title": "Generate E-Commerce Accounting Leads",
-   "text": "I need targeted lead generation for online and e-commerce businesses that could benefit from full accounting support. The deliverable should be a clean, verified lead list with relevant decision-maker contact details, business name, website, industry or e-commerce niche, and any available information that helps identify their accounting needs. Leads should be suitable for outreach and accurately sourced. Please focus on quality and relevance rather than volume, ensuring the businesses are active online or operating in e-commerce.",
-   "author": "",
-   "created": 1797226569.0,
-   "extra": "תקציב: 12500.0-37500.0 INR",
-   "kind": "post",
-   "id": "7e8738083e7bf302",
-   "score": 5,
-   "matched": [
-    "website",
-    "e-commerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797226955.2107224
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/vector-design/Refine-Our-Original-Logo",
-   "title": "Refine Our Original Logo",
-   "text": "I need small refinements to my existing logo while keeping the same overall look and identity. The final design must be fully original and created manually, with no AI-generated artwork or AI-based logo tools. Please improve the logo’s quality, balance, and professional finish without changing it into a completely new concept. I need production-ready logo files suitable for website and social media use, business cards and printed materials, and product packaging or signage. Please provide the final logo in editable vector format along with high-resolution files for digital and print use.",
-   "author": "",
-   "created": 1797226149.0,
-   "extra": "תקציב: 10.0-30.0 USD",
-   "kind": "post",
-   "id": "4847d2c5ea9aa957",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797226955.2107224
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/content-writing/Targeted-Comment-Backlink-Campaign",
-   "title": "Targeted Comment Backlink Campaign",
-   "text": "I need comments posted on a list of specific websites I will provide, each including a backlink to my website. The main goal is to bring visitors directly to my website. Each comment should be relevant to the article or discussion and written as a question that encourages readers to visit my website naturally. Please avoid generic, spammy, or repetitive wording, and ensure the comments fit the context of each site.",
-   "author": "",
-   "created": 1797225126.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "70482831a84d912f",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1797226955.2107224
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-design/Build-Trusted-Investigation-Services",
-   "title": "Build Trusted Investigation Services Website",
-   "text": "Apex Intel Pvt: Website Brief Apex Intel Pvt needs a professional, discreet website that presents its private and corporate investigation services and builds immediate trust with prospective clients. Founded on seven years of field experience with leading investigation agencies in India, and backed by a consulting role with International Counter Intelligence Services, Apex Intel delivers evidence-based results through rigorous, methodical surveillance. Core services • Pre-marital and post-marital investigations • Corporate investigations and background checks • Surveillance and missing-person investigations Key features • Detailed service pages explaining scope, process, and outcomes • Client reviews and testimonials • An \"About\" section covering the company's background, credentials, and approach • A confidential enquiry form with clear privacy assurances • Prominent call and messaging options (phone, WhatsApp) on every page Design and tone The site should feel discreet, credible, and easy to navigate: a restrained, premium look, clear structure, and trust-building content throughout, including confidentiality commitments, a transparent process, and calls to action placed where visitors are most likely to act",
-   "author": "",
-   "created": 1797224988.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "1067d90f237430c0",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797226955.2107224
   }
  ]
 }
