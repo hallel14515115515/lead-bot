@@ -1,16 +1,335 @@
 {
- "updated": 1798760428.0462856,
+ "updated": 1798786894.2191741,
  "stats": {
   "reddit": 0,
-  "hackernews": 134,
-  "freelancer": 247,
+  "hackernews": 137,
+  "freelancer": 246,
   "bluesky": 0,
   "rss": 0,
   "google_places": 0,
-  "apify_google_maps": 12,
+  "apify_google_maps": 0,
   "openstreetmap": 0
  },
  "leads": [
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/data-analysis/Maharashtra-Business-Data-Mining",
+   "title": "Maharashtra Business Data Mining",
+   "text": "I need a comprehensive Excel spreadsheet of all registered businesses across every industry in Maharashtra for my newly established DSA firm. For each business, please collect publicly available information including: - Business/company name - Industry and business category - Registered or business address - Publicly listed business contact number - Official business email - Website - Contact person’s name and designation, where publicly available - GSTIN The data should be accurate, well-organized, and sourced from publicly available business directories, company websites, government records, or other reliable sources. Please ensure entries are deduplicated and that unavailable details are left blank rather than guessed.",
+   "author": "",
+   "created": 1798786834.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "3c676b4e1a7a2e83",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אתר תדמית לעסק"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/android-app-development/Self-Hosted-School-ERP-Android",
+   "title": "Self-Hosted School ERP & Android App",
+   "text": "Mujhe school ke liye ek complete ERP system chahiye jo meri own website aur server par self-hosted chal sake. System mobile-friendly web portal ke saath students aur parents ke liye Android app bhi include kare. ERP ko School admin aur office staff, Teachers, aur Parents aur students use karenge. Ismein student admission, attendance aur marks management, fees collection, receipts aur accounting, teachers management, timetable, parent communication, result, syllabus aur school ki other required activities handle karne ki capability honi chahiye. Web portal aur Android app mein role-based login, secure data management aur easy-to-use interface hona chahiye. Final delivery mein complete source code, server deployment/setup, database configuration aur basic documentation shamil ho, taaki hum system ko apne server par independently run aur manage kar saken.",
+   "author": "",
+   "created": 1798786746.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "9cbae4cb4941069b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-Proxy-eSIM-Reselling-Platform",
+   "title": "Build Proxy and eSIM Reselling Platform",
+   "text": "I want to build a complete digital reselling platform combining the business models of PickASIM and Proxy302. The idea is to create one unified platform where customers can purchase residential, datacenter, ISP and mobile proxies, as well as international SIM/eSIM packages. I need you to handle the entire development end-to-end, including professional frontend/UI, backend architecture, database, customer accounts and dashboards, product catalog, shopping cart, checkout, cryptocurrency payment integration (including USDT), admin dashboard, supplier API integrations, automated order processing and fulfillment, pricing and profit margin management, and production deployment. The business model is to purchase products from suppliers at wholesale prices, apply our own markup, and resell them to customers through our platform. Customers should be able to pay, receive their proxy credentials or eSIM QR codes automatically, and manage their purchases from their accounts without manual intervention. I want a fully functional, secure, scalable production-ready platform, not just a website or frontend prototype. The entire source code, infrastructure, integrations and system must remain under our ownership and control. Please approach this as a complete product development project from architecture to final deployment.",
+   "author": "",
+   "created": 1798785689.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "189637a1ac368504",
+   "score": 5,
+   "matched": [
+    "website",
+    "frontend"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-audio-to-audio/Kannada-Vedic-Chant-Recital-Engine",
+   "title": "Kannada Vedic Chant Recital Engine",
+   "text": "I need an audio recital engine for Kannada that can accurately recite both Vedic mantras and shlokas while following swara notation, including udata, anudata, and swarita. The recitation should preserve the intended chant pronunciation and tonal pattern, similar in purpose to Vagdenu but with reliable support for swara-marked Vedic chanting. Users will provide Kannada text with swara marks already included. The engine should interpret those markings and generate appropriate chant-style audio rather than adding or guessing swara notation itself. For each mantra or shloka, the finished system should provide: - Audio playback directly in a website or app - A downloadable audio file I need a practical, usable solution, including the training approach, text-to-speech or audio-generation pipeline, and a working interface or API for generating recitations from the provided Kannada text.",
+   "author": "",
+   "created": 1798784069.0,
+   "extra": "תקציב: 30.0-250.0 EUR",
+   "kind": "post",
+   "id": "9fb3f38ee39d1b8b",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Responsive-Brand-Website-Development",
+   "title": "Responsive Brand Website Development",
+   "text": "I need a responsive website that showcases our brand and services while making it easy for customers to send enquiries or request bookings. The website should include Home, About, Services, and Contact pages, with a polished layout that works smoothly across desktop, tablet, and mobile devices. Please build clear contact or enquiry functionality and ensure the site is easy to navigate. Where relevant, customers should also be able to choose product options like size or color. The completed website should be visually professional, responsive, and ready to represent our brand online.",
+   "author": "",
+   "created": 1798783562.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "4363d2cd1597b393",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/seo-auditing/looking-for-SEO-specialist-for",
+   "title": "I’m looking for a SEO specialist for a dating site",
+   "text": "I’m currently looking for an experienced SEO specialist to help grow and scale an online dating platform. Ideally, someone with experience in SEO strategy, Google rankings, organic traffic, keyword research, and website optimization. Experience with dating websites or membership-based platforms is a huge plus! If you have experience in this space or know someone who does, please feel free to reach out. I'd love to connect! �",
+   "author": "",
+   "created": 1798783273.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "a12a4c79dae38f14",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Build-Website-for-Existing-Domain",
+   "title": "Build Website for Existing Domain",
+   "text": "I have an existing domain and need a professional website built and connected to it. I already have the text, images, and logo ready to use. Please create a clean, responsive website that works well on desktop and mobile, with a layout that presents my content clearly and reflects my branding. The completed site should be fully functional, published on my domain, and easy for me to update if a suitable content management system is used.",
+   "author": "",
+   "created": 1798782071.0,
+   "extra": "תקציב: 1500.0-12500.0 INR",
+   "kind": "post",
+   "id": "36eee9c1601f3515",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Build-TikTok-LIVE-Gaming-Network",
+   "title": "Build TikTok LIVE Gaming Network",
+   "text": "Website Development Request — Twisted Gaming Network Project Overview I am looking for an experienced full-stack website developer to build a complete, commercial, subscription-based online gaming platform called Twisted Gaming Network. The platform will feature original interactive multiplayer games designed for TikTok LIVE creators, contestants and viewers. I already have original games, source code, graphics, branding and game instructions. My flagship game is Twistedopoly: Ultimate FAFO Edition. My goal is to have a fully functional gaming network where I can independently add, manage and publish new compatible games without hiring a developer every time I release a game. 1. Website Design * Professional, modern gaming website. * Black, neon hot pink, royal purple and metallic gold branding. * Fully responsive for Windows PCs, tablets, iPhones and Android phones. * Game library with individual game descriptions, graphics and instructions. * Featured games and upcoming releases. * Player registration and login. * Creator subscription pages. * Credit store. * Leaderboards and tournament rankings. * Customer support center. * Terms of service, privacy policy and refund policy. 2. Owner Administration Dashboard I need complete administrative control over the website, including the ability to: * Upload, configure and publish compatible new games. * Edit game descriptions, graphics and instructions. * Enable or disable individual games. * Create and manage subscription packages",
+   "author": "",
+   "created": 1798779158.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "47084df297f16978",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אפליקציית ווב"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/javascript/Build-Powered-Culivox-WordPress-Platform",
+   "title": "Build AI-Powered Culivox WordPress Platform",
+   "text": "# WordPress Developer Required – Culivox Website Redesign & Development **Project:** Culivox – Global Food & Beverage Intelligence Platform **Platform:** WordPress **Engagement:** Freelance / Project-based ### About the Project We are looking for an experienced WordPress developer or development team to redesign and develop **Culivox**, a premium global Food & Beverage innovation intelligence platform. The website will cover global FMCG product launches, new flavours, QSR menu innovations, beverages, bakery, ingredients, food industry news and emerging trends. This is more than a standard WordPress website. We want to build a scalable editorial and content intelligence platform with AI-powered content discovery and publishing workflows. ### Scope of Work **1. Website Design & Development** - Premium, modern, responsive website design. - Homepage, Launches, News, Weekly Brief, About, Events and Advertising pages. - Individual product launch and news article templates. - Brand and category directories. - Mobile-first UI/UX. **2. WordPress Custom Development** - Custom post types and taxonomies. - Advanced search and filters by brand, category, country and launch type. - User registration, email OTP verification and My Account dashboard. - Saved posts, referral system and subscription management. - Custom editorial dashboard. **3. AI-Powered Content Automation** - Develop a dedicated WordPress plugin for global F&B launch and news discovery. - RSS feed integration and automated ",
+   "author": "",
+   "created": 1798778492.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "7b399b842eb2490e",
+   "score": 7,
+   "matched": [
+    "website redesign",
+    "website",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "מסעדה/אוכל",
+    "אפליקציית ווב",
+    "עיצוב מחדש / תיקון"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/app-development/Skill-Learning-App-Website",
+   "title": "Skill Learning App and Website",
+   "text": "I need an app and website that help users learn and practice a skill. The platform should provide an engaging, easy-to-use learning experience with tools that support regular practice and progress. Please create responsive web and mobile app interfaces with a clear user flow, reliable functionality, and a design that can be adapted to the specific skill and learning content.",
+   "author": "",
+   "created": 1798769109.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "25e11426a8084e3e",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "אפליקציית ווב"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/public-relations/Press-Release-Writing-Distribution",
+   "title": "Press Release Writing and Distribution",
+   "text": "I need a professional press release written for a new website or service launch, then submitted to national news websites and media outlets. Please let me know how many words and how many places it will be submitted with my links. Also your total price for everything. I am tired of people bidding low when the actual job they charge much more The release should present the announcement clearly and in a newsworthy format that can attract attention from journalists and larger media outlets. Please handle both the writing and submission process, and provide confirmation of the outlets where it has been submitted.",
+   "author": "",
+   "created": 1798766243.0,
+   "extra": "תקציב: 30.0-250.0 USD",
+   "kind": "post",
+   "id": "59c8bfec835cd584",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-development/Repair-Service-Website-With-Booking",
+   "title": "Repair Service Website With Booking",
+   "text": "I need my website built using the source code I already have. My logo and phone number must be front and center so customers can quickly contact me, especially for emergency service. The site should let customers request a repair, choose a service, view prices, offers, bundling options for multiple jobs, and read repair details. Customers need to be able to pick an available date and time online when submitting a repair request. Please clearly display my standard rates: the first hour is $100, hours 2 through 8 are $75 per hour, and after-hours emergency service is $175 per hour. My regular operating hours are Monday through Friday, 9AM to 5PM. The repair request form should ask customers: “What is the timeline for the repair?” The finished website should be responsive, easy to navigate, and ready for customers to book repair services online.",
+   "author": "",
+   "created": 1798762800.0,
+   "extra": "תקציב: 15.0-25.0 USD",
+   "kind": "post",
+   "id": "8f5169ebc282e027",
+   "score": 6,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/web-design/Recreate-Carrd-One-Page-Website",
+   "title": "Recreate Carrd One-Page Website Template",
+   "text": "I need an existing simple one-page website recreated in Carrd.com as closely as possible. Please match everything from the original design, including the layout, sections, colors, fonts, links, and forms. To make things very simple, you can use placeholder text and images while preserving the original page structure and visual style. If you feel anything should be changed or added to make the website more usable or informative, feel free to add to it. I will share the Carrd project by email so the completed page can be edited and delivered within Carrd.",
+   "author": "",
+   "created": 1798762751.0,
+   "extra": "תקציב: 10.0-30.0 USD",
+   "kind": "post",
+   "id": "58cc0c24fef0c685",
+   "score": 4,
+   "matched": [
+    "website"
+   ],
+   "categories": [
+    "כללי"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/ai-content-creation/Build-Food-Content-Platform",
+   "title": "Build AI Food Content Platform",
+   "text": "I need a WordPress platform for Culivox focused on creating AI-generated food and recipe content. The site should provide a smooth, user-friendly experience for generating and presenting food-related content while maintaining a polished, modern design. Please build the platform with a scalable WordPress setup and integrate the necessary AI functionality to support content generation. The completed solution should be responsive, easy to manage through WordPress, and ready for future expansion as Culivox grows.",
+   "author": "",
+   "created": 1798784656.0,
+   "extra": "תקציב: 250.0-750.0 USD",
+   "kind": "post",
+   "id": "599e1c297667d729",
+   "score": 6,
+   "matched": [
+    "need a wordpress",
+    "wordpress"
+   ],
+   "categories": [
+    "וורדפרס",
+    "מסעדה/אוכל",
+    "אפליקציית ווב"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/branding/Startup-Branding-Materials-Manager",
+   "title": "Startup Branding Materials Manager",
+   "text": "I need a development manager to support a business startup with branding and marketing materials. The main focus is creating and coordinating brochures, ads, and sales materials that present the business professionally and consistently. I need clear, polished assets that align with the startup’s direction and can be used to promote the business and support sales. Please bring strong project management, branding, marketing design, and communication skills to ensure the materials are well organised and delivered to a high standard. >>>>>>>>>>>>>>>>>>>>>>>> READ THIS OFFER <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< 1. My offer is $100aud to complete the full inventory of our new Businesses. 2. The $100 aud is paid MONTHLY IN ARREAS. 3. Royalties paid to you on each item sold so you will maintain a 100% focus on your responsibilities. 4. This is a 3 -5 year contract. 5. DO NOT APPLY TO TRY TO CHANGE MY TERMS OF OFFER. 6. NO MILESTONES ARE ON OFFER, ONLY THE AWARD STATUS AS WE HAVE A LONG HISTORY HERE WITH FL and we are only interested in establishing a long term association with highly intelligent, high intellectual persons that are trustworthy and focused in establishing our success. 7. WE HAVE ECOMMERCE AND DIRECTORY WEBSITES... AND WE NEED YOU TO RESEARCH AND ESTABLISH OUR PLATFORMS VIA TIK TOK, Instagram, X, FB ANORS. if you are unable to work on any of these platforms...please do not apply to waste our time and yours..",
+   "author": "",
+   "created": 1798778299.0,
+   "extra": "תקציב: 10.0-30.0 AUD",
+   "kind": "post",
+   "id": "bdf945fe4eb6e298",
+   "score": 7,
+   "matched": [
+    "website",
+    "ecommerce"
+   ],
+   "categories": [
+    "חנות אונליין",
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1798786894.2191741
+  },
+  {
+   "source": "Freelancer.com",
+   "url": "https://www.freelancer.com/projects/erp/Custom-Optical-Lens-ERP-Portal",
+   "title": "Custom Optical Lens ERP & B2B Portal",
+   "text": "Project Title Development of Custom B2B ERP Software & Retailer Ordering Portal for Spectacle Lens Distribution Business 1. Project Overview We are an established Indian company engaged in the import, distribution, wholesale, and B2B supply of ophthalmic spectacle lenses. We are looking for an experienced ERP development company or software development team to design and develop a comprehensive, customized ERP system specifically for the spectacle lens distribution industry. The project involves developing two interconnected but technically separate applications: 1. Internal ERP System (Backend): Complete business management, inventory, sales, purchase, pricing, accounting, GST, reporting, and operational control. 2. B2B Retailer Ordering Portal (Frontend): A dedicated online ordering platform through which our registered optical retailers can place stock and prescription (RX) lens orders. Both applications must communicate through secure APIs while maintaining separate databases, access permissions, and security controls. This is not a basic inventory or accounting software project. We require a customized, scalable business management solution with industry-specific functionality. 2. Scope of Development A. Internal ERP System The ERP should include the following major modules: 1. Master Management - Customer/Dealer Master - Supplier/Vendor Master - Product Master - Brand and Product Group Master - Lens Material and Index Master - Lens Coating Master - Product SKU and Barco",
+   "author": "",
+   "created": 1798774412.0,
+   "extra": "תקציב: 12500.0-37500.0 INR",
+   "kind": "post",
+   "id": "f5149438d813ff42",
+   "score": 4,
+   "matched": [
+    "frontend"
+   ],
+   "categories": [
+    "אתר תדמית לעסק",
+    "אפליקציית ווב"
+   ],
+   "found": 1798786894.2191741
+  },
   {
    "source": "Freelancer.com",
    "url": "https://www.freelancer.com/projects/sales/Sales-Partner-for-Website-Software",
@@ -29544,323 +29863,6 @@
     "חנות אונליין"
    ],
    "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/api-integration/WordPress-developer-individual",
-   "title": "WordPress developer (individual freelancer only): private employee login with a value that updates from QuickBooks, fixed $300 maximum",
-   "text": "We're a sports construction company in Florida. We need one individual freelancer, not an agency or team, to add a small private employee section to our existing WordPress website. Who we're looking for: An individual developer who does all the work personally. No agencies, companies or teams, and no subcontracting. You'll work directly with one person on our side. We'll communicate on Freelancer chat, in English. Bids from agencies or company accounts will not be considered. Budget: $300 USD fixed price, and that's the maximum. Bids above $300 won't be considered. No hourly work and no extra charges after the bid is accepted. Payment is through Freelancer milestones: Milestone 1 ($150): private login area and employee dashboard working, with test data Milestone 2 ($150): QuickBooks connection, admin approval, final testing and handover What you'll build: Private employee area on our current site Add a password-protected \"Employee Portal\" link under our existing \"Company\" menu Only logged-in employees can open it About 20–30 users to start Hidden from Google The login page and all pages behind it set to noindex/nofollow, and excluded from our sitemap Personal dashboard (each employee sees only their own data) Number of units they hold Current value per unit, and the total value of their units Vesting status Their signed documents, as downloadable PDFs Employees can never see each other's information. You'll test this before delivery. Automatic value from QuickBooks Online Pul",
-   "author": "",
-   "created": 1797628992.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "43b68acdd1c9c5ab",
-   "score": 7,
-   "matched": [
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס",
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/sales/Sales-Executive-BDE-Required-for-40874105",
-   "title": "Sales Executive / BDE Required for CRM & Billing SaaS Software – 40% Commission -- 3",
-   "text": "We are looking for a motivated and result-oriented Business Development Executive (BDE) or Freelance Sales Partner to help us acquire customers for our SaaS products under Golyne Solutions. We offer business software solutions designed to help companies manage their operations more efficiently. Our Products: 1. Golyne CRM – A customizable CRM solution with sales pipelines, business management, and automation features. - Website: https://crm.golyne.online 2. Golyne Billing Software – A billing and invoicing solution designed for businesses. - Website: https://billing.golyne.online Your Responsibilities: - Identify and generate potential business leads. - Approach startups, small businesses, agencies, and other potential customers. - Present and demonstrate our CRM and Billing Software. - Convert interested prospects into paying customers. - Build long-term business relationships. - Follow up with prospects and close sales. - Focus on customer acquisition and renewals. Commission Structure: New Customer Acquisition 40% Customer Renewals 30% - 40% commission on every successfully acquired new paying customer. - 30% commission on renewals from customers acquired by you. - No fixed salary; earnings are entirely performance-based. - Unlimited earning potential based on your sales performance. Who Can Apply? - Freelancers and independent sales professionals. - BDEs with experience in SaaS or software sales. - People with strong communication and negotiation skills. - Individuals cap",
-   "author": "",
-   "created": 1797628033.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "76267eec81d7de89",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/virtual-private-server/Optimize-Slow-VPS-Performance",
-   "title": "Optimize Slow VPS Performance",
-   "text": "My website or app is running slowly all the time, and I need help identifying and resolving the VPS performance bottlenecks. Please review the server configuration, resource usage, running services, and application-level factors that may be affecting speed. I need practical optimizations implemented where appropriate, along with a clear summary of the issue found and the changes made.",
-   "author": "",
-   "created": 1797626992.0,
-   "extra": "תקציב: 10.0-30.0 USD",
-   "kind": "post",
-   "id": "04337d3de3ad6f7e",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/content-creation/Herbal-Tea-Heir-oill-combo",
-   "title": "Herbal Tea and Heir oill combo pack Brand Content Growth Partner",
-   "text": "Earn Up To 25,000 - 30,000 INR Per Month - Join With Us Need a Video Editor / Content Creator For My Herbal Tea Brand An herbal oill kit I am launching a new Herbal Tea Brand in India. This Project Is A Golden Opportunity For New Freelancers! If you are new, you have no portfolio, no client, no experience - don't worry. This is your chance to start. You will get real brand work, real experience, and real income from home. Many freelancers start with a small project like this and later get big clients. This project can be your first big break! How Will You Get Payment? You will get payment when the product is sold. You will get 15% Commission on every product sold. The more you sell, the more commission you get. What Else Will You Get? 1. Free Herbal Tea + Herbal Oil every month 2. If the brand grows, you will be taken in the permanent team What Will Be Your Work? 1. You have to make realistic videos with AI using my product - It must look 100% real, it should not look like AI 2. You have to make product videos with that video - Making tea, pouring tea, opening packet type videos 3. You have to make a Website - Simple, beautiful, order-taking website 4. You have to make Facebook + Instagram Page - Logo, Bio, Profile, everything set up 5. You have to do SEO - When someone searches Herbal Tea on Google, my brand should come up 6. You have to add WhatsApp - WhatsApp button on Website, Facebook, Instagram, so that when any order comes, it comes directly to my WhatsApp 7. You have ",
-   "author": "",
-   "created": 1797624973.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "ed6ecbcb2910abfd",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "תיק עבודות"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Upgrade-Website-Pages-Features",
-   "title": "Upgrade Website Pages and Features",
-   "text": "I want to improve and maintain my website by adding or updating pages and features. The work includes creating new pages such as Home, About, or Services, along with adding a contact form, booking, or online payments as needed. Please provide a detailed project proposal explaining how you would approach the updates, what you need from me, and the expected deliverables.",
-   "author": "",
-   "created": 1797624339.0,
-   "extra": "תקציב: 10.0-30.0 USD",
-   "kind": "post",
-   "id": "5f03b1768a7e4ac3",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/shopify-site/Build-Scale-Shopify-Dropshipping-Brand",
-   "title": "Build and Scale Shopify Dropshipping Brand",
-   "text": "Title: Experienced Shopify Dropshipping Specialist & Meta/TikTok Media Buyer (US & Canada) Overview: I am looking for a seriously experienced dropshipping freelancer based in India or globally to build and launch a high-converting international dropshipping store targeting the US and Canada. I want someone who treats this like a real e-commerce brand—not a generic template store—and can take ownership of product validation, store setup, and paid ads. Scope of Work: 1. Product & Niche Research: - Identify and validate 2–3 high-margin, problem-solving products (minimum 3x COGS markup) suited for US/Canada buyers. - Source reliable suppliers (CJdropshipping, Zendrop, or private fulfillment agents) with 5–10 day shipping times. 2. Complete Shopify Store Setup: - Build a clean, fast, mobile-first branded store (single-product or focused niche). - Write persuasive product descriptions, set up upsells/bundles, FAQ, and trust/policy pages. - Configure Meta Pixel, Conversions API (CAPI), and payment gateways smoothly for international transactions. 3. Paid Ads & Testing Strategy: - Set up creative briefs/scripts for UGC or video ads. - Launch, test, and optimize Meta and/or TikTok ad campaigns targeting the US and Canada. - Manage weekly reporting on CPM, CTR, CPC, CPA, and ROAS. Target & Expectations: - I am aiming to scale aggressively toward $3,000–$4,000+ in revenue quickly and build toward $5,000/month net profit once a winning product is validated. - I understand ads require tes",
-   "author": "",
-   "created": 1797626169.0,
-   "extra": "תקציב: 37500.0-75000.0 INR",
-   "kind": "post",
-   "id": "b975eca6b5981a38",
-   "score": 7,
-   "matched": [
-    "e-commerce",
-    "shopify"
-   ],
-   "categories": [
-    "חנות אונליין"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/branding/Bold-Business-Logo-Design",
-   "title": "Bold Business Logo Design",
-   "text": "I need bold, eye-catching business logos designed for large companies. Each logo should include the company name along with a distinctive symbol that can also be used independently as a recognizable brand mark. The logos will be used mainly on websites and social media, so they should be clear, scalable, and visually strong across digital formats. Please provide polished, professional logo concepts and final files suitable for web and social use.",
-   "author": "",
-   "created": 1797639428.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "8d003ef3f208a3f6",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/web-development/Business-Management-Web-App",
-   "title": "Business Management Web App",
-   "text": "I need a browser-based web application to manage core business operations in one place. Key features should include: - Customer and lead profiles, follow-ups, and activity tracking - Staff schedules, assigned tasks, and attendance management - Project and job creation, assignment, status updates, and progress tracking - User-friendly dashboards, searchable records, and reporting - Role-based access for administrators, staff, and managers I’m looking for a developer with experience building secure, responsive web applications, business management systems, CRM tools, workforce scheduling, and project-tracking platforms. Experience with intuitive UI/UX, database design, authentication, and scalable architecture is important.",
-   "author": "",
-   "created": 1797631740.0,
-   "extra": "תקציב: 250.0-750.0 USD",
-   "kind": "post",
-   "id": "b3139c198124694e",
-   "score": 6,
-   "matched": [
-    "looking for a developer",
-    "web app"
-   ],
-   "categories": [
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1797640445.1292527
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/lead-generation/Hindi-Telecaller-for-Website-Sales",
-   "title": "Hindi Telecaller for Website Sales",
-   "text": "I need a Hindi-speaking telecaller to contact tour and travel businesses in India and generate interested leads for our website packages. I will provide the business list, phone numbers, calling script, and website demo link. Your role is to speak confidently with business owners and explain how a professional website can help them get more customer enquiries, receive more booking enquiries from Google, display tour packages and prices clearly, and build trust through customer reviews and photos. The goal is to book interested leads for website sales. This is a work-from-home, commission-only opportunity with flexible hours of around 2–3 hours per day. You will receive Rs. 2,000 for each completed website sale, with increased commission after the first 3–4 sales. There is no fixed salary. Good Hindi communication, confidence when speaking with business owners, and access to a smartphone or laptop are required. Freshers and students are welcome. Please send a short voice note introducing yourself and mention your daily availability.",
-   "author": "",
-   "created": 1797621157.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "d592e1c3f6174f1a",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797623270.616554
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/fastapi/Build-Multi-Tenant-Concierge",
-   "title": "Build Multi-Tenant AI Concierge",
-   "text": "We need a multi-tenant AI concierge platform built using FastAPI, LiveKit, and WhatsApp Business Cloud API integration. The concierge must support website chat, voice calls (mobile browser WebRTC click-to-talk plus SIP phone routing; text and recorded voice notes only on WhatsApp so UAE deployments work without VoIP blocks), and WhatsApp messages, providing a consistent customer experience across all channels. The main purpose is to answer customer questions about each business’s services, opening hours, and prices, and attach Zoom or Microsoft Teams links when qualified leads book human follow-ups. Each business should be able to manage its own knowledge through a dashboard where it can add and update the information the AI uses when responding. Deliverables include the core automation and AI voice workflow (with first-sentence AI and recording disclosure), strict multi-tenant data separation, channel integrations, and a business dashboard for maintaining concierge information. All code and prompts must be built clean-room from scratch and assigned to us upon milestone payment. To apply, send: (1) a link or recording of a live LiveKit/WebRTC voice agent you built, (2) a fixed-price Phase 1 quote broken into milestones, and (3) confirmation you will sign an NDA and IP assignment.",
-   "author": "",
-   "created": 1797620070.0,
-   "extra": "תקציב: 20.0-250.0 GBP",
-   "kind": "post",
-   "id": "2a6a7d9372cc7cdc",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק",
-    "אפליקציית ווב"
-   ],
-   "found": 1797623270.616554
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/logo-design/Engineered-Animated-Logo-for-Tekton",
-   "title": "Engineered Animated Logo for Tekton",
-   "text": "Project: Animated logo for Tekton Solutions Including Typography and Color Branding I run Tekton Solutions (tektonsolutions.us), a tech/software company. I need a custom animated logo for the website — a wordmark (\"TEKTON\" / \"Tekton Solutions\") with a short, professional intro animation. The vibe: clean, precise, \"built/engineered.\" The name comes from the Greek téktōn (builder/craftsman — root of architect and tectonic), so I like motion that suggests construction: pieces assembling, a mark being drafted, or two halves locking together. Think confident and flashy. What I need delivered: A finished logo and animation that will interact with the page. A few variations of the animations to put on each website page (website logo, custom software, integrations, contact form) A looping version of the same animation Source as inline SVG + CSS so it embeds directly in my site and stays sharp at any size (no video/GIF). Lightweight, no heavy JS libraries. Color driven by a single variable so I can recolor easily; I'll supply the accent hex A static (non-animated) SVG version for favicon / small placements Reference: https://digitalsynopsis.com/wp-content/uploads/2015/12/creative-logo-animations-13.gif (my favorite) https://afterstaticadvisorygroup.com/ https://digitalsynopsis.com/wp-content/uploads/2015/12/creative-logo-animations-22.gif Please include in your proposal: timeline, price, how many concept rounds and revisions, and whether you can match the embed format above.",
-   "author": "",
-   "created": 1797619452.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "06b684a9b5179049",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797623270.616554
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/instagram-marketing/Instagram-Promotion-for-Brand-Awareness",
-   "title": "Instagram Promotion for Brand Awareness",
-   "text": "I need a promotion on your Instagram influencer page to build awareness for my website, app, or social media page. Your audience should be a broad general audience. Please share the details of your Instagram account in your bid, including your follower count, audience demographics, average reach and engagement, promotion format, and examples of previous sponsored posts.",
-   "author": "",
-   "created": 1797616769.0,
-   "extra": "תקציב: 600.0-1500.0 INR",
-   "kind": "post",
-   "id": "e8f84d662e9560b5",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1797623270.616554
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/sourcing/India-Product-Discovery-Launch",
-   "title": "India D2C Product Discovery & Launch",
-   "text": "Project Title: D2C Product Discovery (2027–2030 Growth), Sourcing & Revenue Launch — India Overview: I am planning to launch a new D2C brand in India starting in 2027 with a lean budget, scaling gradually once revenue and unit economics are proven. The product is not decided yet. I am looking for a sharp D2C researcher and launch strategist to first identify what product we should launch based on 2027–2030 market growth, low overcrowding, and strong unit economics—and then help kickstart operations and generate first revenue once we finalize it. Phase 1: Product Discovery & 2030 Market Research (Week 1–2) Goal: Identify what to sell, why it is likely to grow through 2030, and confirm the math works on a lean budget. Macro & Category Screening: Identify 3 high-growth, non-overcrowded D2C niches in India projected to scale between 2027 and 2030 (focus on low-risk, white-label friendly, non-perishable/easy-to-ship products with high repeat potential and healthy gross margins, typically 60%+). Elimination Matrix: Score each of the 3 options on competition intensity, customer acquisition cost (CAC) feasibility, Return-to-Origin (RTO) risk, regulatory friction, and Quick Commerce / Tier-2 & Tier-3 expansion potential. Final Single-Product Recommendation: Pick 1 hero wedge product (1–2 SKUs max) that can be launched lean—covering initial testing, packaging, website, and early marketing—and start generating revenue quickly. Phase 2: White-Label Sourcing & Unit Economics (Week 3) Goal",
-   "author": "",
-   "created": 1797616147.0,
-   "extra": "תקציב: 12500.0-37500.0 INR",
-   "kind": "post",
-   "id": "6d1f85ef8c2108b8",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "כללי"
-   ],
-   "found": 1797623270.616554
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/css/Fix-WordPress-Social-Media-Integration",
-   "title": "Fix WordPress Social Media Integration",
-   "text": "I need to review and troubleshoot the LinkedIn and Facebook connection for our completed WordPress website, www.nconconstructiongroup.com, for NCON Construction Group in Charlotte, North Carolina. The priority is ensuring the website connects properly to our business social media presence. Please set up or correct the social media integration so the site can: - Show links to our business pages - Display recent social media posts on the website - Add sharing buttons for website pages and blog posts Please review the existing setup, identify any issues preventing proper functionality, and complete the required configuration. The final implementation should work correctly on desktop and mobile, with all links, feeds, and sharing features tested before delivery.",
-   "author": "",
-   "created": 1797616110.0,
-   "extra": "תקציב: 30.0-250.0 USD",
-   "kind": "post",
-   "id": "6ea2da9e3c233272",
-   "score": 5,
-   "matched": [
-    "website",
-    "wordpress"
-   ],
-   "categories": [
-    "וורדפרס",
-    "אתר תדמית לעסק"
-   ],
-   "found": 1797623270.616554
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/3d-animation/Premium-Intimate-Wellness-Website",
-   "title": "Premium 3D Intimate Wellness Website",
-   "text": "I need an elegant, premium 3D animated website for an intimate wellness brand. The site should clearly explain the brand and its products from the first visit, while also supporting ecommerce and strong SEO visibility. The experience should feel polished, informative, and trustworthy, with 3D animation used thoughtfully to showcase the products without affecting usability or page performance. Visitors should be able to explore each product’s benefits and how it works, ingredients, materials, and safety information, plus customer reviews and real-life results. I also need a clear ecommerce journey so users can browse products and purchase easily. Please build a responsive, SEO-friendly landing page and website structure with clean navigation, product-focused content areas, and an elevated visual identity appropriate for the intimate wellness space.",
-   "author": "",
-   "created": 1797615439.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "e8bc638e4eae5758",
-   "score": 6,
-   "matched": [
-    "website",
-    "landing page",
-    "ecommerce"
-   ],
-   "categories": [
-    "חנות אונליין",
-    "דף נחיתה"
-   ],
-   "found": 1797623270.616554
-  },
-  {
-   "source": "Freelancer.com",
-   "url": "https://www.freelancer.com/projects/video-editing/Herbal-Tea-Brand-Content-Creator",
-   "title": "Herbal Tea Brand Content Creator Needed",
-   "text": "Earn Up To 25,000 - 30,000 INR Per Month - Join With Us Need a Video Editor / Content Creator For My Herbal Tea Brand I am launching a new Herbal Tea Brand in India. This Project Is A Golden Opportunity For New Freelancers! If you are new, you have no portfolio, no client, no experience - don't worry. This is your chance to start. You will get real brand work, real experience, and real income from home. Many freelancers start with a small project like this and later get big clients. This project can be your first big break! How Will You Get Payment? You will get payment when the product is sold. You will get 15% Commission on every product sold. The more you sell, the more commission you get. What Else Will You Get? 1. Free Herbal Tea + Herbal Oil every month 2. If the brand grows, you will be taken in the permanent team What Will Be Your Work? 1. You have to make realistic videos with AI using my product - It must look 100% real, it should not look like AI 2. You have to make product videos with that video - Making tea, pouring tea, opening packet type videos 3. You have to make a Website - Simple, beautiful, order-taking website 4. You have to make Facebook + Instagram Page - Logo, Bio, Profile, everything set up 5. You have to do SEO - When someone searches Herbal Tea on Google, my brand should come up 6. You have to add WhatsApp - WhatsApp button on Website, Facebook, Instagram, so that when any order comes, it comes directly to my WhatsApp 7. You have to do Marketing - V",
-   "author": "",
-   "created": 1797614826.0,
-   "extra": "תקציב: 1500.0-12500.0 INR",
-   "kind": "post",
-   "id": "b34695f9ae60a6be",
-   "score": 4,
-   "matched": [
-    "website"
-   ],
-   "categories": [
-    "תיק עבודות"
-   ],
-   "found": 1797623270.616554
   }
  ]
 }
